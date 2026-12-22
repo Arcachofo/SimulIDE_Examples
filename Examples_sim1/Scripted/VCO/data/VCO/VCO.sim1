@@ -1,0 +1,41 @@
+<circuit version="1.1.0-SR0" rev="1977" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="Package" CircId="Package-3" mainComp="false" Show_id="true" Show_Val="false" Pos="-60,-60" rotation="0" hflip="1" vflip="1" label="Package" idLabPos="22.5106,-15.4443" labelrot="0" valLabPos="-16,20" valLabRot="0" boardPos="-1e+06,-1e+06" circPos="0,0" boardRot="-1e+06" circRot="0" boardHflip="1" boardVflip="1" SubcType="Board" Width="11" Height="4" Package_File="VCO.package" Background="color(50,70,100)" Logic_Symbol="false" />
+
+<item itemtype="MCU" CircId="vco_script-1" mainComp="false" Show_id="true" Show_Val="true" Pos="-44,-140" rotation="0" hflip="1" vflip="1" label="vco_script" idLabPos="-7.50353,-15.4443" labelrot="0" valLabPos="-16,20" valLabRot="0" boardPos="16,-72" circPos="-44,-132" boardRot="0" circRot="0" boardHflip="1" boardVflip="1" Multiplier="1" Type="Sine" Phase="0" Quality="0" Links="WaveGen-7," MainMcu="true" />
+
+<item itemtype="FreqMeter" CircId="FreqMeter-2" mainComp="false" Show_id="false" Show_Val="false" Pos="124,-132" rotation="0" hflip="1" vflip="1" label="FreqMeter-2" idLabPos="-32,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" boardPos="33.5273,10.9281" circPos="68,-116" boardRot="0" circRot="0" boardHflip="1" boardVflip="1" Filter="0.1 V" />
+
+<item itemtype="Tunnel" CircId="Tunnel-4" mainComp="false" Show_id="false" Show_Val="false" Pos="68,-84" rotation="0" hflip="1" vflip="1" label="Tunnel-4" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" boardPos="104,-24" circPos="44,-84" boardRot="0" circRot="0" boardHflip="-1" boardVflip="1" Name="On" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-6" mainComp="false" Show_id="false" Show_Val="false" Pos="-68,-124" rotation="0" hflip="1" vflip="1" label="Tunnel-6" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" boardPos="-8,-56" circPos="-68,-116" boardRot="0" circRot="0" boardHflip="1" boardVflip="1" Name="In" IsBus="false" />
+
+<item itemtype="WaveGen" CircId="WaveGen-7" mainComp="false" Show_id="false" Show_Val="false" Pos="52,-128" rotation="0" hflip="1" vflip="1" label="WaveGen-7" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" boardPos="-1e+06,-1e+06" circPos="0,0" boardRot="-1e+06" circRot="0" boardHflip="1" boardVflip="1" Out="false" Running="false" Wave_Type="Sine" Freq="0 Hz" Phase="0 _º" Steps="100 _Steps" Duty="50 _%" Always_On="true" Bipolar="true" Floating="true" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
+
+<item itemtype="Ground" CircId="Ground-8" mainComp="false" Show_id="false" Show_Val="false" Pos="140,-84" rotation="0" hflip="1" vflip="1" label="Ground-8" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" boardPos="-1e+06,-1e+06" circPos="0,0" boardRot="-1e+06" circRot="0" boardHflip="1" boardVflip="1" />
+
+<item itemtype="Resistor" CircId="Resistor-10" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="108,-108" rotation="0" hflip="1" vflip="1" label="Resistor-10" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" boardPos="-1e+06,-1e+06" circPos="0,0" boardRot="-1e+06" circRot="0" boardHflip="1" boardVflip="1" Resistance="100 MΩ" />
+
+<item itemtype="Tunnel" CircId="Tunnel-12" mainComp="false" Show_id="false" Show_Val="false" Pos="68,-164" rotation="0" hflip="1" vflip="1" label="Tunnel-12" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" boardPos="-1e+06,-1e+06" circPos="0,0" boardRot="-1e+06" circRot="0" boardHflip="1" boardVflip="1" Name="Op" IsBus="false" />
+
+<item itemtype="Node" CircId="Node-11" mainComp="false" boardPos="-1e+06,-1e+06" circPos="0,0" boardRot="-1e+06" circRot="0" boardHflip="1" boardVflip="1" Pos="76,-108" />
+
+<item itemtype="Node" CircId="Node-13" mainComp="false" boardPos="-1e+06,-1e+06" circPos="0,0" boardRot="-1e+06" circRot="0" boardHflip="1" boardVflip="1" Pos="76,-132" />
+
+<item itemtype="Connector" uid="Connector-5" startpinid="Tunnel-6-pin" endpinid="vco_script-1-PORTAIn" pointList="-68,-124,-52,-124" />
+
+<item itemtype="Connector" uid="Connector-13" startpinid="Resistor-10-rPin" endpinid="Ground-8-Gnd" pointList="124,-108,140,-108,140,-100" />
+
+<item itemtype="Connector" uid="Connector-14" startpinid="Resistor-10-lPin" endpinid="Node-11-1" pointList="92,-108,76,-108" />
+
+<item itemtype="Connector" uid="Connector-15" startpinid="WaveGen-7-gndnod" endpinid="Node-11-0" pointList="68,-124,76,-124,76,-108" />
+
+<item itemtype="Connector" uid="Connector-16" startpinid="Node-11-2" endpinid="Tunnel-4-pin" pointList="76,-108,76,-84,68,-84" />
+
+<item itemtype="Connector" uid="Connector-17" startpinid="Tunnel-12-pin" endpinid="Node-13-1" pointList="68,-164,76,-164,76,-132" />
+
+<item itemtype="Connector" uid="Connector-18" startpinid="FreqMeter-2-lPin" endpinid="Node-13-0" pointList="84,-132,76,-132" />
+
+<item itemtype="Connector" uid="Connector-19" startpinid="Node-13-2" endpinid="WaveGen-7-outnod" pointList="76,-132,68,-132" />
+
+</circuit>

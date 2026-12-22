@@ -1,0 +1,133 @@
+<circuit version="2.1.0-RC1" rev="0" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" anicurr="0" ansi="0" width="3200" height="2400" >
+
+<item itemtype="Subcircuit" CircId="Uno-1" mainComp="false" Show_id="true" Show_Val="false" Pos="-60,60" rotation="0" hflip="1" vflip="1" label="Arduino Uno" idLabPos="-14,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Package="2- Logic Symbol">
+<mainCompProps MainCompId="mega328-109" Package="1- mega328_DIP" Frequency="16 MHz" ForceFreq="true" savePGM="false" Program="radar.hex" Auto_Load="true" saveEepr="false" MainMcu="true" SerialMon="-1" />
+</item>
+
+<item itemtype="St7789" CircId="St7789-2" mainComp="false" Show_id="true" Show_Val="false" Pos="296,-20" rotation="90" hflip="1" vflip="1" label="ST7789" idLabPos="-140,18" labelrot="-90" valLabPos="-16,20" valLabRot="0" Width="240 _px" Height="320 _px" Scale="1" />
+
+<item itemtype="Connector" uid="Connector-101" startpinid="Uno-1-8" endpinid="St7789-2-PinRS" pointList="-4,156,40,156,40,-32,112,-32" />
+
+<item itemtype="Connector" uid="Connector-102" startpinid="Uno-1-9" endpinid="St7789-2-PinDC" pointList="-4,148,52,148,52,-40,112,-40" />
+
+<item itemtype="Connector" uid="Connector-103" startpinid="Uno-1-10" endpinid="St7789-2-PinCS" pointList="-4,140,64,140,64,-24,112,-24" />
+
+<item itemtype="Connector" uid="Connector-104" startpinid="Uno-1-11" endpinid="St7789-2-PinDI" pointList="-4,132,76,132,76,-16,112,-16" />
+
+<item itemtype="Connector" uid="Connector-105" startpinid="Uno-1-13" endpinid="St7789-2-PinCK" pointList="-4,116,88,116,88,-8,112,-8" />
+
+<item itemtype="Servo" CircId="Servo-3" mainComp="false" Show_id="true" Show_Val="false" Pos="-200,-20" rotation="-90" hflip="1" vflip="1" label="Antenna" idLabPos="-36,28" labelrot="90" valLabPos="-16,20" valLabRot="0" Speed="0.1 _s/60º" MinPulse="1000 _µs" MaxPulse="2000 _µs" />
+
+<item itemtype="Connector" uid="Connector-106" startpinid="Uno-1-A0" endpinid="Servo-3-in2" pointList="-4,108,12,108,12,16,-116,16,-116,72,-184,72,-184,28" />
+
+<item itemtype="Rail" CircId="Rail-4" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="-256,48" rotation="0" hflip="1" vflip="1" label="Rail-4" idLabPos="-16,-24" labelrot="0" valLabPos="-16,-26" valLabRot="0" Voltage="5 V" />
+
+<item itemtype="Connector" uid="Connector-107" startpinid="Rail-4-outnod" endpinid="Servo-3-in0" pointList="-240,48,-216,48,-216,28" />
+
+<item itemtype="Ground" CircId="Ground-5" mainComp="false" Show_id="false" Show_Val="false" Pos="-200,60" rotation="0" hflip="1" vflip="1" label="Ground-5" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Connector" uid="Connector-108" startpinid="Servo-3-in1" endpinid="Ground-5-Gnd" pointList="-200,28,-200,44" />
+
+<item itemtype="AudioOut" CircId="AudioOut-6" mainComp="false" Show_id="true" Show_Val="false" Pos="-180,132" rotation="0" hflip="1" vflip="1" label="Speaker" idLabPos="20,-10" labelrot="0" valLabPos="-16,20" valLabRot="0" Buzzer="false" Impedance="1000 Ω" />
+
+<item itemtype="Connector" uid="Connector-109" startpinid="Uno-1-A1" endpinid="AudioOut-6-lPin" pointList="-4,100,4,100,4,24,-108,24,-108,96,-212,96,-212,124,-196,124" />
+
+<item itemtype="Ground" CircId="Ground-7" mainComp="false" Show_id="false" Show_Val="false" Pos="-212,164" rotation="0" hflip="1" vflip="1" label="Ground-7" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Connector" uid="Connector-110" startpinid="AudioOut-6-rPin" endpinid="Ground-7-Gnd" pointList="-196,132,-212,132,-212,148" />
+
+<item itemtype="SR04" CircId="SR04-8" mainComp="false" Show_id="true" Show_Val="false" Pos="216,188" rotation="0" hflip="1" vflip="1" label="Distance sensor" idLabPos="-80,-50" labelrot="0" valLabPos="-16,20" valLabRot="0" Slider="false" />
+
+<item itemtype="Connector" uid="Connector-111" startpinid="Uno-1-7" endpinid="SR04-8-trigpin" pointList="-4,164,52,164,52,260,216,260,216,236" />
+
+<item itemtype="Connector" uid="Connector-112" startpinid="Uno-1-6" endpinid="SR04-8-outpin" pointList="-4,172,44,172,44,268,224,268,224,236" />
+
+<item itemtype="MuxAnalog" CircId="MuxAnalog-9" mainComp="false" Show_id="true" Show_Val="false" Pos="80,300" rotation="0" hflip="1" vflip="1" label="The sea" idLabPos="-20,140" labelrot="0" valLabPos="-16,20" valLabRot="0" Address_Bits="4 _bits" />
+
+<item itemtype="Connector" uid="Connector-113" startpinid="Uno-1-5" endpinid="MuxAnalog-9-pinAddr0" pointList="-4,180,36,180,36,324,56,324" />
+
+<item itemtype="Connector" uid="Connector-114" startpinid="Uno-1-4" endpinid="MuxAnalog-9-pinAddr1" pointList="-4,188,28,188,28,332,56,332" />
+
+<item itemtype="Connector" uid="Connector-115" startpinid="Uno-1-3" endpinid="MuxAnalog-9-pinAddr2" pointList="-4,196,20,196,20,340,56,340" />
+
+<item itemtype="Connector" uid="Connector-116" startpinid="Uno-1-2" endpinid="MuxAnalog-9-pinAddr3" pointList="-4,204,12,204,12,348,56,348" />
+
+<item itemtype="Node" CircId="Node-9" mainComp="false" Pos="120,204" />
+
+<item itemtype="Connector" uid="Connector-117" startpinid="MuxAnalog-9-PinInput" endpinid="Node-9-0" pointList="56,308,48,308,48,284,120,284,120,204" />
+
+<item itemtype="Connector" uid="Connector-118" startpinid="Node-9-1" endpinid="SR04-8-inpin" pointList="120,204,120,164,128,164" />
+
+<item itemtype="Resistor" CircId="Resistor-24" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="96,204" rotation="0" hflip="1" vflip="1" label="Resistor-24" idLabPos="-16,-24" labelrot="0" valLabPos="-20,-24" valLabRot="0" Resistance="20 kΩ" />
+
+<item itemtype="Connector" uid="Connector-119" startpinid="Resistor-24-rPin" endpinid="Node-9-2" pointList="112,204,120,204" />
+
+<item itemtype="Ground" CircId="Ground-25" mainComp="false" Show_id="false" Show_Val="false" Pos="64,204" rotation="90" hflip="1" vflip="1" label="Ground-25" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Connector" uid="Connector-120" startpinid="Ground-25-Gnd" endpinid="Resistor-24-lPin" pointList="80,204,80,204" />
+
+<item itemtype="Ground" CircId="Ground-10" mainComp="false" Show_id="false" Show_Val="false" Pos="40,396" rotation="0" hflip="1" vflip="1" label="Ground-10" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Connector" uid="Connector-121" startpinid="MuxAnalog-9-PinEnable" endpinid="Ground-10-Gnd" pointList="56,364,40,364,40,380" />
+
+<item itemtype="Rail" CircId="Rail-11" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="308,300" rotation="0" hflip="1" vflip="1" label="Rail-11" idLabPos="-16,-24" labelrot="0" valLabPos="-16,-26" valLabRot="0" Voltage="4 V" />
+
+<item itemtype="Potentiometer" CircId="Potentiometer-12" mainComp="false" Show_id="true" Show_Val="false" Pos="280,332" rotation="0" hflip="1" vflip="1" label="Ship 1" idLabPos="-54,-32" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="1 kΩ" Value_Ohm="750 Ω" Slider="true" Scale="2" />
+
+<item itemtype="Ground" CircId="Ground-20" mainComp="false" Show_id="false" Show_Val="false" Pos="228,332" rotation="90" hflip="1" vflip="1" label="Ground-20" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Connector" uid="Connector-122" startpinid="Ground-20-Gnd" endpinid="Potentiometer-12-PinA" pointList="244,332,264,332" />
+
+<item itemtype="Connector" uid="Connector-123" startpinid="MuxAnalog-9-pinY2" endpinid="Potentiometer-12-PinM" pointList="104,324,176,324,176,356,280,356,280,348" />
+
+<item itemtype="Node" CircId="Node-1" mainComp="false" Pos="352,332" />
+
+<item itemtype="Connector" uid="Connector-124" startpinid="Potentiometer-12-PinB" endpinid="Node-1-0" pointList="296,332,352,332" />
+
+<item itemtype="Potentiometer" CircId="Potentiometer-13" mainComp="false" Show_id="true" Show_Val="false" Pos="280,396" rotation="0" hflip="1" vflip="1" label="Ship 2" idLabPos="-54,-32" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="1 kΩ" Value_Ohm="400 Ω" Slider="true" Scale="2" />
+
+<item itemtype="Ground" CircId="Ground-21" mainComp="false" Show_id="false" Show_Val="false" Pos="228,396" rotation="90" hflip="1" vflip="1" label="Ground-21" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Connector" uid="Connector-125" startpinid="Ground-21-Gnd" endpinid="Potentiometer-13-PinA" pointList="244,396,264,396" />
+
+<item itemtype="Connector" uid="Connector-126" startpinid="MuxAnalog-9-pinY6" endpinid="Potentiometer-13-PinM" pointList="104,356,160,356,160,420,280,420,280,412" />
+
+<item itemtype="Node" CircId="Node-2" mainComp="false" Pos="352,396" />
+
+<item itemtype="Connector" uid="Connector-127" startpinid="Potentiometer-13-PinB" endpinid="Node-2-0" pointList="296,396,352,396" />
+
+<item itemtype="Potentiometer" CircId="Potentiometer-14" mainComp="false" Show_id="true" Show_Val="false" Pos="280,460" rotation="0" hflip="1" vflip="1" label="Ship 3" idLabPos="-54,-32" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="1 kΩ" Value_Ohm="600 Ω" Slider="true" Scale="2" />
+
+<item itemtype="Ground" CircId="Ground-22" mainComp="false" Show_id="false" Show_Val="false" Pos="228,460" rotation="90" hflip="1" vflip="1" label="Ground-22" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Connector" uid="Connector-128" startpinid="Ground-22-Gnd" endpinid="Potentiometer-14-PinA" pointList="244,460,264,460" />
+
+<item itemtype="Connector" uid="Connector-129" startpinid="MuxAnalog-9-pinY9" endpinid="Potentiometer-14-PinM" pointList="104,380,144,380,144,484,280,484,280,476" />
+
+<item itemtype="Node" CircId="Node-3" mainComp="false" Pos="352,460" />
+
+<item itemtype="Connector" uid="Connector-130" startpinid="Potentiometer-14-PinB" endpinid="Node-3-0" pointList="296,460,352,460" />
+
+<item itemtype="Potentiometer" CircId="Potentiometer-15" mainComp="false" Show_id="true" Show_Val="false" Pos="280,524" rotation="0" hflip="1" vflip="1" label="Ship 4" idLabPos="-54,-32" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="1 kΩ" Value_Ohm="850 Ω" Slider="true" Scale="2" />
+
+<item itemtype="Ground" CircId="Ground-23" mainComp="false" Show_id="false" Show_Val="false" Pos="228,524" rotation="90" hflip="1" vflip="1" label="Ground-23" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Connector" uid="Connector-131" startpinid="Ground-23-Gnd" endpinid="Potentiometer-15-PinA" pointList="244,524,264,524" />
+
+<item itemtype="Connector" uid="Connector-132" startpinid="MuxAnalog-9-pinY13" endpinid="Potentiometer-15-PinM" pointList="104,412,128,412,128,548,280,548,280,540" />
+
+<item itemtype="Connector" uid="Connector-133" startpinid="Rail-11-outnod" endpinid="Node-1-1" pointList="324,300,352,300,352,332" />
+
+<item itemtype="Connector" uid="Connector-134" startpinid="Node-1-2" endpinid="Node-2-1" pointList="352,332,352,396" />
+
+<item itemtype="Connector" uid="Connector-135" startpinid="Node-2-2" endpinid="Node-3-1" pointList="352,396,352,460" />
+
+<item itemtype="Connector" uid="Connector-136" startpinid="Node-3-2" endpinid="Potentiometer-15-PinB" pointList="352,460,352,524,296,524" />
+
+<item itemtype="TextComponent" CircId="TextComponent-30" mainComp="false" Show_id="false" Show_Val="false" Pos="-404,-204" rotation="0" hflip="1" vflip="1" label="TextComponent-30" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#000080" Font_Size="16 _px" Fixed_Width="false" Text="Radar" />
+
+<item itemtype="TextComponent" CircId="TextComponent-31" mainComp="false" Show_id="false" Show_Val="false" Pos="-404,-172" rotation="0" hflip="1" vflip="1" label="TextComponent-31" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="The antenna turns, and the sensor measures the distance in each direction.&#xa;Move the ships while the radar is working! To hide a ship, move it to the left.&#xa;Closer than 0.5 m: alarm!" />
+
+<item itemtype="TextComponent" CircId="TextComponent-32" mainComp="false" Show_id="false" Show_Val="false" Pos="-292,300" rotation="0" hflip="1" vflip="1" label="TextComponent-32" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="The sea: in SimulIDE the sensor can't see&#xa;where the antenna is pointing. So the Arduino&#xa;selects a ship in each direction with an&#xa;analog multiplexer. The voltage of each&#xa;slider is the distance: 1 V is 1 meter." />
+
+</circuit>

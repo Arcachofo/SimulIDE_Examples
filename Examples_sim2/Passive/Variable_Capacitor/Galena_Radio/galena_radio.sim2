@@ -1,0 +1,107 @@
+<circuit version="2.1.0-RC1" rev="0" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" anicurr="0" ansi="0" width="3200" height="2400" >
+
+<item itemtype="WaveGen" CircId="WaveGen-1" mainComp="false" Show_id="true" Show_Val="false" Pos="-332,-28" rotation="0" hflip="1" vflip="1" label="Station A: 16 kHz" idLabPos="-56,-32" labelrot="0" valLabPos="-16,20" valLabRot="0" Running="true" Wave_Type="Wav" Freq="32000 Hz" Phase="0 _º" Steps="10" Duty="50 _%" File="station_a_noche_de_paz.wav" Always_On="true" Bipolar="false" Floating="false" Semi_Ampli="20 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-2" mainComp="false" Show_id="true" Show_Val="false" Pos="-332,44" rotation="0" hflip="1" vflip="1" label="Station B: 26 kHz" idLabPos="-56,-32" labelrot="0" valLabPos="-16,20" valLabRot="0" Running="true" Wave_Type="Wav" Freq="52000 Hz" Phase="0 _º" Steps="10" Duty="50 _%" File="station_b_jingle_bells.wav" Always_On="true" Bipolar="false" Floating="false" Semi_Ampli="20 V" Mid_Volt="0 V" />
+
+<item itemtype="Resistor" CircId="Resistor-3" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-260,-28" rotation="0" hflip="1" vflip="1" label="Resistor-3" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="33 kΩ" />
+
+<item itemtype="Resistor" CircId="Resistor-4" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-260,44" rotation="0" hflip="1" vflip="1" label="Resistor-4" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="33 kΩ" />
+
+<item itemtype="Inductor" CircId="Inductor-5" mainComp="false" ShowProp="Inductance" Show_id="true" Show_Val="true" Pos="-124,12" rotation="90" hflip="1" vflip="1" label="Coil" idLabPos="-12,44" labelrot="-90" valLabPos="2,46" valLabRot="-90" Inductance="5 mH" Resistance="1 Ω" InitVolt="0 A" />
+
+<item itemtype="VarCapacitor" CircId="VarCapacitor-6" mainComp="false" ShowProp="Capacitance" Show_id="true" Show_Val="true" Pos="-60,12" rotation="-90" hflip="1" vflip="1" label="Tuning" idLabPos="-12,34" labelrot="90" valLabPos="3,34" valLabRot="90" Min_Capacitance="5 nF" Max_Capacitance="25 nF" Capacitance="20 nF" Resistance="1 µΩ" InitVolt="0 V" Dial_Step="0 µF" Slider="false" Scale="1" />
+
+<item itemtype="Diode" CircId="Diode-7" mainComp="false" Show_id="true" Show_Val="false" Pos="36,-28" rotation="0" hflip="1" vflip="1" label="Galena" idLabPos="-20,-30" labelrot="0" valLabPos="-16,20" valLabRot="0" Model="Custom" Threshold="0.3 V" MaxCurrent="0.05 A" Resistance="7 Ω" BrkDownV="75 V" SatCurrent="200 nA" EmCoef="1.3" />
+
+<item itemtype="Capacitor" CircId="Capacitor-8" mainComp="false" ShowProp="Capacitance" Show_id="false" Show_Val="true" Pos="84,12" rotation="90" hflip="1" vflip="1" label="Capacitor-8" idLabPos="-16,-24" labelrot="0" valLabPos="-7,40" valLabRot="-90" Capacitance="10 nF" Resistance="1 µΩ" InitVolt="0 V" />
+
+<item itemtype="AudioOut" CircId="AudioOut-9" mainComp="false" Show_id="true" Show_Val="false" Pos="148,-20" rotation="0" hflip="1" vflip="1" label="Headphones" idLabPos="-24,-44" labelrot="0" valLabPos="-16,20" valLabRot="0" Buzzer="false" Impedance="20000 Ω" />
+
+<item itemtype="Ground" CircId="Ground-10" mainComp="false" Show_id="false" Show_Val="false" Pos="-4,76" rotation="0" hflip="1" vflip="1" label="Ground-10" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Tunnel" CircId="Tunnel-11" mainComp="false" Show_id="false" Show_Val="false" Pos="-164,-60" rotation="0" hflip="1" vflip="1" label="Tunnel-11" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="Antenna" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-12" mainComp="false" Show_id="false" Show_Val="false" Pos="-4,-60" rotation="0" hflip="1" vflip="1" label="Tunnel-12" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="Coil" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-13" mainComp="false" Show_id="false" Show_Val="false" Pos="84,-60" rotation="0" hflip="1" vflip="1" label="Tunnel-13" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="Sound" IsBus="false" />
+
+<item itemtype="Oscope" CircId="Oscope-14" mainComp="false" Show_id="false" Show_Val="false" Pos="72,-240" rotation="0" hflip="1" vflip="1" label="Oscope-14" idLabPos="-90,-100" labelrot="0" valLabPos="-16,20" valLabRot="0" Basic_X="200 _px" Basic_Y="135 _px" BufferSize="600000" connectGnd="true" InputImped="10 MΩ" TimDiv="1000000000" TimPos="0,0,0,0," VolDiv="2,1,1,1," Tunnels="Coil,Sound,,," Trigger="2" Filter="0.3 V" AutoSC="4" Tracks="1" HideCh="false,false,true,true," VolPos="4,-3.5,0,0," />
+
+<item itemtype="TextComponent" CircId="TextComponent-15" mainComp="false" Show_id="false" Show_Val="false" Pos="-400,-328" rotation="0" hflip="1" vflip="1" label="TextComponent-15" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#000080" Font_Size="16 _px" Fixed_Width="false" Text="Galena Radio (Crystal Radio)" />
+
+<item itemtype="TextComponent" CircId="TextComponent-16" mainComp="false" Show_id="false" Show_Val="false" Pos="-400,-296" rotation="0" hflip="1" vflip="1" label="TextComponent-16" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="A radio without power supply: all the energy for the headphones&#xa;comes from the signal received by the antenna.&#xa;The coil and the capacitor select one station.&#xa;The galena crystal is a diode: it extracts the sound&#xa;from the amplitude of the radio signal." />
+
+<item itemtype="TextComponent" CircId="TextComponent-17" mainComp="false" Show_id="false" Show_Val="false" Pos="-400,-184" rotation="0" hflip="1" vflip="1" label="TextComponent-17" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="Turn the dial to tune a station:&#xa;Station A: about 20 nF&#xa;Station B: about 7.5 nF" />
+
+<item itemtype="Node" CircId="Node-31" mainComp="false" Pos="-196,-28" />
+
+<item itemtype="Node" CircId="Node-32" mainComp="false" Pos="-164,-28" />
+
+<item itemtype="Node" CircId="Node-33" mainComp="false" Pos="-124,-28" />
+
+<item itemtype="Node" CircId="Node-34" mainComp="false" Pos="-60,-28" />
+
+<item itemtype="Node" CircId="Node-35" mainComp="false" Pos="-4,-28" />
+
+<item itemtype="Node" CircId="Node-36" mainComp="false" Pos="-60,44" />
+
+<item itemtype="Node" CircId="Node-37" mainComp="false" Pos="-4,44" />
+
+<item itemtype="Node" CircId="Node-38" mainComp="false" Pos="84,-28" />
+
+<item itemtype="Node" CircId="Node-39" mainComp="false" Pos="84,44" />
+
+<item itemtype="Connector" uid="Connector-101" startpinid="WaveGen-1-outnod" endpinid="Resistor-3-lPin" pointList="-316,-28,-276,-28" />
+
+<item itemtype="Connector" uid="Connector-102" startpinid="Resistor-3-rPin" endpinid="Node-31-0" pointList="-244,-28,-196,-28" />
+
+<item itemtype="Connector" uid="Connector-103" startpinid="WaveGen-2-outnod" endpinid="Resistor-4-lPin" pointList="-316,44,-276,44" />
+
+<item itemtype="Connector" uid="Connector-104" startpinid="Resistor-4-rPin" endpinid="Node-31-1" pointList="-244,44,-196,44,-196,-28" />
+
+<item itemtype="Connector" uid="Connector-105" startpinid="Node-31-2" endpinid="Node-32-0" pointList="-196,-28,-164,-28" />
+
+<item itemtype="Connector" uid="Connector-106" startpinid="Node-32-1" endpinid="Tunnel-11-pin" pointList="-164,-28,-164,-60" />
+
+<item itemtype="Connector" uid="Connector-107" startpinid="Node-32-2" endpinid="Node-33-0" pointList="-164,-28,-124,-28" />
+
+<item itemtype="Connector" uid="Connector-108" startpinid="Node-33-1" endpinid="Inductor-5-lPin" pointList="-124,-28,-124,-4" />
+
+<item itemtype="Connector" uid="Connector-109" startpinid="Node-33-2" endpinid="Node-34-0" pointList="-124,-28,-60,-28" />
+
+<item itemtype="Connector" uid="Connector-110" startpinid="Node-34-1" endpinid="VarCapacitor-6-rPin" pointList="-60,-28,-60,-4" />
+
+<item itemtype="Connector" uid="Connector-111" startpinid="Node-34-2" endpinid="Node-35-0" pointList="-60,-28,-4,-28" />
+
+<item itemtype="Connector" uid="Connector-112" startpinid="Node-35-1" endpinid="Tunnel-12-pin" pointList="-4,-28,-4,-60" />
+
+<item itemtype="Connector" uid="Connector-113" startpinid="Node-35-2" endpinid="Diode-7-lPin" pointList="-4,-28,20,-28" />
+
+<item itemtype="Node" CircId="Node-40" mainComp="false" Pos="84,-44" />
+
+<item itemtype="Connector" uid="Connector-114" startpinid="Diode-7-rPin" endpinid="Node-38-0" pointList="52,-28,84,-28" />
+
+<item itemtype="Connector" uid="Connector-115" startpinid="Node-38-1" endpinid="Capacitor-8-lPin" pointList="84,-28,84,-4" />
+
+<item itemtype="Connector" uid="Connector-116" startpinid="Node-38-2" endpinid="Node-40-0" pointList="84,-28,84,-44" />
+
+<item itemtype="Connector" uid="Connector-117" startpinid="Node-40-1" endpinid="Tunnel-13-pin" pointList="84,-44,84,-60" />
+
+<item itemtype="Connector" uid="Connector-118" startpinid="Node-40-2" endpinid="AudioOut-9-lPin" pointList="84,-44,116,-44,116,-28,132,-28" />
+
+<item itemtype="Connector" uid="Connector-119" startpinid="Inductor-5-rPin" endpinid="Node-36-0" pointList="-124,28,-124,44,-60,44" />
+
+<item itemtype="Connector" uid="Connector-120" startpinid="VarCapacitor-6-lPin" endpinid="Node-36-1" pointList="-60,28,-60,44" />
+
+<item itemtype="Connector" uid="Connector-121" startpinid="Node-36-2" endpinid="Node-37-0" pointList="-60,44,-4,44" />
+
+<item itemtype="Connector" uid="Connector-122" startpinid="Node-37-1" endpinid="Ground-10-Gnd" pointList="-4,44,-4,60" />
+
+<item itemtype="Connector" uid="Connector-123" startpinid="Node-37-2" endpinid="Node-39-0" pointList="-4,44,84,44" />
+
+<item itemtype="Connector" uid="Connector-124" startpinid="Capacitor-8-rPin" endpinid="Node-39-1" pointList="84,28,84,44" />
+
+<item itemtype="Connector" uid="Connector-125" startpinid="Node-39-2" endpinid="AudioOut-9-rPin" pointList="84,44,116,44,116,-20,132,-20" />
+
+</circuit>

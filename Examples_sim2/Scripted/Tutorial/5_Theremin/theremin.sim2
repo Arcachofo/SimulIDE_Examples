@@ -1,0 +1,23 @@
+<circuit version="2.1.0-RC1" rev="0" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" anicurr="0" ansi="0" width="3200" height="2400" >
+
+<item itemtype="MCU" CircId="Theremin-1" mainComp="false" Show_id="true" Show_Val="true" Pos="-200,60" rotation="0" hflip="1" vflip="1" label="Theremin (script)" idLabPos="0,-20" labelrot="0" valLabPos="0,38" valLabRot="0" Links="Rectangle-10,Image-11,TextComponent-12," MainMcu="true" />
+
+<item itemtype="AudioOut" CircId="AudioOut-2" mainComp="false" Show_id="true" Show_Val="false" Pos="-56,76" rotation="0" hflip="1" vflip="1" label="Speaker" idLabPos="20,-10" labelrot="0" valLabPos="-16,20" valLabRot="0" Buzzer="false" Impedance="1000 Ω" />
+
+<item itemtype="Connector" uid="Connector-101" startpinid="Theremin-1-Out" endpinid="AudioOut-2-lPin" pointList="-112,68,-72,68" />
+
+<item itemtype="Ground" CircId="Ground-3" mainComp="false" Show_id="false" Show_Val="false" Pos="-88,112" rotation="0" hflip="1" vflip="1" label="Ground-3" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Connector" uid="Connector-102" startpinid="AudioOut-2-rPin" endpinid="Ground-3-Gnd" pointList="-72,76,-88,76,-88,96" />
+
+<item itemtype="Rectangle" CircId="Rectangle-10" mainComp="false" Show_id="true" Show_Val="false" Pos="-160,-40" rotation="0" hflip="1" vflip="1" label="Antenna" idLabPos="-24,-82" labelrot="0" valLabPos="-16,20" valLabRot="0" H_size="8 _px" V_size="120 _px" Border="1 _px" Z_Value="-1" Color="#c0c8d0" Opacity="1" />
+
+<item itemtype="Image" CircId="Image-11" mainComp="false" Show_id="false" Show_Val="false" Pos="60,-40" rotation="0" hflip="1" vflip="1" label="Image-11" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" H_size="60 _px" V_size="60 _px" Border="0 _px" Z_Value="-1" Color="#000000" Opacity="0" Embeed_bck="true" BckGndData="3c73766720786d6c6e733d22687474703a2f2f7777772e77332e6f72672f323030302f737667222077696474683d2232343022206865696768743d22323430222076696577426f783d22302030203630203630223e3c672066696c6c3d222366326333396222207374726f6b653d222336623432323622207374726f6b652d77696474683d22312e36303022207374726f6b652d6c696e656a6f696e3d22726f756e64223e3c7061746820643d224d31372035375634345137203336203520323851352032332031302032354c313820333356313151313820372032312e35303020375132352037203235203131563651323520322032382e353030203251333220322033322036563851333220342033352e3530302034513339203420333920385631345133392031302e3530302034322e3530302031302e3530305134362031302e3530302034362031355633375134362034332034322034375635375a222f3e3c7061746820643d224d32352031315632384d333220385632384d3339203134563239222066696c6c3d226e6f6e65222f3e3c2f673e3c2f7376673e" />
+
+<item itemtype="TextComponent" CircId="TextComponent-12" mainComp="false" Show_id="false" Show_Val="false" Pos="-190,130" rotation="0" hflip="1" vflip="1" label="TextComponent-12" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#000080" Font_Size="20 _px" Fixed_Width="false" Text="Theremin" />
+
+<item itemtype="TextComponent" CircId="TextComponent-90" mainComp="false" Show_id="false" Show_Val="false" Pos="-260,-210" rotation="0" hflip="1" vflip="1" label="TextComponent-90" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#000080" Font_Size="16 _px" Fixed_Width="false" Text="Lesson 5: Theremin" />
+
+<item itemtype="TextComponent" CircId="TextComponent-91" mainComp="false" Show_id="false" Show_Val="false" Pos="-260,-180" rotation="0" hflip="1" vflip="1" label="TextComponent-91" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="Move the hand with the mouse to play. Can you play a song?&#xa;The script reads the position of the hand and the antenna: the closer, the higher the sound." />
+
+</circuit>

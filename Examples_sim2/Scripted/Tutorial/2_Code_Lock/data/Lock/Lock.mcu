@@ -1,0 +1,7 @@
+<!DOCTYPE SimulIDE>
+
+<iou name="Lock" core="scripted" script="Lock.as" >
+
+    <ioport name="PORTA" pins="K1,K2,K3,Open,Wrong" />
+
+</iou>

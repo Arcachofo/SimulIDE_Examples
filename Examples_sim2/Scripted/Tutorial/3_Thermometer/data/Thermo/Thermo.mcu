@@ -1,0 +1,11 @@
+<!DOCTYPE SimulIDE>
+
+<iou name="Thermo" core="scripted" script="Thermo.as" >
+
+    <propertygroup name="Main">
+        <property name="Temperature" type="double" unit="_ºC" />
+    </propertygroup>
+
+    <ioport name="PORTA" pins="Limit,Out,Fan" />
+
+</iou>

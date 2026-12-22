@@ -1,0 +1,7 @@
+<!DOCTYPE SimulIDE>
+
+<iou name="Sea" core="scripted" script="Sea.as" linker="true" >
+
+    <ioport name="PORTA" pins="Servo,Trig,Dist" />
+
+</iou>

@@ -1,0 +1,81 @@
+<circuit version="2.1.0-RC1" rev="0" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" anicurr="0" ansi="0" width="3200" height="2400" >
+
+<item itemtype="WaveGen" CircId="WaveGen-1" mainComp="false" Show_id="true" Show_Val="false" Pos="-372,-60" rotation="0" hflip="1" vflip="1" label="Station A: 2 kHz" idLabPos="-48,-32" labelrot="0" valLabPos="-16,20" valLabRot="0" Running="true" Wave_Type="Sine" Freq="2 kHz" Phase="0 _º" Steps="100" Duty="50 _%" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="5 V" Mid_Volt="0 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-2" mainComp="false" Show_id="true" Show_Val="false" Pos="-372,12" rotation="0" hflip="1" vflip="1" label="Station B: 5 kHz" idLabPos="-48,-32" labelrot="0" valLabPos="-16,20" valLabRot="0" Running="true" Wave_Type="Sine" Freq="5 kHz" Phase="0 _º" Steps="100" Duty="50 _%" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="5 V" Mid_Volt="0 V" />
+
+<item itemtype="Resistor" CircId="Resistor-3" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-308,-60" rotation="0" hflip="1" vflip="1" label="Resistor-3" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="10 kΩ" />
+
+<item itemtype="Resistor" CircId="Resistor-4" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-308,12" rotation="0" hflip="1" vflip="1" label="Resistor-4" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="10 kΩ" />
+
+<item itemtype="Resistor" CircId="Resistor-5" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-188,-60" rotation="0" hflip="1" vflip="1" label="Resistor-5" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="47 kΩ" />
+
+<item itemtype="Inductor" CircId="Inductor-6" mainComp="false" ShowProp="Inductance" Show_id="false" Show_Val="true" Pos="-124,-20" rotation="90" hflip="1" vflip="1" label="Inductor-6" idLabPos="-16,-24" labelrot="0" valLabPos="-7,50" valLabRot="-90" Inductance="47 mH" Resistance="1 Ω" InitVolt="0 A" />
+
+<item itemtype="Ground" CircId="Ground-7" mainComp="false" Show_id="false" Show_Val="false" Pos="-124,28" rotation="0" hflip="1" vflip="1" label="Ground-7" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="VarCapacitor" CircId="VarCapacitor-8" mainComp="false" ShowProp="Capacitance" Show_id="true" Show_Val="true" Pos="-52,-20" rotation="-90" hflip="1" vflip="1" label="Tuning" idLabPos="8,36" labelrot="90" valLabPos="7,-52" valLabRot="90" Min_Capacitance="10 nF" Max_Capacitance="160 nF" Capacitance="135 nF" Resistance="1 µΩ" InitVolt="0 V" Dial_Step="0 µF" Slider="false" Scale="1" />
+
+<item itemtype="Ground" CircId="Ground-9" mainComp="false" Show_id="false" Show_Val="false" Pos="-52,28" rotation="0" hflip="1" vflip="1" label="Ground-9" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Voltimeter" CircId="Voltimeter-10" mainComp="false" Show_id="true" Show_Val="false" Pos="60,-92" rotation="0" hflip="1" vflip="1" label="Signal level" idLabPos="-24,-44" labelrot="0" valLabPos="-16,20" valLabRot="0" Mode="AC" />
+
+<item itemtype="Ground" CircId="Ground-11" mainComp="false" Show_id="false" Show_Val="false" Pos="68,28" rotation="0" hflip="1" vflip="1" label="Ground-11" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Tunnel" CircId="Tunnel-12" mainComp="false" Show_id="false" Show_Val="false" Pos="-236,-84" rotation="0" hflip="1" vflip="1" label="Tunnel-12" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="Antenna" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-13" mainComp="false" Show_id="false" Show_Val="false" Pos="-4,-84" rotation="0" hflip="1" vflip="1" label="Tunnel-13" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="Tuned" IsBus="false" />
+
+<item itemtype="Oscope" CircId="Oscope-14" mainComp="false" Show_id="false" Show_Val="false" Pos="72,-240" rotation="0" hflip="1" vflip="1" label="Oscope-14" idLabPos="-90,-100" labelrot="0" valLabPos="-16,20" valLabRot="0" Basic_X="200 _px" Basic_Y="135 _px" BufferSize="600000" connectGnd="true" InputImped="10 MΩ" TimDiv="200000000" TimPos="0,0,0,0," VolDiv="2,0.5,1,1," Tunnels="Antenna,Tuned,,," Trigger="1" Filter="0.1 V" AutoSC="4" Tracks="1" HideCh="false,false,true,true," VolPos="5,-1.25,0,0," />
+
+<item itemtype="TextComponent" CircId="TextComponent-15" mainComp="false" Show_id="false" Show_Val="false" Pos="-400,-328" rotation="0" hflip="1" vflip="1" label="TextComponent-15" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#000080" Font_Size="16 _px" Fixed_Width="false" Text="Variable Capacitor: Radio Tuner" />
+
+<item itemtype="TextComponent" CircId="TextComponent-16" mainComp="false" Show_id="false" Show_Val="false" Pos="-400,-296" rotation="0" hflip="1" vflip="1" label="TextComponent-16" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="The antenna receives 2 stations at the same time.&#xa;The inductor and the capacitor resonate at one frequency:&#xa;only the station at that frequency gets through." />
+
+<item itemtype="TextComponent" CircId="TextComponent-17" mainComp="false" Show_id="false" Show_Val="false" Pos="-400,-224" rotation="0" hflip="1" vflip="1" label="TextComponent-17" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="Turn the dial to tune a station:&#xa;Station A: about 135 nF&#xa;Station B: about 22 nF" />
+
+<item itemtype="Node" CircId="Node-31" mainComp="false" Pos="-260,-60" />
+
+<item itemtype="Node" CircId="Node-32" mainComp="false" Pos="-236,-60" />
+
+<item itemtype="Node" CircId="Node-33" mainComp="false" Pos="-124,-60" />
+
+<item itemtype="Node" CircId="Node-34" mainComp="false" Pos="-52,-60" />
+
+<item itemtype="Node" CircId="Node-35" mainComp="false" Pos="-4,-60" />
+
+<item itemtype="Connector" uid="Connector-101" startpinid="WaveGen-1-outnod" endpinid="Resistor-3-lPin" pointList="-356,-60,-324,-60" />
+
+<item itemtype="Connector" uid="Connector-102" startpinid="Resistor-3-rPin" endpinid="Node-31-0" pointList="-292,-60,-260,-60" />
+
+<item itemtype="Connector" uid="Connector-103" startpinid="WaveGen-2-outnod" endpinid="Resistor-4-lPin" pointList="-356,12,-324,12" />
+
+<item itemtype="Connector" uid="Connector-104" startpinid="Resistor-4-rPin" endpinid="Node-31-1" pointList="-292,12,-260,12,-260,-60" />
+
+<item itemtype="Connector" uid="Connector-105" startpinid="Node-31-2" endpinid="Node-32-0" pointList="-260,-60,-236,-60" />
+
+<item itemtype="Connector" uid="Connector-106" startpinid="Node-32-1" endpinid="Tunnel-12-pin" pointList="-236,-60,-236,-84" />
+
+<item itemtype="Connector" uid="Connector-107" startpinid="Node-32-2" endpinid="Resistor-5-lPin" pointList="-236,-60,-204,-60" />
+
+<item itemtype="Connector" uid="Connector-108" startpinid="Resistor-5-rPin" endpinid="Node-33-0" pointList="-172,-60,-124,-60" />
+
+<item itemtype="Connector" uid="Connector-109" startpinid="Node-33-1" endpinid="Inductor-6-lPin" pointList="-124,-60,-124,-36" />
+
+<item itemtype="Connector" uid="Connector-110" startpinid="Inductor-6-rPin" endpinid="Ground-7-Gnd" pointList="-124,-4,-124,12" />
+
+<item itemtype="Connector" uid="Connector-111" startpinid="Node-33-2" endpinid="Node-34-0" pointList="-124,-60,-52,-60" />
+
+<item itemtype="Connector" uid="Connector-112" startpinid="Node-34-1" endpinid="VarCapacitor-8-rPin" pointList="-52,-60,-52,-36" />
+
+<item itemtype="Connector" uid="Connector-113" startpinid="VarCapacitor-8-lPin" endpinid="Ground-9-Gnd" pointList="-52,-4,-52,12" />
+
+<item itemtype="Connector" uid="Connector-114" startpinid="Node-34-2" endpinid="Node-35-0" pointList="-52,-60,-4,-60" />
+
+<item itemtype="Connector" uid="Connector-115" startpinid="Node-35-1" endpinid="Tunnel-13-pin" pointList="-4,-60,-4,-84" />
+
+<item itemtype="Connector" uid="Connector-116" startpinid="Node-35-2" endpinid="Voltimeter-10-lPin" pointList="-4,-60,52,-60,52,-76" />
+
+<item itemtype="Connector" uid="Connector-117" startpinid="Voltimeter-10-rPin" endpinid="Ground-11-Gnd" pointList="68,-76,68,12" />
+
+</circuit>

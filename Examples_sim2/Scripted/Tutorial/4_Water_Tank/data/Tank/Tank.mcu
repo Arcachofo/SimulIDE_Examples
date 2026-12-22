@@ -1,0 +1,7 @@
+<!DOCTYPE SimulIDE>
+
+<iou name="Tank" core="scripted" script="Tank.as" linker="true" >
+
+    <ioport name="PORTA" pins="Pump,Drain,Full" />
+
+</iou>

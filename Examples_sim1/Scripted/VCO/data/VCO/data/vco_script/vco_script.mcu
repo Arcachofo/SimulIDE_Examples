@@ -1,0 +1,22 @@
+<!DOCTYPE SimulIDE>
+
+<iou name="VCO" core="scripted" script="vco_script.as" linker="true" >
+    
+  <ioport name="PORTA" pins="In" />
+    
+  <propertygroup name="Main">
+    <property name="Multiplier" type="double" add="true" />
+  </propertygroup>
+
+  <propertygroup name="Wave">
+    <property name="WaveType" label="Wave Type" type="enum" unit="Sine,Saw,Triangle,Square,Random" add="true" />
+    <property name="Phase"  label="Phase Shift" type="double" unit="_º" add="true" />
+    <property name="Quality" type="uint" unit="_Steps" add="true" />
+  </propertygroup>
+
+  <propertygroup name="Electric">
+    <property name="SemiAmpli" label="Semi Amplitude" type="double" unit="V" add="true" />
+    <property name="MidVolt"   label="Middle Voltage" type="double" unit="V" add="true" />
+  </propertygroup>
+
+</iou>

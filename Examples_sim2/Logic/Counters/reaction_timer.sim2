@@ -1,0 +1,199 @@
+<circuit version="2.1.0-RC1" rev="261222" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" anicurr="0" ansi="0" width="3200" height="2400" >
+
+<item itemtype="7 Seg BCD" CircId="7 Seg BCD-1" mainComp="false" Show_id="false" Show_Val="false" Pos="16,-56" rotation="0" hflip="1" vflip="1" label="7 Seg BCD-1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" invertPins="in4," Show_Point_Pin="false" Show_Enable_Pin="false" />
+
+<item itemtype="BinCounter" CircId="BinCounter-1" mainComp="false" Show_id="false" Show_Val="false" Pos="164,60" rotation="-90" hflip="-1" vflip="1" label="BinCounter-1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" invertPins="Pin_dir,Pin_rst," Bits="4 _bits" Max_Value="9" Parallel_input="false" RCO="true" Bidir="false" Family="Custom" SupplyV="5 V" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" InPullups="0 Ω" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Oen_Imped="1e+09 Ω" Pullups="0 Ω" Inverted="false" Open_Collector="false" pd_n="1" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="7 Seg BCD" CircId="7 Seg BCD-2" mainComp="false" Show_id="false" Show_Val="false" Pos="-16,-56" rotation="0" hflip="1" vflip="1" label="7 Seg BCD-2" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" invertPins="in4," Show_Point_Pin="false" Show_Enable_Pin="false" />
+
+<item itemtype="BinCounter" CircId="BinCounter-2" mainComp="false" Show_id="false" Show_Val="false" Pos="84,60" rotation="-90" hflip="-1" vflip="1" label="BinCounter-2" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" invertPins="Pin_clk,Pin_dir,Pin_rst," Bits="4 _bits" Max_Value="9" Parallel_input="false" RCO="true" Bidir="false" Family="Custom" SupplyV="5 V" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" InPullups="0 Ω" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Oen_Imped="1e+09 Ω" Pullups="0 Ω" Inverted="false" Open_Collector="false" pd_n="1" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="7 Seg BCD" CircId="7 Seg BCD-3" mainComp="false" Show_id="false" Show_Val="false" Pos="-48,-56" rotation="0" hflip="1" vflip="1" label="7 Seg BCD-3" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" invertPins="in4," Show_Point_Pin="false" Show_Enable_Pin="false" />
+
+<item itemtype="BinCounter" CircId="BinCounter-3" mainComp="false" Show_id="false" Show_Val="false" Pos="4,60" rotation="-90" hflip="-1" vflip="1" label="BinCounter-3" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" invertPins="Pin_clk,Pin_dir,Pin_rst," Bits="4 _bits" Max_Value="9" Parallel_input="false" RCO="true" Bidir="false" Family="Custom" SupplyV="5 V" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" InPullups="0 Ω" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Oen_Imped="1e+09 Ω" Pullups="0 Ω" Inverted="false" Open_Collector="false" pd_n="1" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="7 Seg BCD" CircId="7 Seg BCD-4" mainComp="false" Show_id="false" Show_Val="false" Pos="-80,-56" rotation="0" hflip="1" vflip="1" label="7 Seg BCD-4" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" invertPins="in4," Show_Point_Pin="true" Show_Enable_Pin="false" />
+
+<item itemtype="BinCounter" CircId="BinCounter-4" mainComp="false" Show_id="false" Show_Val="false" Pos="-76,60" rotation="-90" hflip="-1" vflip="1" label="BinCounter-4" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" invertPins="Pin_clk,Pin_dir,Pin_rst," Bits="4 _bits" Max_Value="9" Parallel_input="false" RCO="true" Bidir="false" Family="Custom" SupplyV="5 V" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" InPullups="0 Ω" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Oen_Imped="1e+09 Ω" Pullups="0 Ω" Inverted="false" Open_Collector="false" pd_n="1" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Rail" CircId="Rail-5" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="-124,-104" rotation="0" hflip="1" vflip="1" label="Rail-5" idLabPos="-16,-24" labelrot="0" valLabPos="-16.74,-8.97937" valLabRot="0" Voltage="5 V" />
+
+<item itemtype="Tunnel" CircId="Tunnel-6" mainComp="false" Show_id="false" Show_Val="false" Pos="-116,116" rotation="0" hflip="1" vflip="1" label="Tunnel-6" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="Reset" IsBus="false" />
+
+<item itemtype="Clock" CircId="Clock-7" mainComp="false" ShowProp="Freq" Show_id="true" Show_Val="true" Pos="-348,180" rotation="0" hflip="1" vflip="1" label="Hidden clock" idLabPos="-30,-32" labelrot="0" valLabPos="-20,12" valLabRot="0" Out="true" Running="true" Voltage="5 V" Freq="0.47 Hz" Always_On="true" />
+
+<item itemtype="Counter" CircId="Counter-8" mainComp="false" Show_id="true" Show_Val="false" Pos="-276,180" rotation="0" hflip="1" vflip="1" label="Wait 2 ticks" idLabPos="-30,-32" labelrot="0" valLabPos="-16,20" valLabRot="0" invertPins="in1,in2," Pin_SET="false" Max_Value="2" Family="Custom" SupplyV="5 V" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" InPullups="0 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Oen_Imped="1e+09 Ω" pd_n="1" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="FlipFlopD" CircId="FlipFlopD-9" mainComp="false" Show_id="true" Show_Val="false" Pos="-180,180" rotation="0" hflip="1" vflip="1" label="Go" idLabPos="8,-30" labelrot="0" valLabPos="-16,20" valLabRot="0" invertPins="in1,in2," UseRS="true" Trigger="Clock" Family="Custom" SupplyV="5 V" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" InPullups="0 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Oen_Imped="1e+09 Ω" pd_n="1" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="FlipFlopD" CircId="FlipFlopD-10" mainComp="false" Show_id="true" Show_Val="false" Pos="-60,236" rotation="0" hflip="1" vflip="1" label="Stop" idLabPos="8,-30" labelrot="0" valLabPos="-16,20" valLabRot="0" invertPins="in1,in2," UseRS="true" Trigger="Clock" Family="Custom" SupplyV="5 V" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" InPullups="0 Ω" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Oen_Imped="1e+09 Ω" pd_n="1" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Tunnel" CircId="Tunnel-11" mainComp="false" Show_id="false" Show_Val="false" Pos="-300,212" rotation="0" hflip="1" vflip="1" label="Tunnel-11" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="Reset" IsBus="false" />
+
+<item itemtype="Rail" CircId="Rail-12" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="-244,148" rotation="0" hflip="1" vflip="1" label="Rail-12" idLabPos="-16,-24" labelrot="0" valLabPos="-16,-26" valLabRot="0" Voltage="5 V" />
+
+<item itemtype="Tunnel" CircId="Tunnel-13" mainComp="false" Show_id="false" Show_Val="false" Pos="-172,220" rotation="0" hflip="1" vflip="1" label="Tunnel-13" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="Reset" IsBus="false" />
+
+<item itemtype="Resistor" CircId="Resistor-14" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-108,148" rotation="0" hflip="1" vflip="1" label="Resistor-14" idLabPos="-16,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Led" CircId="Led-15" mainComp="false" Show_id="true" Show_Val="false" Pos="-68,148" rotation="0" hflip="1" vflip="1" label="LIGHT" idLabPos="14,-10" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Green" Grounded="true" Threshold="2.4 V" MaxCurrent="15 mA" Resistance="0.6 Ω" />
+
+<item itemtype="And Gate" CircId="And Gate-16" mainComp="false" Show_id="false" Show_Val="false" Pos="60,188" rotation="0" hflip="1" vflip="1" label="And Gate-16" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" invertPins=" " Family="Custom" SupplyV="5 V" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" InPullups="0 Ω" Num_Inputs="3" Invert_Inputs="false" initHigh="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Oen_Imped="1e+09 Ω" Pullups="0 Ω" Open_Collector="false" pd_n="1" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Clock" CircId="Clock-17" mainComp="false" ShowProp="Freq" Show_id="true" Show_Val="true" Pos="4,148" rotation="0" hflip="1" vflip="1" label="1 ms clock" idLabPos="-32,-27" labelrot="0" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Voltage="5 V" Freq="1 kHz" Always_On="true" />
+
+<item itemtype="Rail" CircId="Rail-18" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="-140,212" rotation="0" hflip="1" vflip="1" label="Rail-18" idLabPos="-16,-24" labelrot="0" valLabPos="-16,10" valLabRot="0" Voltage="5 V" />
+
+<item itemtype="Tunnel" CircId="Tunnel-19" mainComp="false" Show_id="false" Show_Val="false" Pos="-52,276" rotation="0" hflip="1" vflip="1" label="Tunnel-19" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="Reset" IsBus="false" />
+
+<item itemtype="Rail" CircId="Rail-20" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="-380,300" rotation="0" hflip="1" vflip="1" label="Rail-20" idLabPos="-16,-24" labelrot="0" valLabPos="-16,-26" valLabRot="0" Voltage="5 V" />
+
+<item itemtype="Resistor" CircId="Resistor-21" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-332,300" rotation="0" hflip="1" vflip="1" label="Resistor-21" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="10 kΩ" />
+
+<item itemtype="Push" CircId="Push-22" mainComp="false" Show_id="true" Show_Val="false" Pos="-268,300" rotation="0" hflip="1" vflip="1" label="START" idLabPos="-20,-34" labelrot="0" valLabPos="-16,20" valLabRot="0" Variant="Normal" Norm_Close="false" DT="false" Poles="1" Key="S" />
+
+<item itemtype="Ground" CircId="Ground-23" mainComp="false" Show_id="false" Show_Val="false" Pos="-236,332" rotation="0" hflip="1" vflip="1" label="Ground-23" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Tunnel" CircId="Tunnel-24" mainComp="false" Show_id="false" Show_Val="false" Pos="-300,268" rotation="0" hflip="1" vflip="1" label="Tunnel-24" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="Reset" IsBus="false" />
+
+<item itemtype="Rail" CircId="Rail-25" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="-180,300" rotation="0" hflip="1" vflip="1" label="Rail-25" idLabPos="-16,-24" labelrot="0" valLabPos="-16,-26" valLabRot="0" Voltage="5 V" />
+
+<item itemtype="Push" CircId="Push-26" mainComp="false" Show_id="true" Show_Val="false" Pos="-132,300" rotation="0" hflip="1" vflip="1" label="STOP" idLabPos="-20,-34" labelrot="0" valLabPos="-16,20" valLabRot="0" Variant="Normal" Norm_Close="false" DT="false" Poles="1" Key="P" />
+
+<item itemtype="Resistor" CircId="Resistor-27" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-44,300" rotation="0" hflip="1" vflip="1" label="Resistor-27" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="10 kΩ" />
+
+<item itemtype="Ground" CircId="Ground-28" mainComp="false" Show_id="false" Show_Val="false" Pos="-12,332" rotation="0" hflip="1" vflip="1" label="Ground-28" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="TextComponent" CircId="TextComponent-30" mainComp="false" Show_id="false" Show_Val="false" Pos="-404,-152" rotation="0" hflip="1" vflip="1" label="TextComponent-30" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#000080" Font_Size="16 _px" Fixed_Width="false" Text="Reaction Timer" />
+
+<item itemtype="TextComponent" CircId="TextComponent-31" mainComp="false" Show_id="false" Show_Val="false" Pos="-404,-120" rotation="0" hflip="1" vflip="1" label="TextComponent-31" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="1. Click START (or press the S key).&#xa;2. Wait for the LIGHT. Nobody knows when it will come!&#xa;3. Click STOP (or press the P key) as fast as you can.&#xa;The display shows your time in seconds.&#xa;If it shows 0.000 you were too early: false start!" />
+
+<item itemtype="TextComponent" CircId="TextComponent-32" mainComp="false" Show_id="false" Show_Val="false" Pos="-404,-24" rotation="0" hflip="1" vflip="1" label="TextComponent-32" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="Simple Counter: counts 2 ticks of a hidden clock,&#xa;so the wait is always different.&#xa;4 Binary Counters: each one counts from 0 to 9.&#xa;When it goes back to 0, it advances the next one." />
+
+<item itemtype="Node" CircId="Node-1" mainComp="false" Pos="-76,116" />
+
+<item itemtype="Node" CircId="Node-2" mainComp="false" Pos="4,116" />
+
+<item itemtype="Node" CircId="Node-3" mainComp="false" Pos="84,116" />
+
+<item itemtype="Node" CircId="Node-4" mainComp="false" Pos="-212,148" />
+
+<item itemtype="Node" CircId="Node-5" mainComp="false" Pos="-132,180" />
+
+<item itemtype="Node" CircId="Node-6" mainComp="false" Pos="-100,212" />
+
+<item itemtype="Node" CircId="Node-7" mainComp="false" Pos="-300,300" />
+
+<item itemtype="Node" CircId="Node-8" mainComp="false" Pos="-84,300" />
+
+<item itemtype="Connector" uid="Connector-101" startpinid="BinCounter-1-out0" endpinid="7 Seg BCD-1-in0" pointList="172,36,172,-24,28,-24" />
+
+<item itemtype="Connector" uid="Connector-102" startpinid="BinCounter-1-out1" endpinid="7 Seg BCD-1-in1" pointList="164,36,164,-20,20,-20,20,-24" />
+
+<item itemtype="Connector" uid="Connector-103" startpinid="BinCounter-1-out2" endpinid="7 Seg BCD-1-in2" pointList="156,36,156,-16,12,-16,12,-24" />
+
+<item itemtype="Connector" uid="Connector-104" startpinid="BinCounter-1-out3" endpinid="7 Seg BCD-1-in3" pointList="148,36,148,-12,4,-12,4,-24" />
+
+<item itemtype="Connector" uid="Connector-105" startpinid="BinCounter-2-out0" endpinid="7 Seg BCD-2-in0" pointList="92,36,92,-8,-4,-8,-4,-24" />
+
+<item itemtype="Connector" uid="Connector-106" startpinid="BinCounter-2-out1" endpinid="7 Seg BCD-2-in1" pointList="84,36,84,-4,-12,-4,-12,-24" />
+
+<item itemtype="Connector" uid="Connector-107" startpinid="BinCounter-2-out2" endpinid="7 Seg BCD-2-in2" pointList="76,36,76,0,-20,0,-20,-24" />
+
+<item itemtype="Connector" uid="Connector-108" startpinid="BinCounter-2-out3" endpinid="7 Seg BCD-2-in3" pointList="68,36,68,4,-28,4,-28,-24" />
+
+<item itemtype="Connector" uid="Connector-109" startpinid="BinCounter-3-out0" endpinid="7 Seg BCD-3-in0" pointList="12,36,12,8,-36,8,-36,-24" />
+
+<item itemtype="Connector" uid="Connector-110" startpinid="BinCounter-3-out1" endpinid="7 Seg BCD-3-in1" pointList="4,36,4,12,-44,12,-44,-24" />
+
+<item itemtype="Connector" uid="Connector-111" startpinid="BinCounter-3-out2" endpinid="7 Seg BCD-3-in2" pointList="-4,36,-4,16,-52,16,-52,-24" />
+
+<item itemtype="Connector" uid="Connector-112" startpinid="BinCounter-3-out3" endpinid="7 Seg BCD-3-in3" pointList="-12,36,-12,20,-60,20,-60,-24" />
+
+<item itemtype="Connector" uid="Connector-113" startpinid="BinCounter-4-out0" endpinid="7 Seg BCD-4-in0" pointList="-68,36,-68,-24" />
+
+<item itemtype="Connector" uid="Connector-114" startpinid="BinCounter-4-out1" endpinid="7 Seg BCD-4-in1" pointList="-76,36,-76,-24" />
+
+<item itemtype="Connector" uid="Connector-115" startpinid="BinCounter-4-out2" endpinid="7 Seg BCD-4-in2" pointList="-84,36,-84,-24" />
+
+<item itemtype="Connector" uid="Connector-116" startpinid="BinCounter-4-out3" endpinid="7 Seg BCD-4-in3" pointList="-92,36,-92,-24" />
+
+<item itemtype="Connector" uid="Connector-117" startpinid="BinCounter-1-Pin_rco" endpinid="BinCounter-2-Pin_clk" pointList="132,36,132,24,108,24,108,100,92,100,92,84" />
+
+<item itemtype="Connector" uid="Connector-118" startpinid="BinCounter-2-Pin_rco" endpinid="BinCounter-3-Pin_clk" pointList="52,36,52,24,28,24,28,100,12,100,12,84" />
+
+<item itemtype="Connector" uid="Connector-119" startpinid="BinCounter-3-Pin_rco" endpinid="BinCounter-4-Pin_clk" pointList="-28,36,-28,24,-52,24,-52,100,-68,100,-68,84" />
+
+<item itemtype="Connector" uid="Connector-120" startpinid="Rail-5-outnod" endpinid="7 Seg BCD-4-in5" pointList="-108,-104,-92,-104,-92,-88" />
+
+<item itemtype="Connector" uid="Connector-121" startpinid="Tunnel-6-pin" endpinid="Node-1-0" pointList="-116,116,-76,116" />
+
+<item itemtype="Connector" uid="Connector-122" startpinid="Node-1-1" endpinid="BinCounter-4-Pin_rst" pointList="-76,116,-76,84" />
+
+<item itemtype="Connector" uid="Connector-123" startpinid="Node-1-2" endpinid="Node-2-0" pointList="-76,116,4,116" />
+
+<item itemtype="Connector" uid="Connector-124" startpinid="Node-2-1" endpinid="BinCounter-3-Pin_rst" pointList="4,116,4,84" />
+
+<item itemtype="Connector" uid="Connector-125" startpinid="Node-2-2" endpinid="Node-3-0" pointList="4,116,84,116" />
+
+<item itemtype="Connector" uid="Connector-126" startpinid="Node-3-1" endpinid="BinCounter-2-Pin_rst" pointList="84,116,84,84" />
+
+<item itemtype="Connector" uid="Connector-127" startpinid="Node-3-2" endpinid="BinCounter-1-Pin_rst" pointList="84,116,164,116,164,84" />
+
+<item itemtype="Connector" uid="Connector-128" startpinid="Clock-7-outnod" endpinid="Counter-8-in0" pointList="-332,180,-292,180" />
+
+<item itemtype="Connector" uid="Connector-129" startpinid="Counter-8-out0" endpinid="FlipFlopD-9-in3" pointList="-252,180,-228,180,-228,188,-196,188" />
+
+<item itemtype="Connector" uid="Connector-130" startpinid="Tunnel-11-pin" endpinid="Counter-8-in1" pointList="-300,212,-300,188,-292,188" />
+
+<item itemtype="Connector" uid="Connector-131" startpinid="Rail-12-outnod" endpinid="Node-4-0" pointList="-228,148,-212,148" />
+
+<item itemtype="Connector" uid="Connector-132" startpinid="Node-4-1" endpinid="FlipFlopD-9-in1" pointList="-212,148,-180,148,-180,164" />
+
+<item itemtype="Connector" uid="Connector-133" startpinid="Node-4-2" endpinid="FlipFlopD-9-in0" pointList="-212,148,-212,180,-196,180" />
+
+<item itemtype="Connector" uid="Connector-134" startpinid="Tunnel-13-pin" endpinid="FlipFlopD-9-in2" pointList="-172,220,-172,204" />
+
+<item itemtype="Connector" uid="Connector-135" startpinid="FlipFlopD-9-out0" endpinid="Node-5-0" pointList="-156,180,-132,180" />
+
+<item itemtype="Connector" uid="Connector-136" startpinid="Node-5-1" endpinid="Resistor-14-lPin" pointList="-132,180,-132,148,-124,148" />
+
+<item itemtype="Connector" uid="Connector-137" startpinid="Resistor-14-rPin" endpinid="Led-15-lPin" pointList="-92,148,-84,148" />
+
+<item itemtype="Connector" uid="Connector-138" startpinid="Node-5-2" endpinid="And Gate-16-in1" pointList="-132,180,4,180,4,188,44,188" />
+
+<item itemtype="Connector" uid="Connector-139" startpinid="Clock-17-outnod" endpinid="And Gate-16-in0" pointList="20,148,28,148,28,180,44,180" />
+
+<item itemtype="Connector" uid="Connector-140" startpinid="FlipFlopD-10-out1" endpinid="And Gate-16-in2" pointList="-36,244,20,244,20,196,44,196" />
+
+<item itemtype="Connector" uid="Connector-141" startpinid="And Gate-16-out" endpinid="BinCounter-1-Pin_clk" pointList="76,188,172,188,172,84" />
+
+<item itemtype="Connector" uid="Connector-142" startpinid="Rail-18-outnod" endpinid="Node-6-0" pointList="-124,212,-100,212" />
+
+<item itemtype="Connector" uid="Connector-143" startpinid="Node-6-1" endpinid="FlipFlopD-10-in1" pointList="-100,212,-60,212,-60,220" />
+
+<item itemtype="Connector" uid="Connector-144" startpinid="Node-6-2" endpinid="FlipFlopD-10-in0" pointList="-100,212,-100,236,-76,236" />
+
+<item itemtype="Connector" uid="Connector-145" startpinid="Tunnel-19-pin" endpinid="FlipFlopD-10-in2" pointList="-52,276,-52,260" />
+
+<item itemtype="Connector" uid="Connector-146" startpinid="Rail-20-outnod" endpinid="Resistor-21-lPin" pointList="-364,300,-348,300" />
+
+<item itemtype="Connector" uid="Connector-147" startpinid="Resistor-21-rPin" endpinid="Node-7-0" pointList="-316,300,-300,300" />
+
+<item itemtype="Connector" uid="Connector-148" startpinid="Node-7-1" endpinid="Tunnel-24-pin" pointList="-300,300,-300,268" />
+
+<item itemtype="Connector" uid="Connector-149" startpinid="Node-7-2" endpinid="Push-22-pinP0" pointList="-300,300,-284,300" />
+
+<item itemtype="Connector" uid="Connector-150" startpinid="Push-22-switch0pinN" endpinid="Ground-23-Gnd" pointList="-252,300,-236,300,-236,316" />
+
+<item itemtype="Connector" uid="Connector-151" startpinid="Rail-25-outnod" endpinid="Push-26-pinP0" pointList="-164,300,-148,300" />
+
+<item itemtype="Connector" uid="Connector-152" startpinid="Push-26-switch0pinN" endpinid="Node-8-0" pointList="-116,300,-84,300" />
+
+<item itemtype="Connector" uid="Connector-153" startpinid="Node-8-1" endpinid="FlipFlopD-10-in3" pointList="-84,300,-84,244,-76,244" />
+
+<item itemtype="Connector" uid="Connector-154" startpinid="Node-8-2" endpinid="Resistor-27-lPin" pointList="-84,300,-60,300" />
+
+<item itemtype="Connector" uid="Connector-155" startpinid="Resistor-27-rPin" endpinid="Ground-28-Gnd" pointList="-28,300,-12,300,-12,316" />
+
+</circuit>

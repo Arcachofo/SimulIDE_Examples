@@ -1,0 +1,19 @@
+<circuit version="1.1.0" rev="2083" stepSize="1000000" stepsPS="1000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="MCU" CircId="Sequencer-7" mainComp="false" Show_id="true" Show_Val="false" Pos="-68,-28" rotation="0" hflip="1" vflip="1" label="Sequencer" idLabPos="-8.14786,-15.4734" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Rail" CircId="Rail-4" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="-100,-68" rotation="90" hflip="1" vflip="1" label="Rail-4" idLabPos="-5,-10" labelrot="-90" valLabPos="-12,6" valLabRot="-90" Voltage="5 V" />
+
+<item itemtype="KeyPad" CircId="KeyPad-6" mainComp="false" Show_id="false" Show_Val="false" Pos="-100,-28" rotation="0" hflip="1" vflip="-1" label="KeyPad-6" idLabPos="-8,-16" labelrot="0" valLabPos="-16,20" valLabRot="0" Rows="2 _Buttons" Cols="1 _Buttons" Key_Labels="123" />
+
+<item itemtype="LAnalizer" CircId="LAnalizer-3" mainComp="false" Show_id="false" Show_Val="false" Pos="84,-12" rotation="0" hflip="1" vflip="1" label="LAnalizer-3" idLabPos="-90,-100" labelrot="0" valLabPos="-16,20" valLabRot="0" Basic_X="135 _Pixels" Basic_Y="135 _Pixels" BufferSize="100000 Samples" TimDiv="980465215" TimPos="0" VolDiv="0.15" Tunnels=",,,,,,,," Trigger="9" TresholdR="2.5 V" Bus="false,false,false,false,false,false,false,false," TresholdF="2.5 V" TimeStep="1000 _ps" AutoExport="false" />
+
+<item itemtype="Connector" uid="Connector-10" startpinid="Sequencer-7-PORTOOut" endpinid="LAnalizer-3-Pin0" pointList="-28,-12,-20,-12,-20,-76,-4,-76" />
+
+<item itemtype="Connector" uid="Connector-7" startpinid="Rail-4-outnod" endpinid="KeyPad-6-Pin2" pointList="-100,-52,-100,-36" />
+
+<item itemtype="Connector" uid="Connector-8" startpinid="Sequencer-7-PORTII0" endpinid="KeyPad-6-Pin0" pointList="-76,-20,-84,-20" />
+
+<item itemtype="Connector" uid="Connector-9" startpinid="Sequencer-7-PORTII1" endpinid="KeyPad-6-Pin1" pointList="-76,-4,-84,-4" />
+
+</circuit>

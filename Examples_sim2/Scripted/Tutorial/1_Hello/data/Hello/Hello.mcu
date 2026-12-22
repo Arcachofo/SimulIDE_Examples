@@ -1,0 +1,7 @@
+<!DOCTYPE SimulIDE>
+
+<iou name="Hello" core="scripted" script="Hello.as" >
+
+    <ioport name="PORTA" pins="Out" />
+
+</iou>

@@ -1,0 +1,21 @@
+<circuit version="" rev="2269" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="1" >
+
+<item itemtype="Subcircuit" CircId="Chart-1" mainComp="false" Show_id="true" Show_Val="false" Pos="-52,20" rotation="0" hflip="1" vflip="1" label="Chart-1" idLabPos="22.6515,-17.2544" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="WaveGen" CircId="WaveGen-8" mainComp="false" Show_id="false" Show_Val="false" Pos="-92,44" rotation="0" hflip="1" vflip="1" label="WaveGen-8" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Sine" Freq="1 Hz" Phase="0 _º" Steps="100 _Steps" Duty="50 _%" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="2.5 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-9" mainComp="false" Show_id="false" Show_Val="false" Pos="-92,60" rotation="0" hflip="1" vflip="1" label="WaveGen-9" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Saw" Freq="0.2 Hz" Phase="0 _º" Steps="100 _Steps" Duty="50 _%" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="2.5 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-10" mainComp="false" Show_id="false" Show_Val="false" Pos="-92,76" rotation="0" hflip="1" vflip="1" label="WaveGen-10" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Triangle" Freq="0.6 Hz" Phase="0 _º" Steps="100 _Steps" Duty="50 _%" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="2.5 V" />
+
+<item itemtype="WaveGen" CircId="WaveGen-11" mainComp="false" Show_id="false" Show_Val="false" Pos="-92,28" rotation="0" hflip="1" vflip="1" label="WaveGen-11" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Out="true" Running="true" Wave_Type="Random" Freq="0.3 Hz" Phase="0 _º" Steps="100 _Steps" Duty="20 _%" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="2.5 V" />
+
+<item itemtype="Connector" uid="Connector-18" startpinid="WaveGen-8-outnod" endpinid="Chart-1-I1" pointList="-76,44,-60,44" />
+
+<item itemtype="Connector" uid="Connector-19" startpinid="WaveGen-9-outnod" endpinid="Chart-1-I2" pointList="-76,60,-60,60" />
+
+<item itemtype="Connector" uid="Connector-20" startpinid="WaveGen-10-outnod" endpinid="Chart-1-I3" pointList="-76,76,-60,76" />
+
+<item itemtype="Connector" uid="Connector-21" startpinid="WaveGen-11-outnod" endpinid="Chart-1-I0" pointList="-76,28,-60,28" />
+
+</circuit>

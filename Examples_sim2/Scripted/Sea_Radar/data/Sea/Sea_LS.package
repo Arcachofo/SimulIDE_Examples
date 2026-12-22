@@ -1,0 +1,9 @@
+<!DOCTYPE SimulIDE>
+
+<packageB name="" width="7" height="5" background="" type="None" >
+
+    <pin type=""    xpos="-8"   ypos="8"    angle="180" length="8"  space="0"   id="Servo" label="Servo" />
+    <pin type=""    xpos="-8"   ypos="24"   angle="180" length="8"  space="0"   id="Trig"  label="Trig"  />
+    <pin type=""    xpos="64"   ypos="16"   angle="0"   length="8"  space="0"   id="Dist"  label="Dist"  />
+
+</packageB>

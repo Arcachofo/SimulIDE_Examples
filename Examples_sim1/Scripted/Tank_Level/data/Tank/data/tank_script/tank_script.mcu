@@ -1,0 +1,5 @@
+
+<iou name="Tank_script" core="scripted" script="tank_script.as" linkable="true" linker="true">
+    
+    <ioport name="PORTL" pins="L0,L1,L2,L3,L4" />
+</iou>

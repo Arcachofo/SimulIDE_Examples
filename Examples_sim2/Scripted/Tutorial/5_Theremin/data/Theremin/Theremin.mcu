@@ -1,0 +1,7 @@
+<!DOCTYPE SimulIDE>
+
+<iou name="Theremin" core="scripted" script="Theremin.as" linker="true" >
+
+    <ioport name="PORTA" pins="Out" />
+
+</iou>

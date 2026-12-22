@@ -1,0 +1,79 @@
+<circuit version="2.1.0-RC1" rev="0" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" anicurr="0" ansi="0" width="3200" height="2400" >
+
+<item itemtype="Subcircuit" CircId="Uno-1" mainComp="false" Show_id="true" Show_Val="false" Pos="-60,-100" rotation="0" hflip="1" vflip="1" label="Arduino Uno" idLabPos="-14,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Package="2- Logic Symbol">
+<mainCompProps MainCompId="mega328-109" Package="1- mega328_DIP" Frequency="16 MHz" ForceFreq="true" savePGM="false" Program="robot_memory.hex" Auto_Load="true" saveEepr="false" MainMcu="true" SerialMon="-1" />
+</item>
+
+<item itemtype="SdCard" CircId="SdCard-2" mainComp="false" Show_id="true" Show_Val="false" Pos="200,-140" rotation="0" hflip="1" vflip="1" label="SD Card" idLabPos="-24,-38" labelrot="0" valLabPos="-16,20" valLabRot="0" File="robot_card.img" />
+
+<item itemtype="Connector" uid="Connector-101" startpinid="Uno-1-10" endpinid="SdCard-2-PinCS" pointList="-4,-20,28,-20,28,-148,168,-148" />
+
+<item itemtype="Connector" uid="Connector-102" startpinid="Uno-1-11" endpinid="SdCard-2-PinDI" pointList="-4,-28,36,-28,36,-140,168,-140" />
+
+<item itemtype="Connector" uid="Connector-103" startpinid="Uno-1-13" endpinid="SdCard-2-PinCK" pointList="-4,-44,44,-44,44,-132,168,-132" />
+
+<item itemtype="Connector" uid="Connector-104" startpinid="Uno-1-12" endpinid="SdCard-2-PinDO" pointList="-4,-36,52,-36,52,-124,168,-124" />
+
+<item itemtype="Servo" CircId="Servo-3" mainComp="false" Show_id="true" Show_Val="false" Pos="200,-28" rotation="0" hflip="1" vflip="1" label="Robot arm" idLabPos="-36,-46" labelrot="0" valLabPos="-16,20" valLabRot="0" Speed="0.1 _s/60º" MinPulse="1000 _µs" MaxPulse="2000 _µs" />
+
+<item itemtype="Connector" uid="Connector-105" startpinid="Uno-1-9" endpinid="Servo-3-in2" pointList="-4,-12,152,-12" />
+
+<item itemtype="Rail" CircId="Rail-4" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="84,-44" rotation="0" hflip="1" vflip="1" label="Rail-4" idLabPos="-16,-24" labelrot="0" valLabPos="-16,-26" valLabRot="0" Voltage="5 V" />
+
+<item itemtype="Connector" uid="Connector-106" startpinid="Rail-4-outnod" endpinid="Servo-3-in0" pointList="100,-44,152,-44" />
+
+<item itemtype="Ground" CircId="Ground-5" mainComp="false" Show_id="false" Show_Val="false" Pos="124,-28" rotation="90" hflip="1" vflip="1" label="Ground-5" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Connector" uid="Connector-107" startpinid="Ground-5-Gnd" endpinid="Servo-3-in1" pointList="140,-28,152,-28" />
+
+<item itemtype="Resistor" CircId="Resistor-6" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="68,28" rotation="0" hflip="1" vflip="1" label="Resistor-6" idLabPos="-16,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Led" CircId="Led-7" mainComp="false" Show_id="true" Show_Val="false" Pos="112,28" rotation="0" hflip="1" vflip="1" label="Playing" idLabPos="14,-10" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Green" Grounded="true" Threshold="2.4 V" MaxCurrent="15 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Connector" uid="Connector-108" startpinid="Uno-1-7" endpinid="Resistor-6-lPin" pointList="-4,4,44,4,44,28,52,28" />
+
+<item itemtype="Connector" uid="Connector-109" startpinid="Resistor-6-rPin" endpinid="Led-7-lPin" pointList="84,28,96,28" />
+
+<item itemtype="Resistor" CircId="Resistor-8" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="68,68" rotation="0" hflip="1" vflip="1" label="Resistor-8" idLabPos="-16,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Led" CircId="Led-9" mainComp="false" Show_id="true" Show_Val="false" Pos="112,68" rotation="0" hflip="1" vflip="1" label="Recording" idLabPos="14,-10" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Red" Grounded="true" Threshold="2.4 V" MaxCurrent="15 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Connector" uid="Connector-110" startpinid="Uno-1-6" endpinid="Resistor-8-lPin" pointList="-4,12,36,12,36,68,52,68" />
+
+<item itemtype="Connector" uid="Connector-111" startpinid="Resistor-8-rPin" endpinid="Led-9-lPin" pointList="84,68,96,68" />
+
+<item itemtype="Push" CircId="Push-10" mainComp="false" Show_id="true" Show_Val="false" Pos="76,124" rotation="0" hflip="1" vflip="1" label="PLAY" idLabPos="-20,-29" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" DT="false" Poles="1" Key="P" />
+
+<item itemtype="Ground" CircId="Ground-11" mainComp="false" Show_id="false" Show_Val="false" Pos="124,148" rotation="0" hflip="1" vflip="1" label="Ground-11" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Connector" uid="Connector-112" startpinid="Uno-1-3" endpinid="Push-10-pinP0" pointList="-4,36,28,36,28,124,60,124" />
+
+<item itemtype="Connector" uid="Connector-113" startpinid="Push-10-switch0pinN" endpinid="Ground-11-Gnd" pointList="92,124,124,124,124,132" />
+
+<item itemtype="Push" CircId="Push-12" mainComp="false" Show_id="true" Show_Val="false" Pos="76,188" rotation="0" hflip="1" vflip="1" label="RECORD" idLabPos="-20,-29" labelrot="0" valLabPos="-16,20" valLabRot="0" Norm_Close="false" DT="false" Poles="1" Key="R" />
+
+<item itemtype="Ground" CircId="Ground-13" mainComp="false" Show_id="false" Show_Val="false" Pos="124,212" rotation="0" hflip="1" vflip="1" label="Ground-13" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Connector" uid="Connector-114" startpinid="Uno-1-2" endpinid="Push-12-pinP0" pointList="-4,44,20,44,20,188,60,188" />
+
+<item itemtype="Connector" uid="Connector-115" startpinid="Push-12-switch0pinN" endpinid="Ground-13-Gnd" pointList="92,188,124,188,124,196" />
+
+<item itemtype="Potentiometer" CircId="Potentiometer-14" mainComp="false" Show_id="true" Show_Val="false" Pos="-180,-40" rotation="-90" hflip="1" vflip="1" label="Move me!" idLabPos="16,-76" labelrot="90" valLabPos="-16,20" valLabRot="0" Resistance="10 kΩ" Value_Ohm="5 kΩ" />
+
+<item itemtype="Rail" CircId="Rail-15" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="-220,-84" rotation="0" hflip="1" vflip="1" label="Rail-15" idLabPos="-16,-24" labelrot="0" valLabPos="-16,-26" valLabRot="0" Voltage="5 V" />
+
+<item itemtype="Connector" uid="Connector-116" startpinid="Rail-15-outnod" endpinid="Potentiometer-14-PinB" pointList="-204,-84,-180,-84,-180,-56" />
+
+<item itemtype="Ground" CircId="Ground-16" mainComp="false" Show_id="false" Show_Val="false" Pos="-180,16" rotation="0" hflip="1" vflip="1" label="Ground-16" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Connector" uid="Connector-117" startpinid="Potentiometer-14-PinA" endpinid="Ground-16-Gnd" pointList="-180,-24,-180,0" />
+
+<item itemtype="Connector" uid="Connector-118" startpinid="Uno-1-A0" endpinid="Potentiometer-14-PinM" pointList="-4,-52,12,-52,12,-148,-124,-148,-124,-40,-164,-40" />
+
+<item itemtype="TextComponent" CircId="TextComponent-30" mainComp="false" Show_id="false" Show_Val="false" Pos="-404,-328" rotation="0" hflip="1" vflip="1" label="TextComponent-30" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#000080" Font_Size="16 _px" Fixed_Width="false" Text="Robot With Memory" />
+
+<item itemtype="TextComponent" CircId="TextComponent-31" mainComp="false" Show_id="false" Show_Val="false" Pos="-404,-296" rotation="0" hflip="1" vflip="1" label="TextComponent-31" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="1. Click PLAY (or press the P key): the robot repeats a movement saved in the SD card.&#xa;2. Click RECORD (or press the R key) and turn the dial: the robot learns your movement.&#xa;3. Click RECORD again to stop, then PLAY to see it repeat what you did." />
+
+<item itemtype="TextComponent" CircId="TextComponent-32" mainComp="false" Show_id="false" Show_Val="false" Pos="-404,-224" rotation="0" hflip="1" vflip="1" label="TextComponent-32" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="The movement stays in the card when you stop the simulation or close SimulIDE.&#xa;To see it: right click on the SD card, Open SD Explorer. It is a text file, MOVES.TXT." />
+
+</circuit>

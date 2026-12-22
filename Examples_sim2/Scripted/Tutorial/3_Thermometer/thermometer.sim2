@@ -1,0 +1,37 @@
+<circuit version="2.1.0-RC1" rev="0" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" anicurr="0" ansi="0" width="3200" height="2400" >
+
+<item itemtype="MCU" CircId="Thermo-1" mainComp="false" Show_id="true" Show_Val="true" Pos="0,0" rotation="0" hflip="1" vflip="1" label="Thermo" idLabPos="0,-20" labelrot="0" valLabPos="0,46" valLabRot="0" Temperature="25 _ºC" MainMcu="true" />
+
+<item itemtype="Potentiometer" CircId="Potentiometer-2" mainComp="false" Show_id="true" Show_Val="false" Pos="-120,8" rotation="0" hflip="1" vflip="1" label="Limit" idLabPos="-54,-46" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="10 kΩ" Value_Ohm="6 kΩ" Slider="true" Scale="2" />
+
+<item itemtype="Ground" CircId="Ground-3" mainComp="false" Show_id="false" Show_Val="false" Pos="-180,8" rotation="90" hflip="1" vflip="1" label="Ground-3" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Connector" uid="Connector-101" startpinid="Ground-3-Gnd" endpinid="Potentiometer-2-PinA" pointList="-164,8,-136,8" />
+
+<item itemtype="Rail" CircId="Rail-4" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="-120,-64" rotation="0" hflip="1" vflip="1" label="Rail-4" idLabPos="-16,-24" labelrot="0" valLabPos="-40,-10" valLabRot="0" Voltage="5 V" />
+
+<item itemtype="Connector" uid="Connector-102" startpinid="Rail-4-outnod" endpinid="Potentiometer-2-PinB" pointList="-104,-64,-48,-64,-48,8,-104,8" />
+
+<item itemtype="Connector" uid="Connector-103" startpinid="Potentiometer-2-PinM" endpinid="Thermo-1-Limit" pointList="-120,24,-120,48,-32,48,-32,8,-8,8" />
+
+<item itemtype="Voltimeter" CircId="Voltimeter-5" mainComp="false" Show_id="true" Show_Val="false" Pos="152,-40" rotation="0" hflip="1" vflip="1" label="Out" idLabPos="-24,-42" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Connector" uid="Connector-104" startpinid="Thermo-1-Out" endpinid="Voltimeter-5-lPin" pointList="80,8,144,8,144,-24" />
+
+<item itemtype="Ground" CircId="Ground-6" mainComp="false" Show_id="false" Show_Val="false" Pos="176,16" rotation="0" hflip="1" vflip="1" label="Ground-6" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Connector" uid="Connector-105" startpinid="Voltimeter-5-rPin" endpinid="Ground-6-Gnd" pointList="160,-24,160,-16,176,-16,176,0" />
+
+<item itemtype="Resistor" CircId="Resistor-7" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="128,64" rotation="0" hflip="1" vflip="1" label="Resistor-7" idLabPos="-16,-24" labelrot="0" valLabPos="-16,-24" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Led" CircId="Led-8" mainComp="false" Show_id="true" Show_Val="false" Pos="192,64" rotation="0" hflip="1" vflip="1" label="Fan" idLabPos="14,-10" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="true" Threshold="2 V" MaxCurrent="20 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Connector" uid="Connector-106" startpinid="Thermo-1-Fan" endpinid="Resistor-7-lPin" pointList="80,24,96,24,96,64,112,64" />
+
+<item itemtype="Connector" uid="Connector-107" startpinid="Resistor-7-rPin" endpinid="Led-8-lPin" pointList="144,64,176,64" />
+
+<item itemtype="TextComponent" CircId="TextComponent-90" mainComp="false" Show_id="false" Show_Val="false" Pos="-260,-170" rotation="0" hflip="1" vflip="1" label="TextComponent-90" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#000080" Font_Size="16 _px" Fixed_Width="false" Text="Lesson 3: Thermometer" />
+
+<item itemtype="TextComponent" CircId="TextComponent-91" mainComp="false" Show_id="false" Show_Val="false" Pos="-260,-140" rotation="0" hflip="1" vflip="1" label="TextComponent-91" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="A sensor with a property made by us: double click on it, and change Temperature.&#xa;The voltmeter shows its output, and the fan is on when it is hotter than the limit." />
+
+</circuit>

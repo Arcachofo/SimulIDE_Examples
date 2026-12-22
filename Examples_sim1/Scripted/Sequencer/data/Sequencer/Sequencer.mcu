@@ -1,0 +1,7 @@
+<!DOCTYPE SimulIDE>
+
+<iou name="sequence" core="scripted" script="Sequencer.as" >
+
+    <ioport name="PORTI" pins="I0,I1" />
+    <ioport name="PORTO" pins="Out" />
+</iou>

@@ -1,0 +1,53 @@
+<circuit version="2.1.0-RC1" rev="0" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" anicurr="0" ansi="0" width="3200" height="2400" >
+
+<item itemtype="WaveGen" CircId="WaveGen-1" mainComp="false" Show_id="true" Show_Val="false" Pos="-220,-60" rotation="0" hflip="1" vflip="1" label="Sine 4 Hz, 0-5 V" idLabPos="-64,-32" labelrot="0" valLabPos="-16,20" valLabRot="0" Running="true" Wave_Type="Sine" Freq="4 Hz" Phase="0 _º" Steps="100" Duty="50 _%" Always_On="false" Bipolar="false" Floating="false" Semi_Ampli="2.5 V" Mid_Volt="2.5 V" />
+
+<item itemtype="Rail" CircId="Rail-2" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="-180,-28" rotation="0" hflip="1" vflip="1" label="Rail-2" idLabPos="-16,-24" labelrot="0" valLabPos="-34,-9" valLabRot="0" Voltage="5 V" />
+
+<item itemtype="Potentiometer" CircId="Potentiometer-3" mainComp="false" ShowProp="Resistance" Show_id="true" Show_Val="false" Pos="-124,-4" rotation="-90" hflip="1" vflip="1" label="Threshold" idLabPos="-8,-92" labelrot="90" valLabPos="-16,20" valLabRot="0" Resistance="10 kΩ" Value_Ohm="5 kΩ" Slider="false" Scale="1" />
+
+<item itemtype="Ground" CircId="Ground-4" mainComp="false" Show_id="false" Show_Val="false" Pos="-124,36" rotation="0" hflip="1" vflip="1" label="Ground-4" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
+
+<item itemtype="Comparator" CircId="Comparator-5" mainComp="false" Show_id="true" Show_Val="false" Pos="-36,-52" rotation="0" hflip="1" vflip="1" label="Comparator" idLabPos="-28,20" labelrot="0" valLabPos="-16,20" valLabRot="0" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" Pullups="0 Ω" Inverted="false" Open_Collector="false" />
+
+<item itemtype="Resistor" CircId="Resistor-6" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="52,-52" rotation="0" hflip="1" vflip="1" label="Resistor-6" idLabPos="-16,-24" labelrot="0" valLabPos="-16,6" valLabRot="0" Resistance="330 Ω" />
+
+<item itemtype="Led" CircId="Led-7" mainComp="false" Show_id="false" Show_Val="false" Pos="100,-52" rotation="0" hflip="1" vflip="1" label="Led-7" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Red" Grounded="true" Threshold="1.8 V" MaxCurrent="20 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Oscope" CircId="Oscope-8" mainComp="false" Show_id="false" Show_Val="false" Pos="40,-200" rotation="0" hflip="1" vflip="1" label="Oscope-8" idLabPos="-90,-100" labelrot="0" valLabPos="-16,20" valLabRot="0" Basic_X="200 _px" Basic_Y="135 _px" BufferSize="600000" connectGnd="true" InputImped="10 MΩ" TimDiv="50000000000" TimPos="0,0,0,0," VolDiv="1,1,1,1," Tunnels=",,,," Trigger="4" Filter="0.1 V" AutoSC="4" Tracks="1" HideCh="false,false,false,true," VolPos="-2.5,-2.5,-2.5,0," />
+
+<item itemtype="TextComponent" CircId="TextComponent-9" mainComp="false" Show_id="false" Show_Val="false" Pos="-380,-268" rotation="0" hflip="1" vflip="1" label="TextComponent-9" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#000080" Font_Size="16 _px" Fixed_Width="false" Text="Voltage Comparator" />
+
+<item itemtype="TextComponent" CircId="TextComponent-10" mainComp="false" Show_id="false" Show_Val="false" Pos="-380,-236" rotation="0" hflip="1" vflip="1" label="TextComponent-10" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#000080" Font_Size="10 _px" Fixed_Width="false" Text="Output is high while the sine wave&#xa;is above the threshold voltage.&#xa;&#xa;Turn the potentiometer to change&#xa;the threshold and the duty cycle." />
+
+<item itemtype="Node" CircId="Node-11" mainComp="false" Pos="-92,-60" />
+
+<item itemtype="Node" CircId="Node-12" mainComp="false" Pos="-76,-44" />
+
+<item itemtype="Node" CircId="Node-13" mainComp="false" Pos="12,-52" />
+
+<item itemtype="Connector" uid="Connector-101" startpinid="WaveGen-1-outnod" endpinid="Node-11-0" pointList="-204,-60,-92,-60" />
+
+<item itemtype="Connector" uid="Connector-102" startpinid="Node-11-1" endpinid="Comparator-5-in0" pointList="-92,-60,-60,-60" />
+
+<item itemtype="Connector" uid="Connector-103" startpinid="Node-11-2" endpinid="Oscope-8-Pin0" pointList="-92,-60,-92,-248,-48,-248" />
+
+<item itemtype="Connector" uid="Connector-104" startpinid="Potentiometer-3-PinM" endpinid="Node-12-0" pointList="-108,-4,-76,-4,-76,-44" />
+
+<item itemtype="Connector" uid="Connector-105" startpinid="Node-12-1" endpinid="Comparator-5-in1" pointList="-76,-44,-60,-44" />
+
+<item itemtype="Connector" uid="Connector-106" startpinid="Node-12-2" endpinid="Oscope-8-Pin1" pointList="-76,-44,-76,-216,-48,-216" />
+
+<item itemtype="Connector" uid="Connector-107" startpinid="Comparator-5-out" endpinid="Node-13-0" pointList="-12,-52,12,-52" />
+
+<item itemtype="Connector" uid="Connector-108" startpinid="Node-13-1" endpinid="Resistor-6-lPin" pointList="12,-52,36,-52" />
+
+<item itemtype="Connector" uid="Connector-109" startpinid="Node-13-2" endpinid="Oscope-8-Pin2" pointList="12,-52,12,-104,-60,-104,-60,-184,-48,-184" />
+
+<item itemtype="Connector" uid="Connector-110" startpinid="Resistor-6-rPin" endpinid="Led-7-lPin" pointList="68,-52,84,-52" />
+
+<item itemtype="Connector" uid="Connector-111" startpinid="Rail-2-outnod" endpinid="Potentiometer-3-PinB" pointList="-164,-28,-124,-28,-124,-20" />
+
+<item itemtype="Connector" uid="Connector-112" startpinid="Potentiometer-3-PinA" endpinid="Ground-4-Gnd" pointList="-124,12,-124,20" />
+
+</circuit>

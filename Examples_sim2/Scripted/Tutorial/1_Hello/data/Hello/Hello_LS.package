@@ -1,0 +1,7 @@
+<!DOCTYPE SimulIDE>
+
+<packageB name="" width="8" height="4" background="" type="None" >
+
+    <pin type="" xpos="72" ypos="8" angle="0" length="8" space="0" id="Out" label="Out" />
+
+</packageB>
