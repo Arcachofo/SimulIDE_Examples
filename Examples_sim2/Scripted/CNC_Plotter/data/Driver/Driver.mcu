@@ -1,0 +1,7 @@
+<!DOCTYPE SimulIDE>
+
+<iou name="Driver" core="scripted" script="Driver.as" >
+
+    <ioport name="PORTA" pins="STEP,DIR,EN,A1,A2,B1,B2" />
+
+</iou>

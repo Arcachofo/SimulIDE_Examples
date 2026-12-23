@@ -1,0 +1,9 @@
+<!DOCTYPE SimulIDE>
+
+<packageB name="" width="57" height="40" background="color( 150, 165, 190 )" type="None" >
+
+    <pin type="" xpos="-8" ypos="24" angle="180" length="8" space="0" id="LimX" label="LimX" />
+    <pin type="" xpos="-8" ypos="40" angle="180" length="8" space="0" id="LimY" label="LimY" />
+    <pin type="" xpos="-8" ypos="56" angle="180" length="8" space="0" id="Paper" label="Paper" />
+
+</packageB>

@@ -1,0 +1,9 @@
+<!DOCTYPE SimulIDE>
+
+<iou name="Plotter" core="scripted" script="Plotter.as" linker="true" >
+
+    <ioport name="PORTA" pins="LimX,LimY,Paper" />
+
+    <display name="screen" width="400" height="304" embeed="true" margins="8,8,8,48" />
+
+</iou>
