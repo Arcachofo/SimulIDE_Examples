@@ -1,0 +1,17 @@
+<!DOCTYPE SimulIDE>
+
+<packageB name="" width="47" height="42" background="color( 150, 165, 190 )" type="None" >
+
+    <pin type="" xpos="-8" ypos="24" angle="180" length="8" space="0" id="MainR" label="MainR" />
+    <pin type="" xpos="-8" ypos="40" angle="180" length="8" space="0" id="MainY" label="MainY" />
+    <pin type="" xpos="-8" ypos="56" angle="180" length="8" space="0" id="MainG" label="MainG" />
+    <pin type="" xpos="-8" ypos="88" angle="180" length="8" space="0" id="SideR" label="SideR" />
+    <pin type="" xpos="-8" ypos="104" angle="180" length="8" space="0" id="SideY" label="SideY" />
+    <pin type="" xpos="-8" ypos="120" angle="180" length="8" space="0" id="SideG" label="SideG" />
+    <pin type="" xpos="-8" ypos="152" angle="180" length="8" space="0" id="Walk" label="Walk" />
+    <pin type="" xpos="-8" ypos="168" angle="180" length="8" space="0" id="Stop" label="Stop" />
+    <pin type="" xpos="-8" ypos="200" angle="180" length="8" space="0" id="Button" label="Button" />
+    <pin type="" xpos="-8" ypos="216" angle="180" length="8" space="0" id="Car" label="Car" />
+    <pin type="" xpos="-8" ypos="232" angle="180" length="8" space="0" id="Traffic" label="Traffic" />
+
+</packageB>

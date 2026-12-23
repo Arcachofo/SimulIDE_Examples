@@ -1,0 +1,347 @@
+<circuit version="2.1.0-RC1" rev="261223" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" anicurr="0" ansi="0" width="3200" height="2400" >
+
+<item itemtype="TextComponent" CircId="TextComponent-1" mainComp="false" Show_id="false" Show_Val="false" Pos="-352,-248" rotation="0" hflip="1" vflip="1" label="TextComponent-1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#000080" Font_Size="24 _px" Fixed_Width="false" Text="Traffic Light" />
+
+<item itemtype="TextComponent" CircId="TextComponent-2" mainComp="false" Show_id="false" Show_Val="false" Pos="-352,-204" rotation="0" hflip="1" vflip="1" label="TextComponent-2" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#a00000" Font_Size="14 _px" Fixed_Width="false" Text="Press the button (key P): a pedestrian arrives.&#xa;Turn on Night (key N): flashing yellow.&#xa;Traffic: how many cars." />
+
+<item itemtype="TextComponent" CircId="TextComponent-3" mainComp="false" Show_id="false" Show_Val="false" Pos="-352,272" rotation="0" hflip="1" vflip="1" label="TextComponent-3" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#606060" Font_Size="11 _px" Fixed_Width="false" Text="The main street is green until someone needs to cross.&#xa;The side street gets green only when its sensor detects a car.&#xa;&#xa;The drivers read the real voltage of the lights.&#xa;Do you want to see a crash? In the Crossing, change&#xa;the name of the tunnel SIDE G to MAIN G: green for all!" />
+
+<item itemtype="Subcircuit" CircId="Uno-4" mainComp="false" Show_id="true" Show_Val="false" Pos="0,0" rotation="0" hflip="1" vflip="1" label="Arduino Uno" idLabPos="-14,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Package="2- Logic Symbol">
+<mainCompProps MainCompId="mega328-109" Package="1- mega328_DIP" Frequency="16 MHz" ForceFreq="true" savePGM="false" Program="traffic_light.hex" Auto_Load="true" saveEepr="false" MainMcu="true" SerialMon="-1" />
+</item>
+
+<item itemtype="Tunnel" CircId="Tunnel-5" mainComp="false" Show_id="false" Show_Val="false" Pos="72,144" rotation="0" hflip="-1" vflip="1" label="Tunnel-5" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="BUTTON" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-6" mainComp="false" Show_id="false" Show_Val="false" Pos="72,136" rotation="0" hflip="-1" vflip="1" label="Tunnel-6" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="BEEP" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-7" mainComp="false" Show_id="false" Show_Val="false" Pos="72,128" rotation="0" hflip="-1" vflip="1" label="Tunnel-7" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="CAR" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-8" mainComp="false" Show_id="false" Show_Val="false" Pos="72,120" rotation="0" hflip="-1" vflip="1" label="Tunnel-8" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="NIGHT" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-9" mainComp="false" Show_id="false" Show_Val="false" Pos="72,112" rotation="0" hflip="-1" vflip="1" label="Tunnel-9" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="WALK" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-10" mainComp="false" Show_id="false" Show_Val="false" Pos="72,104" rotation="0" hflip="-1" vflip="1" label="Tunnel-10" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="STOP" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-11" mainComp="false" Show_id="false" Show_Val="false" Pos="72,96" rotation="0" hflip="-1" vflip="1" label="Tunnel-11" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="MAIN R" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-12" mainComp="false" Show_id="false" Show_Val="false" Pos="72,88" rotation="0" hflip="-1" vflip="1" label="Tunnel-12" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="MAIN Y" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-13" mainComp="false" Show_id="false" Show_Val="false" Pos="72,80" rotation="0" hflip="-1" vflip="1" label="Tunnel-13" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="MAIN G" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-14" mainComp="false" Show_id="false" Show_Val="false" Pos="72,72" rotation="0" hflip="-1" vflip="1" label="Tunnel-14" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="SIDE R" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-15" mainComp="false" Show_id="false" Show_Val="false" Pos="72,64" rotation="0" hflip="-1" vflip="1" label="Tunnel-15" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="SIDE Y" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-16" mainComp="false" Show_id="false" Show_Val="false" Pos="72,56" rotation="0" hflip="-1" vflip="1" label="Tunnel-16" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="SIDE G" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-17" mainComp="false" Show_id="false" Show_Val="false" Pos="72,48" rotation="0" hflip="-1" vflip="1" label="Tunnel-17" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="D0" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-18" mainComp="false" Show_id="false" Show_Val="false" Pos="72,40" rotation="0" hflip="-1" vflip="1" label="Tunnel-18" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="D1" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-19" mainComp="false" Show_id="false" Show_Val="false" Pos="72,32" rotation="0" hflip="-1" vflip="1" label="Tunnel-19" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="D2" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-20" mainComp="false" Show_id="false" Show_Val="false" Pos="72,24" rotation="0" hflip="-1" vflip="1" label="Tunnel-20" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="D3" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-21" mainComp="false" Show_id="false" Show_Val="false" Pos="72,16" rotation="0" hflip="-1" vflip="1" label="Tunnel-21" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="OFF" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-22" mainComp="false" Show_id="false" Show_Val="false" Pos="72,8" rotation="0" hflip="-1" vflip="1" label="Tunnel-22" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="WAIT" IsBus="false" />
+
+<item itemtype="Rectangle" CircId="Rectangle-23" mainComp="false" Show_id="false" Show_Val="false" Pos="296,-104" rotation="0" hflip="1" vflip="1" label="Rectangle-23" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" H_size="32 _px" V_size="80 _px" Border="1 _px" Z_Value="-1" Color="#202428" Opacity="1" />
+
+<item itemtype="TextComponent" CircId="TextComponent-24" mainComp="false" Show_id="false" Show_Val="false" Pos="272,-168" rotation="0" hflip="1" vflip="1" label="TextComponent-24" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#000080" Font_Size="11 _px" Fixed_Width="false" Text="Main street" />
+
+<item itemtype="Tunnel" CircId="Tunnel-25" mainComp="false" Show_id="false" Show_Val="false" Pos="196,-128" rotation="0" hflip="1" vflip="1" label="Tunnel-25" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="MAIN R" IsBus="false" />
+
+<item itemtype="Resistor" CircId="Resistor-26" mainComp="false" Show_id="false" Show_Val="false" Pos="236,-128" rotation="0" hflip="1" vflip="1" label="Resistor-26" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Led" CircId="Led-27" mainComp="false" Show_id="false" Show_Val="false" Pos="296,-128" rotation="0" hflip="1" vflip="1" label="Led-27" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Red" Grounded="true" Threshold="2 V" MaxCurrent="15 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Tunnel" CircId="Tunnel-28" mainComp="false" Show_id="false" Show_Val="false" Pos="196,-104" rotation="0" hflip="1" vflip="1" label="Tunnel-28" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="MAIN Y" IsBus="false" />
+
+<item itemtype="Resistor" CircId="Resistor-29" mainComp="false" Show_id="false" Show_Val="false" Pos="236,-104" rotation="0" hflip="1" vflip="1" label="Resistor-29" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Led" CircId="Led-30" mainComp="false" Show_id="false" Show_Val="false" Pos="296,-104" rotation="0" hflip="1" vflip="1" label="Led-30" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="true" Threshold="2 V" MaxCurrent="15 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Tunnel" CircId="Tunnel-31" mainComp="false" Show_id="false" Show_Val="false" Pos="196,-80" rotation="0" hflip="1" vflip="1" label="Tunnel-31" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="MAIN G" IsBus="false" />
+
+<item itemtype="Resistor" CircId="Resistor-32" mainComp="false" Show_id="false" Show_Val="false" Pos="236,-80" rotation="0" hflip="1" vflip="1" label="Resistor-32" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Led" CircId="Led-33" mainComp="false" Show_id="false" Show_Val="false" Pos="296,-80" rotation="0" hflip="1" vflip="1" label="Led-33" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Green" Grounded="true" Threshold="2 V" MaxCurrent="15 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Rectangle" CircId="Rectangle-34" mainComp="false" Show_id="false" Show_Val="false" Pos="296,8" rotation="0" hflip="1" vflip="1" label="Rectangle-34" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" H_size="32 _px" V_size="80 _px" Border="1 _px" Z_Value="-1" Color="#202428" Opacity="1" />
+
+<item itemtype="TextComponent" CircId="TextComponent-35" mainComp="false" Show_id="false" Show_Val="false" Pos="272,-56" rotation="0" hflip="1" vflip="1" label="TextComponent-35" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#000080" Font_Size="11 _px" Fixed_Width="false" Text="Side street" />
+
+<item itemtype="Tunnel" CircId="Tunnel-36" mainComp="false" Show_id="false" Show_Val="false" Pos="196,-16" rotation="0" hflip="1" vflip="1" label="Tunnel-36" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="SIDE R" IsBus="false" />
+
+<item itemtype="Resistor" CircId="Resistor-37" mainComp="false" Show_id="false" Show_Val="false" Pos="236,-16" rotation="0" hflip="1" vflip="1" label="Resistor-37" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Led" CircId="Led-38" mainComp="false" Show_id="false" Show_Val="false" Pos="296,-16" rotation="0" hflip="1" vflip="1" label="Led-38" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Red" Grounded="true" Threshold="2 V" MaxCurrent="15 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Tunnel" CircId="Tunnel-39" mainComp="false" Show_id="false" Show_Val="false" Pos="196,8" rotation="0" hflip="1" vflip="1" label="Tunnel-39" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="SIDE Y" IsBus="false" />
+
+<item itemtype="Resistor" CircId="Resistor-40" mainComp="false" Show_id="false" Show_Val="false" Pos="236,8" rotation="0" hflip="1" vflip="1" label="Resistor-40" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Led" CircId="Led-41" mainComp="false" Show_id="false" Show_Val="false" Pos="296,8" rotation="0" hflip="1" vflip="1" label="Led-41" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="true" Threshold="2 V" MaxCurrent="15 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Tunnel" CircId="Tunnel-42" mainComp="false" Show_id="false" Show_Val="false" Pos="196,32" rotation="0" hflip="1" vflip="1" label="Tunnel-42" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="SIDE G" IsBus="false" />
+
+<item itemtype="Resistor" CircId="Resistor-43" mainComp="false" Show_id="false" Show_Val="false" Pos="236,32" rotation="0" hflip="1" vflip="1" label="Resistor-43" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Led" CircId="Led-44" mainComp="false" Show_id="false" Show_Val="false" Pos="296,32" rotation="0" hflip="1" vflip="1" label="Led-44" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Green" Grounded="true" Threshold="2 V" MaxCurrent="15 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Rectangle" CircId="Rectangle-45" mainComp="false" Show_id="false" Show_Val="false" Pos="296,108" rotation="0" hflip="1" vflip="1" label="Rectangle-45" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" H_size="32 _px" V_size="56 _px" Border="1 _px" Z_Value="-1" Color="#202428" Opacity="1" />
+
+<item itemtype="TextComponent" CircId="TextComponent-46" mainComp="false" Show_id="false" Show_Val="false" Pos="272,56" rotation="0" hflip="1" vflip="1" label="TextComponent-46" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#000080" Font_Size="11 _px" Fixed_Width="false" Text="Pedestrians" />
+
+<item itemtype="Tunnel" CircId="Tunnel-47" mainComp="false" Show_id="false" Show_Val="false" Pos="196,96" rotation="0" hflip="1" vflip="1" label="Tunnel-47" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="STOP" IsBus="false" />
+
+<item itemtype="Resistor" CircId="Resistor-48" mainComp="false" Show_id="false" Show_Val="false" Pos="236,96" rotation="0" hflip="1" vflip="1" label="Resistor-48" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Led" CircId="Led-49" mainComp="false" Show_id="false" Show_Val="false" Pos="296,96" rotation="0" hflip="1" vflip="1" label="Led-49" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Red" Grounded="true" Threshold="2 V" MaxCurrent="15 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Tunnel" CircId="Tunnel-50" mainComp="false" Show_id="false" Show_Val="false" Pos="196,120" rotation="0" hflip="1" vflip="1" label="Tunnel-50" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="WALK" IsBus="false" />
+
+<item itemtype="Resistor" CircId="Resistor-51" mainComp="false" Show_id="false" Show_Val="false" Pos="236,120" rotation="0" hflip="1" vflip="1" label="Resistor-51" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Led" CircId="Led-52" mainComp="false" Show_id="false" Show_Val="false" Pos="296,120" rotation="0" hflip="1" vflip="1" label="Led-52" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Green" Grounded="true" Threshold="2 V" MaxCurrent="15 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Rectangle" CircId="Rectangle-53" mainComp="false" Show_id="false" Show_Val="false" Pos="296,184" rotation="0" hflip="1" vflip="1" label="Rectangle-53" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" H_size="32 _px" V_size="32 _px" Border="1 _px" Z_Value="-1" Color="#202428" Opacity="1" />
+
+<item itemtype="TextComponent" CircId="TextComponent-54" mainComp="false" Show_id="false" Show_Val="false" Pos="272,144" rotation="0" hflip="1" vflip="1" label="TextComponent-54" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#000080" Font_Size="11 _px" Fixed_Width="false" Text="Wait" />
+
+<item itemtype="Tunnel" CircId="Tunnel-55" mainComp="false" Show_id="false" Show_Val="false" Pos="196,184" rotation="0" hflip="1" vflip="1" label="Tunnel-55" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="WAIT" IsBus="false" />
+
+<item itemtype="Resistor" CircId="Resistor-56" mainComp="false" Show_id="false" Show_Val="false" Pos="236,184" rotation="0" hflip="1" vflip="1" label="Resistor-56" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="220 Ω" />
+
+<item itemtype="Led" CircId="Led-57" mainComp="false" Show_id="false" Show_Val="false" Pos="296,184" rotation="0" hflip="1" vflip="1" label="Led-57" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Orange" Grounded="true" Threshold="2 V" MaxCurrent="15 mA" Resistance="0.6 Ω" />
+
+<item itemtype="BcdTo7S" CircId="BcdTo7S-58" mainComp="false" Show_id="false" Show_Val="false" Pos="236,264" rotation="0" hflip="1" vflip="1" label="BcdTo7S-58" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Seven Segment" CircId="Seven Segment-59" mainComp="false" Show_id="false" Show_Val="false" Pos="324,264" rotation="0" hflip="1" vflip="1" label="Seven Segment-59" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" NumDisplays="1" Vertical_Pins="false" CommonCathode="true" Threshold="2 V" MaxCurrent="5 mA" Resistance="560 Ω" />
+
+<item itemtype="Tunnel" CircId="Tunnel-60" mainComp="false" Show_id="false" Show_Val="false" Pos="196,256" rotation="0" hflip="1" vflip="1" label="Tunnel-60" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="D0" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-61" mainComp="false" Show_id="false" Show_Val="false" Pos="196,264" rotation="0" hflip="1" vflip="1" label="Tunnel-61" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="D1" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-62" mainComp="false" Show_id="false" Show_Val="false" Pos="196,272" rotation="0" hflip="1" vflip="1" label="Tunnel-62" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="D2" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-63" mainComp="false" Show_id="false" Show_Val="false" Pos="196,280" rotation="0" hflip="1" vflip="1" label="Tunnel-63" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="D3" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-64" mainComp="false" Show_id="false" Show_Val="false" Pos="356,312" rotation="0" hflip="-1" vflip="1" label="Tunnel-64" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="OFF" IsBus="false" />
+
+<item itemtype="TextComponent" CircId="TextComponent-65" mainComp="false" Show_id="false" Show_Val="false" Pos="300,204" rotation="0" hflip="1" vflip="1" label="TextComponent-65" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#000080" Font_Size="11 _px" Fixed_Width="false" Text="Countdown" />
+
+<item itemtype="AudioOut" CircId="AudioOut-66" mainComp="false" Show_id="true" Show_Val="false" Pos="236,360" rotation="0" hflip="1" vflip="1" label="Beep" idLabPos="-14,-40" labelrot="0" valLabPos="-16,20" valLabRot="0" Buzzer="false" Impedance="1 kΩ" />
+
+<item itemtype="Tunnel" CircId="Tunnel-67" mainComp="false" Show_id="false" Show_Val="false" Pos="204,352" rotation="0" hflip="1" vflip="1" label="Tunnel-67" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="BEEP" IsBus="false" />
+
+<item itemtype="Ground" CircId="Ground-68" mainComp="false" Show_id="false" Show_Val="false" Pos="204,392" rotation="0" hflip="1" vflip="1" label="Ground-68" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Push" CircId="Push-69" mainComp="false" Show_id="true" Show_Val="false" Pos="-220,32" rotation="0" hflip="1" vflip="1" label="Button" idLabPos="-14,-36" labelrot="0" valLabPos="-16,20" valLabRot="0" Variant="Normal" Norm_Close="false" DT="false" Poles="1" Key="P" />
+
+<item itemtype="Ground" CircId="Ground-70" mainComp="false" Show_id="false" Show_Val="false" Pos="-260,64" rotation="0" hflip="1" vflip="1" label="Ground-70" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Tunnel" CircId="Tunnel-71" mainComp="false" Show_id="false" Show_Val="false" Pos="-188,32" rotation="0" hflip="-1" vflip="1" label="Tunnel-71" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="BUTTON" IsBus="false" />
+
+<item itemtype="Switch" CircId="Switch-72" mainComp="false" Show_id="true" Show_Val="false" Pos="-220,112" rotation="0" hflip="1" vflip="1" label="Night" idLabPos="-14,-36" labelrot="0" valLabPos="-16,20" valLabRot="0" Checked="false" Norm_Close="false" DT="false" Poles="1" Key="N" />
+
+<item itemtype="Ground" CircId="Ground-73" mainComp="false" Show_id="false" Show_Val="false" Pos="-260,144" rotation="0" hflip="1" vflip="1" label="Ground-73" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Tunnel" CircId="Tunnel-74" mainComp="false" Show_id="false" Show_Val="false" Pos="-188,112" rotation="0" hflip="-1" vflip="1" label="Tunnel-74" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="NIGHT" IsBus="false" />
+
+<item itemtype="Potentiometer" CircId="Potentiometer-75" mainComp="false" Show_id="true" Show_Val="false" Pos="-220,200" rotation="0" hflip="1" vflip="1" label="Traffic" idLabPos="-18,-48" labelrot="0" valLabPos="-16,20" valLabRot="0" Resistance="10 kΩ" Value_Ohm="6 kΩ" Slider="false" Scale="1" />
+
+<item itemtype="Rail" CircId="Rail-76" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="-156,200" rotation="0" hflip="-1" vflip="1" label="Rail-76" idLabPos="-16,-24" labelrot="0" valLabPos="-10,-24" valLabRot="0" Voltage="5 V" />
+
+<item itemtype="Ground" CircId="Ground-77" mainComp="false" Show_id="false" Show_Val="false" Pos="-260,232" rotation="0" hflip="1" vflip="1" label="Ground-77" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Tunnel" CircId="Tunnel-78" mainComp="false" Show_id="false" Show_Val="false" Pos="-204,232" rotation="0" hflip="-1" vflip="1" label="Tunnel-78" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="TRAFFIC" IsBus="false" />
+
+<item itemtype="Rectangle" CircId="Rectangle-79" mainComp="false" Show_id="false" Show_Val="false" Pos="540,40" rotation="0" hflip="1" vflip="1" label="Rectangle-79" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" H_size="14 _px" V_size="28 _px" Border="0 _px" Z_Value="5" Color="#d03030" Opacity="0" />
+
+<item itemtype="Rectangle" CircId="Rectangle-80" mainComp="false" Show_id="false" Show_Val="false" Pos="568,40" rotation="0" hflip="1" vflip="1" label="Rectangle-80" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" H_size="14 _px" V_size="28 _px" Border="0 _px" Z_Value="5" Color="#d03030" Opacity="0" />
+
+<item itemtype="Rectangle" CircId="Rectangle-81" mainComp="false" Show_id="false" Show_Val="false" Pos="596,40" rotation="0" hflip="1" vflip="1" label="Rectangle-81" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" H_size="14 _px" V_size="28 _px" Border="0 _px" Z_Value="5" Color="#d03030" Opacity="0" />
+
+<item itemtype="Rectangle" CircId="Rectangle-82" mainComp="false" Show_id="false" Show_Val="false" Pos="624,40" rotation="0" hflip="1" vflip="1" label="Rectangle-82" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" H_size="14 _px" V_size="28 _px" Border="0 _px" Z_Value="5" Color="#d03030" Opacity="0" />
+
+<item itemtype="Rectangle" CircId="Rectangle-83" mainComp="false" Show_id="false" Show_Val="false" Pos="652,40" rotation="0" hflip="1" vflip="1" label="Rectangle-83" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" H_size="14 _px" V_size="28 _px" Border="0 _px" Z_Value="5" Color="#d03030" Opacity="0" />
+
+<item itemtype="Rectangle" CircId="Rectangle-84" mainComp="false" Show_id="false" Show_Val="false" Pos="680,40" rotation="0" hflip="1" vflip="1" label="Rectangle-84" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" H_size="14 _px" V_size="28 _px" Border="0 _px" Z_Value="5" Color="#d03030" Opacity="0" />
+
+<item itemtype="Rectangle" CircId="Rectangle-85" mainComp="false" Show_id="false" Show_Val="false" Pos="708,40" rotation="0" hflip="1" vflip="1" label="Rectangle-85" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" H_size="14 _px" V_size="28 _px" Border="0 _px" Z_Value="5" Color="#d03030" Opacity="0" />
+
+<item itemtype="Rectangle" CircId="Rectangle-86" mainComp="false" Show_id="false" Show_Val="false" Pos="736,40" rotation="0" hflip="1" vflip="1" label="Rectangle-86" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" H_size="14 _px" V_size="28 _px" Border="0 _px" Z_Value="5" Color="#d03030" Opacity="0" />
+
+<item itemtype="Rectangle" CircId="Rectangle-87" mainComp="false" Show_id="false" Show_Val="false" Pos="764,40" rotation="0" hflip="1" vflip="1" label="Rectangle-87" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" H_size="14 _px" V_size="28 _px" Border="0 _px" Z_Value="5" Color="#d03030" Opacity="0" />
+
+<item itemtype="Rectangle" CircId="Rectangle-88" mainComp="false" Show_id="false" Show_Val="false" Pos="792,40" rotation="0" hflip="1" vflip="1" label="Rectangle-88" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" H_size="14 _px" V_size="28 _px" Border="0 _px" Z_Value="5" Color="#d03030" Opacity="0" />
+
+<item itemtype="Ellipse" CircId="Ellipse-89" mainComp="false" Show_id="false" Show_Val="false" Pos="632,-24" rotation="0" hflip="1" vflip="1" label="Ellipse-89" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" H_size="9 _px" V_size="9 _px" Border="0 _px" Z_Value="6" Color="#ffe0a0" Opacity="0" />
+
+<item itemtype="Ellipse" CircId="Ellipse-90" mainComp="false" Show_id="false" Show_Val="false" Pos="644,-24" rotation="0" hflip="1" vflip="1" label="Ellipse-90" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" H_size="9 _px" V_size="9 _px" Border="0 _px" Z_Value="6" Color="#ffe0a0" Opacity="0" />
+
+<item itemtype="Ellipse" CircId="Ellipse-91" mainComp="false" Show_id="false" Show_Val="false" Pos="656,-24" rotation="0" hflip="1" vflip="1" label="Ellipse-91" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" H_size="9 _px" V_size="9 _px" Border="0 _px" Z_Value="6" Color="#ffe0a0" Opacity="0" />
+
+<item itemtype="MCU" CircId="Crossing-92" mainComp="false" Show_id="true" Show_Val="false" Pos="472,-136" rotation="0" hflip="1" vflip="1" label="Crossing (script)" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Links="Rectangle-79,Rectangle-80,Rectangle-81,Rectangle-82,Rectangle-83,Rectangle-84,Rectangle-85,Rectangle-86,Rectangle-87,Rectangle-88,Ellipse-89,Ellipse-90,Ellipse-91," />
+
+<item itemtype="Tunnel" CircId="Tunnel-93" mainComp="false" Show_id="false" Show_Val="false" Pos="448,-112" rotation="0" hflip="1" vflip="1" label="Tunnel-93" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="MAIN R" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-94" mainComp="false" Show_id="false" Show_Val="false" Pos="448,-96" rotation="0" hflip="1" vflip="1" label="Tunnel-94" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="MAIN Y" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-95" mainComp="false" Show_id="false" Show_Val="false" Pos="448,-80" rotation="0" hflip="1" vflip="1" label="Tunnel-95" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="MAIN G" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-96" mainComp="false" Show_id="false" Show_Val="false" Pos="448,-48" rotation="0" hflip="1" vflip="1" label="Tunnel-96" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="SIDE R" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-97" mainComp="false" Show_id="false" Show_Val="false" Pos="448,-32" rotation="0" hflip="1" vflip="1" label="Tunnel-97" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="SIDE Y" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-98" mainComp="false" Show_id="false" Show_Val="false" Pos="448,-16" rotation="0" hflip="1" vflip="1" label="Tunnel-98" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="SIDE G" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-99" mainComp="false" Show_id="false" Show_Val="false" Pos="448,16" rotation="0" hflip="1" vflip="1" label="Tunnel-99" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="WALK" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-100" mainComp="false" Show_id="false" Show_Val="false" Pos="448,32" rotation="0" hflip="1" vflip="1" label="Tunnel-100" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="STOP" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-101" mainComp="false" Show_id="false" Show_Val="false" Pos="448,64" rotation="0" hflip="1" vflip="1" label="Tunnel-101" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="BUTTON" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-102" mainComp="false" Show_id="false" Show_Val="false" Pos="448,80" rotation="0" hflip="1" vflip="1" label="Tunnel-102" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="CAR" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-103" mainComp="false" Show_id="false" Show_Val="false" Pos="448,96" rotation="0" hflip="1" vflip="1" label="Tunnel-103" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="TRAFFIC" IsBus="false" />
+
+<item itemtype="Connector" uid="Connector-104" startpinid="Uno-4-2" endpinid="Tunnel-5-pin" pointList="56,144,72,144" />
+
+<item itemtype="Connector" uid="Connector-105" startpinid="Uno-4-3" endpinid="Tunnel-6-pin" pointList="56,136,72,136" />
+
+<item itemtype="Connector" uid="Connector-106" startpinid="Uno-4-4" endpinid="Tunnel-7-pin" pointList="56,128,72,128" />
+
+<item itemtype="Connector" uid="Connector-107" startpinid="Uno-4-5" endpinid="Tunnel-8-pin" pointList="56,120,72,120" />
+
+<item itemtype="Connector" uid="Connector-108" startpinid="Uno-4-6" endpinid="Tunnel-9-pin" pointList="56,112,72,112" />
+
+<item itemtype="Connector" uid="Connector-109" startpinid="Uno-4-7" endpinid="Tunnel-10-pin" pointList="56,104,72,104" />
+
+<item itemtype="Connector" uid="Connector-110" startpinid="Uno-4-8" endpinid="Tunnel-11-pin" pointList="56,96,72,96" />
+
+<item itemtype="Connector" uid="Connector-111" startpinid="Uno-4-9" endpinid="Tunnel-12-pin" pointList="56,88,72,88" />
+
+<item itemtype="Connector" uid="Connector-112" startpinid="Uno-4-10" endpinid="Tunnel-13-pin" pointList="56,80,72,80" />
+
+<item itemtype="Connector" uid="Connector-113" startpinid="Uno-4-11" endpinid="Tunnel-14-pin" pointList="56,72,72,72" />
+
+<item itemtype="Connector" uid="Connector-114" startpinid="Uno-4-12" endpinid="Tunnel-15-pin" pointList="56,64,72,64" />
+
+<item itemtype="Connector" uid="Connector-115" startpinid="Uno-4-13" endpinid="Tunnel-16-pin" pointList="56,56,72,56" />
+
+<item itemtype="Connector" uid="Connector-116" startpinid="Uno-4-A0" endpinid="Tunnel-17-pin" pointList="56,48,72,48" />
+
+<item itemtype="Connector" uid="Connector-117" startpinid="Uno-4-A1" endpinid="Tunnel-18-pin" pointList="56,40,72,40" />
+
+<item itemtype="Connector" uid="Connector-118" startpinid="Uno-4-A2" endpinid="Tunnel-19-pin" pointList="56,32,72,32" />
+
+<item itemtype="Connector" uid="Connector-119" startpinid="Uno-4-A3" endpinid="Tunnel-20-pin" pointList="56,24,72,24" />
+
+<item itemtype="Connector" uid="Connector-120" startpinid="Uno-4-A4" endpinid="Tunnel-21-pin" pointList="56,16,72,16" />
+
+<item itemtype="Connector" uid="Connector-121" startpinid="Uno-4-A5" endpinid="Tunnel-22-pin" pointList="56,8,72,8" />
+
+<item itemtype="Connector" uid="Connector-122" startpinid="Tunnel-25-pin" endpinid="Resistor-26-lPin" pointList="196,-128,220,-128" />
+
+<item itemtype="Connector" uid="Connector-123" startpinid="Resistor-26-rPin" endpinid="Led-27-lPin" pointList="252,-128,280,-128" />
+
+<item itemtype="Connector" uid="Connector-124" startpinid="Tunnel-28-pin" endpinid="Resistor-29-lPin" pointList="196,-104,220,-104" />
+
+<item itemtype="Connector" uid="Connector-125" startpinid="Resistor-29-rPin" endpinid="Led-30-lPin" pointList="252,-104,280,-104" />
+
+<item itemtype="Connector" uid="Connector-126" startpinid="Tunnel-31-pin" endpinid="Resistor-32-lPin" pointList="196,-80,220,-80" />
+
+<item itemtype="Connector" uid="Connector-127" startpinid="Resistor-32-rPin" endpinid="Led-33-lPin" pointList="252,-80,280,-80" />
+
+<item itemtype="Connector" uid="Connector-128" startpinid="Tunnel-36-pin" endpinid="Resistor-37-lPin" pointList="196,-16,220,-16" />
+
+<item itemtype="Connector" uid="Connector-129" startpinid="Resistor-37-rPin" endpinid="Led-38-lPin" pointList="252,-16,280,-16" />
+
+<item itemtype="Connector" uid="Connector-130" startpinid="Tunnel-39-pin" endpinid="Resistor-40-lPin" pointList="196,8,220,8" />
+
+<item itemtype="Connector" uid="Connector-131" startpinid="Resistor-40-rPin" endpinid="Led-41-lPin" pointList="252,8,280,8" />
+
+<item itemtype="Connector" uid="Connector-132" startpinid="Tunnel-42-pin" endpinid="Resistor-43-lPin" pointList="196,32,220,32" />
+
+<item itemtype="Connector" uid="Connector-133" startpinid="Resistor-43-rPin" endpinid="Led-44-lPin" pointList="252,32,280,32" />
+
+<item itemtype="Connector" uid="Connector-134" startpinid="Tunnel-47-pin" endpinid="Resistor-48-lPin" pointList="196,96,220,96" />
+
+<item itemtype="Connector" uid="Connector-135" startpinid="Resistor-48-rPin" endpinid="Led-49-lPin" pointList="252,96,280,96" />
+
+<item itemtype="Connector" uid="Connector-136" startpinid="Tunnel-50-pin" endpinid="Resistor-51-lPin" pointList="196,120,220,120" />
+
+<item itemtype="Connector" uid="Connector-137" startpinid="Resistor-51-rPin" endpinid="Led-52-lPin" pointList="252,120,280,120" />
+
+<item itemtype="Connector" uid="Connector-138" startpinid="Tunnel-55-pin" endpinid="Resistor-56-lPin" pointList="196,184,220,184" />
+
+<item itemtype="Connector" uid="Connector-139" startpinid="Resistor-56-rPin" endpinid="Led-57-lPin" pointList="252,184,280,184" />
+
+<item itemtype="Connector" uid="Connector-140" startpinid="BcdTo7S-58-out0" endpinid="Seven Segment-59-pin_a" pointList="260,240,300,240" />
+
+<item itemtype="Connector" uid="Connector-141" startpinid="BcdTo7S-58-out1" endpinid="Seven Segment-59-pin_b" pointList="260,248,300,248" />
+
+<item itemtype="Connector" uid="Connector-142" startpinid="BcdTo7S-58-out2" endpinid="Seven Segment-59-pin_c" pointList="260,256,300,256" />
+
+<item itemtype="Connector" uid="Connector-143" startpinid="BcdTo7S-58-out3" endpinid="Seven Segment-59-pin_d" pointList="260,264,300,264" />
+
+<item itemtype="Connector" uid="Connector-144" startpinid="BcdTo7S-58-out4" endpinid="Seven Segment-59-pin_e" pointList="260,272,300,272" />
+
+<item itemtype="Connector" uid="Connector-145" startpinid="BcdTo7S-58-out5" endpinid="Seven Segment-59-pin_f" pointList="260,280,300,280" />
+
+<item itemtype="Connector" uid="Connector-146" startpinid="BcdTo7S-58-out6" endpinid="Seven Segment-59-pin_g" pointList="260,288,300,288" />
+
+<item itemtype="Connector" uid="Connector-147" startpinid="BcdTo7S-58-in0" endpinid="Tunnel-60-pin" pointList="212,256,196,256" />
+
+<item itemtype="Connector" uid="Connector-148" startpinid="BcdTo7S-58-in1" endpinid="Tunnel-61-pin" pointList="212,264,196,264" />
+
+<item itemtype="Connector" uid="Connector-149" startpinid="BcdTo7S-58-in2" endpinid="Tunnel-62-pin" pointList="212,272,196,272" />
+
+<item itemtype="Connector" uid="Connector-150" startpinid="BcdTo7S-58-in3" endpinid="Tunnel-63-pin" pointList="212,280,196,280" />
+
+<item itemtype="Connector" uid="Connector-151" startpinid="Seven Segment-59-pin_commona" endpinid="Tunnel-64-pin" pointList="332,296,332,312,332,312,356,312" />
+
+<item itemtype="Connector" uid="Connector-152" startpinid="AudioOut-66-lPin" endpinid="Tunnel-67-pin" pointList="220,352,204,352" />
+
+<item itemtype="Connector" uid="Connector-153" startpinid="AudioOut-66-rPin" endpinid="Ground-68-Gnd" pointList="220,360,204,360,204,360,204,376" />
+
+<item itemtype="Connector" uid="Connector-154" startpinid="Push-69-pinP0" endpinid="Ground-70-Gnd" pointList="-236,32,-260,32,-260,32,-260,48" />
+
+<item itemtype="Connector" uid="Connector-155" startpinid="Push-69-switch0pinN" endpinid="Tunnel-71-pin" pointList="-204,32,-188,32" />
+
+<item itemtype="Connector" uid="Connector-156" startpinid="Switch-72-pinP0" endpinid="Ground-73-Gnd" pointList="-236,112,-260,112,-260,112,-260,128" />
+
+<item itemtype="Connector" uid="Connector-157" startpinid="Switch-72-switch0pinN" endpinid="Tunnel-74-pin" pointList="-204,112,-188,112" />
+
+<item itemtype="Connector" uid="Connector-158" startpinid="Potentiometer-75-PinB" endpinid="Rail-76-outnod" pointList="-204,200,-172,200" />
+
+<item itemtype="Connector" uid="Connector-159" startpinid="Potentiometer-75-PinA" endpinid="Ground-77-Gnd" pointList="-236,200,-260,200,-260,200,-260,216" />
+
+<item itemtype="Connector" uid="Connector-160" startpinid="Potentiometer-75-PinM" endpinid="Tunnel-78-pin" pointList="-220,216,-220,232,-220,232,-204,232" />
+
+<item itemtype="Connector" uid="Connector-161" startpinid="Crossing-92-MainR" endpinid="Tunnel-93-pin" pointList="464,-112,448,-112" />
+
+<item itemtype="Connector" uid="Connector-162" startpinid="Crossing-92-MainY" endpinid="Tunnel-94-pin" pointList="464,-96,448,-96" />
+
+<item itemtype="Connector" uid="Connector-163" startpinid="Crossing-92-MainG" endpinid="Tunnel-95-pin" pointList="464,-80,448,-80" />
+
+<item itemtype="Connector" uid="Connector-164" startpinid="Crossing-92-SideR" endpinid="Tunnel-96-pin" pointList="464,-48,448,-48" />
+
+<item itemtype="Connector" uid="Connector-165" startpinid="Crossing-92-SideY" endpinid="Tunnel-97-pin" pointList="464,-32,448,-32" />
+
+<item itemtype="Connector" uid="Connector-166" startpinid="Crossing-92-SideG" endpinid="Tunnel-98-pin" pointList="464,-16,448,-16" />
+
+<item itemtype="Connector" uid="Connector-167" startpinid="Crossing-92-Walk" endpinid="Tunnel-99-pin" pointList="464,16,448,16" />
+
+<item itemtype="Connector" uid="Connector-168" startpinid="Crossing-92-Stop" endpinid="Tunnel-100-pin" pointList="464,32,448,32" />
+
+<item itemtype="Connector" uid="Connector-169" startpinid="Crossing-92-Button" endpinid="Tunnel-101-pin" pointList="464,64,448,64" />
+
+<item itemtype="Connector" uid="Connector-170" startpinid="Crossing-92-Car" endpinid="Tunnel-102-pin" pointList="464,80,448,80" />
+
+<item itemtype="Connector" uid="Connector-171" startpinid="Crossing-92-Traffic" endpinid="Tunnel-103-pin" pointList="464,96,448,96" />
+
+</circuit>

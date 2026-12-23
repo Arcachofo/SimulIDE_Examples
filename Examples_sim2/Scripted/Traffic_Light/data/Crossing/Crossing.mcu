@@ -1,0 +1,9 @@
+<!DOCTYPE SimulIDE>
+
+<iou name="Crossing" core="scripted" script="Crossing.as" linker="true" >
+
+    <ioport name="PORTA" pins="MainR,MainY,MainG,SideR,SideY,SideG,Walk,Stop,Button,Car,Traffic" />
+
+    <display name="screen" width="320" height="320" embeed="true" margins="8,8,8,48" />
+
+</iou>
