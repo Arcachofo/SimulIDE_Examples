@@ -1,0 +1,35 @@
+<circuit version="2.1.0-RC1" rev="261223" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" anicurr="0" ansi="0" width="3200" height="2400" >
+
+<item itemtype="TextComponent" CircId="TextComponent-1" mainComp="false" Show_id="false" Show_Val="false" Pos="-352,-96" rotation="0" hflip="1" vflip="1" label="TextComponent-1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#000080" Font_Size="24 _px" Fixed_Width="false" Text="Touch Screen Paint" />
+
+<item itemtype="TextComponent" CircId="TextComponent-2" mainComp="false" Show_id="false" Show_Val="false" Pos="-352,-52" rotation="0" hflip="1" vflip="1" label="TextComponent-2" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#a00000" Font_Size="14 _px" Fixed_Width="false" Text="Draw with the mouse!&#xa;&#xa;Top: colors, the last one is a rainbow&#xa;Bottom: brush size, sides and clear&#xa;&#xa;Press SIDES to draw a mandala!" />
+
+<item itemtype="TextComponent" CircId="TextComponent-3" mainComp="false" Show_id="false" Show_Val="false" Pos="-352,100" rotation="0" hflip="1" vflip="1" label="TextComponent-3" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#404040" Font_Size="11 _px" Fixed_Width="false" Text="The TouchPad is a separate component&#xa;on top of the display: 2 resistive layers&#xa;that touch each other where you press.&#xa;&#xa;The Arduino applies 5 V to one layer and&#xa;reads the voltage with the other one,&#xa;first for X and then for Y." />
+
+<item itemtype="Subcircuit" CircId="Uno-4" mainComp="false" Show_id="true" Show_Val="false" Pos="0,0" rotation="0" hflip="1" vflip="1" label="Arduino Uno" idLabPos="-14,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Package="2- Logic Symbol">
+<mainCompProps MainCompId="mega328-109" Package="1- mega328_DIP" Frequency="16 MHz" ForceFreq="true" savePGM="false" Program="touch_paint.hex" Auto_Load="true" saveEepr="false" MainMcu="true" SerialMon="-1" />
+</item>
+
+<item itemtype="Ili9341" CircId="Ili9341-5" mainComp="false" Show_id="false" Show_Val="false" Pos="420,120" rotation="0" hflip="1" vflip="1" label="TFT 240x320" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Width="240 _px" Height="320 _px" Scale="1" />
+
+<item itemtype="TouchPadR" CircId="TouchPadR-6" mainComp="false" Show_id="false" Show_Val="false" Pos="420,-44" rotation="0" hflip="1" vflip="-1" label="TouchPad" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Width="240 _px" Height="324 _px" Transparent="true" RxMin="100 Ω" RxMax="500 Ω" RyMin="100 Ω" RyMax="500 Ω" />
+
+<item itemtype="Connector" uid="Connector-7" startpinid="Uno-4-8" endpinid="Ili9341-5-PinRst" pointList="56,96,208,96,208,96,208,320,208,320,408,320,408,320,408,304" />
+
+<item itemtype="Connector" uid="Connector-8" startpinid="Uno-4-9" endpinid="Ili9341-5-PinDC" pointList="56,88,216,88,216,88,216,328,216,328,400,328,400,328,400,304" />
+
+<item itemtype="Connector" uid="Connector-9" startpinid="Uno-4-10" endpinid="Ili9341-5-PinCS" pointList="56,80,224,80,224,80,224,336,224,336,416,336,416,336,416,304" />
+
+<item itemtype="Connector" uid="Connector-10" startpinid="Uno-4-11" endpinid="Ili9341-5-PinMosi" pointList="56,72,232,72,232,72,232,344,232,344,424,344,424,344,424,304" />
+
+<item itemtype="Connector" uid="Connector-11" startpinid="Uno-4-13" endpinid="Ili9341-5-PinSck" pointList="56,56,240,56,240,56,240,352,240,352,432,352,432,352,432,304" />
+
+<item itemtype="Connector" uid="Connector-12" startpinid="Uno-4-A5" endpinid="TouchPadR-6-vry_m" pointList="56,8,208,8,208,8,208,-108,208,-108,432,-108,432,-108,432,-68" />
+
+<item itemtype="Connector" uid="Connector-13" startpinid="Uno-4-A4" endpinid="TouchPadR-6-vry_p" pointList="56,16,216,16,216,16,216,-100,216,-100,424,-100,424,-100,424,-68" />
+
+<item itemtype="Connector" uid="Connector-14" startpinid="Uno-4-A3" endpinid="TouchPadR-6-vrx_m" pointList="56,24,224,24,224,24,224,-92,224,-92,416,-92,416,-92,416,-68" />
+
+<item itemtype="Connector" uid="Connector-15" startpinid="Uno-4-A2" endpinid="TouchPadR-6-vrx_p" pointList="56,32,232,32,232,32,232,-84,232,-84,408,-84,408,-84,408,-68" />
+
+</circuit>
