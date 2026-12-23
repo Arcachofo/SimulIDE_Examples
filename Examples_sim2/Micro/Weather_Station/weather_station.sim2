@@ -1,0 +1,149 @@
+<circuit version="2.1.0-RC1" rev="261223" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" anicurr="0" ansi="0" width="3200" height="2400" >
+
+<item itemtype="TextComponent" CircId="TextComponent-1" mainComp="false" Show_id="false" Show_Val="false" Pos="-260,-280" rotation="0" hflip="1" vflip="1" label="TextComponent-1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#000080" Font_Size="24 _px" Fixed_Width="false" Text="Weather Station" />
+
+<item itemtype="TextComponent" CircId="TextComponent-2" mainComp="false" Show_id="false" Show_Val="false" Pos="-260,-240" rotation="0" hflip="1" vflip="1" label="TextComponent-2" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#a00000" Font_Size="13 _px" Fixed_Width="false" Text="Click the arrows of the sensors to change&#xa;the weather. Below 0 °C outside: frost alarm!&#xa;&#xa;Turn the Light down to make it dark.&#xa;Hold the button to see minimum and maximum&#xa;temperature outside." />
+
+<item itemtype="TextComponent" CircId="TextComponent-3" mainComp="false" Show_id="false" Show_Val="false" Pos="-260,-104" rotation="0" hflip="1" vflip="1" label="TextComponent-3" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#404040" Font_Size="11 _px" Fixed_Width="false" Text="The graph shows the last temperatures outside.&#xa;The 2 thermometers share the same wire: each one&#xa;has its own address (property ROM)." />
+
+<item itemtype="Subcircuit" CircId="Uno-4" mainComp="false" Show_id="true" Show_Val="false" Pos="0,0" rotation="0" hflip="1" vflip="1" label="Arduino Uno" idLabPos="-14,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Package="2- Logic Symbol">
+<mainCompProps MainCompId="mega328-109" Package="1- mega328_DIP" Frequency="16 MHz" ForceFreq="true" savePGM="false" Program="weather_station.hex" Auto_Load="true" saveEepr="false" MainMcu="true" SerialMon="-1" />
+</item>
+
+<item itemtype="Aip31068_i2c" CircId="Aip31068_i2c-5" mainComp="false" Show_id="true" Show_Val="false" Pos="160,-88" rotation="0" hflip="1" vflip="1" label="LCD I2C" idLabPos="4,-124" labelrot="0" valLabPos="-16,20" valLabRot="0" Rows="4 _Rows" Cols="20 _Columns" Control_Code="62" />
+
+<item itemtype="Node" CircId="Node-6" mainComp="false" Pos="184,8" />
+
+<item itemtype="Node" CircId="Node-7" mainComp="false" Pos="280,8" />
+
+<item itemtype="Node" CircId="Node-8" mainComp="false" Pos="176,16" />
+
+<item itemtype="Node" CircId="Node-9" mainComp="false" Pos="312,16" />
+
+<item itemtype="DS1307" CircId="DS1307-10" mainComp="false" Show_id="true" Show_Val="false" Pos="420,28" rotation="0" hflip="1" vflip="1" label="Clock" idLabPos="-14,-38" labelrot="0" valLabPos="-16,20" valLabRot="0" Time_Updtd="true" />
+
+<item itemtype="Resistor" CircId="Resistor-11" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="280,-24" rotation="90" hflip="1" vflip="1" label="Resistor-11" idLabPos="-16,-24" labelrot="0" valLabPos="-14,6" valLabRot="0" Resistance="4.7 kΩ" />
+
+<item itemtype="Resistor" CircId="Resistor-12" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="312,-24" rotation="90" hflip="1" vflip="1" label="Resistor-12" idLabPos="-16,-24" labelrot="0" valLabPos="-14,6" valLabRot="0" Resistance="4.7 kΩ" />
+
+<item itemtype="Node" CircId="Node-13" mainComp="false" Pos="312,-52" />
+
+<item itemtype="Rail" CircId="Rail-14" mainComp="false" Show_id="false" Show_Val="false" Pos="368,-52" rotation="0" hflip="-1" vflip="1" label="Rail-14" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Voltage="5 V" />
+
+<item itemtype="Resistor" CircId="Resistor-15" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="112,88" rotation="0" hflip="1" vflip="1" label="Resistor-15" idLabPos="-16,-24" labelrot="0" valLabPos="-14,6" valLabRot="0" Resistance="330 Ω" />
+
+<item itemtype="Led" CircId="Led-16" mainComp="false" Show_id="true" Show_Val="false" Pos="176,88" rotation="0" hflip="1" vflip="1" label="Frost" idLabPos="14,-8" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Blue" Grounded="true" Threshold="2.4 V" MaxCurrent="20 mA" Resistance="0.6 Ω" />
+
+<item itemtype="Node" CircId="Node-17" mainComp="false" Pos="140,260" />
+
+<item itemtype="Resistor" CircId="Resistor-18" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="140,220" rotation="90" hflip="1" vflip="1" label="Resistor-18" idLabPos="-16,-24" labelrot="0" valLabPos="-14,6" valLabRot="0" Resistance="4.7 kΩ" />
+
+<item itemtype="Rail" CircId="Rail-19" mainComp="false" Show_id="false" Show_Val="false" Pos="184,192" rotation="0" hflip="-1" vflip="1" label="Rail-19" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Voltage="5 V" />
+
+<item itemtype="DS18B20" CircId="DS18B20-20" mainComp="false" Show_id="true" Show_Val="false" Pos="220,208" rotation="0" hflip="1" vflip="1" label="Outside" idLabPos="-22,-36" labelrot="0" valLabPos="-16,20" valLabRot="0" ROM="28 11 22 33 44 00 00 66 " Temp="4 °C" TempInc="0.5 °C" />
+
+<item itemtype="DS18B20" CircId="DS18B20-21" mainComp="false" Show_id="true" Show_Val="false" Pos="292,208" rotation="0" hflip="1" vflip="1" label="Soil" idLabPos="-10,-36" labelrot="0" valLabPos="-16,20" valLabRot="0" ROM="28 21 22 33 44 00 00 8B " Temp="8 °C" TempInc="0.5 °C" />
+
+<item itemtype="Node" CircId="Node-22" mainComp="false" Pos="220,260" />
+
+<item itemtype="Dht22" CircId="Dht22-23" mainComp="false" Show_id="true" Show_Val="false" Pos="412,204" rotation="0" hflip="1" vflip="1" label="Inside" idLabPos="-18,-58" labelrot="0" valLabPos="-16,20" valLabRot="0" DHT22="DHT22" Temp="21.5 °C" TempInc="0.5 °C" Humi="55 %" HumiInc="5 %" />
+
+<item itemtype="Node" CircId="Node-24" mainComp="false" Pos="352,260" />
+
+<item itemtype="Resistor" CircId="Resistor-25" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="352,300" rotation="90" hflip="1" vflip="1" label="Resistor-25" idLabPos="-16,-24" labelrot="0" valLabPos="-14,6" valLabRot="0" Resistance="4.7 kΩ" />
+
+<item itemtype="Rail" CircId="Rail-26" mainComp="false" Show_id="false" Show_Val="false" Pos="396,332" rotation="0" hflip="-1" vflip="1" label="Rail-26" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Voltage="5 V" />
+
+<item itemtype="Tunnel" CircId="Tunnel-27" mainComp="false" Show_id="false" Show_Val="false" Pos="76,48" rotation="0" hflip="-1" vflip="1" label="Tunnel-27" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="LIGHT" IsBus="false" />
+
+<item itemtype="Tunnel" CircId="Tunnel-28" mainComp="false" Show_id="false" Show_Val="false" Pos="76,136" rotation="0" hflip="-1" vflip="1" label="Tunnel-28" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="BUTTON" IsBus="false" />
+
+<item itemtype="Rail" CircId="Rail-29" mainComp="false" Show_id="false" Show_Val="false" Pos="-220,8" rotation="0" hflip="1" vflip="1" label="Rail-29" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Voltage="5 V" />
+
+<item itemtype="LDR" CircId="LDR-30" mainComp="false" ShowProp="Lux" Show_id="true" Show_Val="true" Pos="-148,8" rotation="0" hflip="1" vflip="1" label="Light" idLabPos="-14,-44" labelrot="0" valLabPos="-20,36" valLabRot="0" Lux="700 Lux" Min_Lux="1 Lux" Max_Lux="1000 Lux" Gamma="0.8582" R1="127410 Ω" Slider="false" Scale="1" />
+
+<item itemtype="Node" CircId="Node-31" mainComp="false" Pos="-104,8" />
+
+<item itemtype="Tunnel" CircId="Tunnel-32" mainComp="false" Show_id="false" Show_Val="false" Pos="-88,8" rotation="0" hflip="-1" vflip="1" label="Tunnel-32" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="LIGHT" IsBus="false" />
+
+<item itemtype="Resistor" CircId="Resistor-33" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-104,48" rotation="90" hflip="1" vflip="1" label="Resistor-33" idLabPos="-16,-24" labelrot="0" valLabPos="-14,6" valLabRot="0" Resistance="1 kΩ" />
+
+<item itemtype="Ground" CircId="Ground-34" mainComp="false" Show_id="false" Show_Val="false" Pos="-104,88" rotation="0" hflip="1" vflip="1" label="Ground-34" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Push" CircId="Push-35" mainComp="false" Show_id="true" Show_Val="false" Pos="-148,152" rotation="0" hflip="1" vflip="1" label="Min / Max" idLabPos="-24,-36" labelrot="0" valLabPos="-16,20" valLabRot="0" Variant="Normal" Norm_Close="false" DT="false" Poles="1" Key="M" />
+
+<item itemtype="Ground" CircId="Ground-36" mainComp="false" Show_id="false" Show_Val="false" Pos="-188,184" rotation="0" hflip="1" vflip="1" label="Ground-36" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Tunnel" CircId="Tunnel-37" mainComp="false" Show_id="false" Show_Val="false" Pos="-108,152" rotation="0" hflip="-1" vflip="1" label="Tunnel-37" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="BUTTON" IsBus="false" />
+
+<item itemtype="Connector" uid="Connector-38" startpinid="Uno-4-A5" endpinid="Node-6-0" pointList="56,8,184,8" />
+
+<item itemtype="Connector" uid="Connector-39" startpinid="Node-6-1" endpinid="Aip31068_i2c-5PinSCL" pointList="184,8,184,-80" />
+
+<item itemtype="Connector" uid="Connector-40" startpinid="Node-6-2" endpinid="Node-7-0" pointList="184,8,280,8" />
+
+<item itemtype="Connector" uid="Connector-41" startpinid="Uno-4-A4" endpinid="Node-8-0" pointList="56,16,176,16" />
+
+<item itemtype="Connector" uid="Connector-42" startpinid="Node-8-1" endpinid="Aip31068_i2c-5PinSDA" pointList="176,16,176,-80" />
+
+<item itemtype="Connector" uid="Connector-43" startpinid="Node-8-2" endpinid="Node-9-0" pointList="176,16,312,16" />
+
+<item itemtype="Connector" uid="Connector-44" startpinid="Node-9-1" endpinid="DS1307-10-PinSDA" pointList="312,16,384,16" />
+
+<item itemtype="Connector" uid="Connector-45" startpinid="Node-7-1" endpinid="DS1307-10-PinSCL" pointList="280,8,352,8,352,8,352,24,352,24,384,24" />
+
+<item itemtype="Connector" uid="Connector-46" startpinid="Node-7-2" endpinid="Resistor-11-rPin" pointList="280,8,280,-8" />
+
+<item itemtype="Connector" uid="Connector-47" startpinid="Node-9-2" endpinid="Resistor-12-rPin" pointList="312,16,312,-8" />
+
+<item itemtype="Connector" uid="Connector-48" startpinid="Resistor-11-lPin" endpinid="Node-13-0" pointList="280,-40,280,-52,280,-52,312,-52" />
+
+<item itemtype="Connector" uid="Connector-49" startpinid="Resistor-12-lPin" endpinid="Node-13-1" pointList="312,-40,312,-52" />
+
+<item itemtype="Connector" uid="Connector-50" startpinid="Rail-14-outnod" endpinid="Node-13-2" pointList="352,-52,312,-52" />
+
+<item itemtype="Connector" uid="Connector-51" startpinid="DS1307-10-PinSQW" endpinid="Uno-4-7" pointList="384,40,340,40,340,40,340,104,340,104,56,104" />
+
+<item itemtype="Connector" uid="Connector-52" startpinid="Uno-4-9" endpinid="Resistor-15-lPin" pointList="56,88,96,88" />
+
+<item itemtype="Connector" uid="Connector-53" startpinid="Resistor-15-rPin" endpinid="Led-16-lPin" pointList="128,88,160,88" />
+
+<item itemtype="Connector" uid="Connector-54" startpinid="Uno-4-2" endpinid="Node-17-0" pointList="56,144,88,144,88,144,88,260,88,260,140,260" />
+
+<item itemtype="Connector" uid="Connector-55" startpinid="Node-17-1" endpinid="Resistor-18-rPin" pointList="140,260,140,236" />
+
+<item itemtype="Connector" uid="Connector-56" startpinid="Rail-19-outnod" endpinid="Resistor-18-lPin" pointList="168,192,140,192,140,192,140,204" />
+
+<item itemtype="Connector" uid="Connector-57" startpinid="Node-17-2" endpinid="Node-22-0" pointList="140,260,220,260" />
+
+<item itemtype="Connector" uid="Connector-58" startpinid="Node-22-1" endpinid="DS18B20-20-inPin" pointList="220,260,220,236" />
+
+<item itemtype="Connector" uid="Connector-59" startpinid="Node-22-2" endpinid="DS18B20-21-inPin" pointList="220,260,292,260,292,260,292,236" />
+
+<item itemtype="Connector" uid="Connector-60" startpinid="Uno-4-4" endpinid="Node-24-0" pointList="56,128,352,128,352,128,352,260" />
+
+<item itemtype="Connector" uid="Connector-61" startpinid="Node-24-1" endpinid="Dht22-23-inPin" pointList="352,260,408,260,408,260,408,236" />
+
+<item itemtype="Connector" uid="Connector-62" startpinid="Node-24-2" endpinid="Resistor-25-lPin" pointList="352,260,352,284" />
+
+<item itemtype="Connector" uid="Connector-63" startpinid="Resistor-25-rPin" endpinid="Rail-26-outnod" pointList="352,316,352,332,352,332,380,332" />
+
+<item itemtype="Connector" uid="Connector-64" startpinid="Uno-4-A0" endpinid="Tunnel-27-pin" pointList="56,48,76,48" />
+
+<item itemtype="Connector" uid="Connector-65" startpinid="Uno-4-3" endpinid="Tunnel-28-pin" pointList="56,136,76,136" />
+
+<item itemtype="Connector" uid="Connector-66" startpinid="Rail-29-outnod" endpinid="LDR-30-lPin" pointList="-204,8,-164,8" />
+
+<item itemtype="Connector" uid="Connector-67" startpinid="LDR-30-rPin" endpinid="Node-31-0" pointList="-132,8,-104,8" />
+
+<item itemtype="Connector" uid="Connector-68" startpinid="Node-31-1" endpinid="Tunnel-32-pin" pointList="-104,8,-88,8" />
+
+<item itemtype="Connector" uid="Connector-69" startpinid="Node-31-2" endpinid="Resistor-33-lPin" pointList="-104,8,-104,32" />
+
+<item itemtype="Connector" uid="Connector-70" startpinid="Resistor-33-rPin" endpinid="Ground-34-Gnd" pointList="-104,64,-104,72" />
+
+<item itemtype="Connector" uid="Connector-71" startpinid="Push-35-pinP0" endpinid="Ground-36-Gnd" pointList="-164,152,-188,152,-188,152,-188,168" />
+
+<item itemtype="Connector" uid="Connector-72" startpinid="Push-35-switch0pinN" endpinid="Tunnel-37-pin" pointList="-132,152,-108,152" />
+
+</circuit>
