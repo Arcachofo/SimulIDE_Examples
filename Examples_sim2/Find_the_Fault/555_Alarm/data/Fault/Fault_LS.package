@@ -1,0 +1,17 @@
+<!DOCTYPE SimulIDE>
+
+<packageB name="" width="12" height="58" background="" type="None" >
+
+    <pin type="" xpos="-8" ypos="32" angle="180" length="8" space="0" id="P1" label="1  R1" />
+    <pin type="" xpos="-8" ypos="72" angle="180" length="8" space="0" id="P2" label="2  R2" />
+    <pin type="" xpos="-8" ypos="112" angle="180" length="8" space="0" id="P3" label="3  C1" />
+    <pin type="" xpos="-8" ypos="152" angle="180" length="8" space="0" id="P4" label="4  R3" />
+    <pin type="" xpos="-8" ypos="192" angle="180" length="8" space="0" id="P5" label="5  LED" />
+    <pin type="" xpos="-8" ypos="232" angle="180" length="8" space="0" id="P6" label="6  R4" />
+    <pin type="" xpos="-8" ypos="272" angle="180" length="8" space="0" id="P7" label="7  R5" />
+    <pin type="" xpos="-8" ypos="312" angle="180" length="8" space="0" id="P8" label="8  C2" />
+    <pin type="" xpos="-8" ypos="352" angle="180" length="8" space="0" id="P9" label="9  C3" />
+    <pin type="" xpos="-8" ypos="392" angle="180" length="8" space="0" id="P10" label="0  R6" />
+    <pin type="" xpos="-8" ypos="432" angle="180" length="8" space="0" id="New" label="New fault" />
+
+</packageB>
