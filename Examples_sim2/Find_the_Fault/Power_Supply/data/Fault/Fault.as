@@ -40,19 +40,19 @@ void createFaults()
               "F1 has blown: the 9 V AC leave the transformer,\nbut they don't arrive to the diodes." );
 
     addFault( 1, "Resistance", "0.05 Ω", "1000000000 Ω",
-              "One half of the waves is missing: a diode is open.\nAC waves flat at the bottom: it's D1 or D2.\nFlat at the top: it's D3 or D4.\nThe flattest wave is on the good side.",
+              "One half of the waves is missing: a diode is open.\nDoes one AC wave go far below 0 V? It's D3 (AC A) or D4 (AC B).\nIf not, it's D1 (AC A) or D2 (AC B): look at the top of the waves,\nthe bad side is round and the good side has a small step.",
               "D1 is open: AC A can't push its current to RAW,\nso one half of the wave is lost." );
 
     addFault( 2, "Resistance", "0.05 Ω", "1000000000 Ω",
-              "One half of the waves is missing: a diode is open.\nAC waves flat at the bottom: it's D1 or D2.\nFlat at the top: it's D3 or D4.\nThe flattest wave is on the good side.",
+              "One half of the waves is missing: a diode is open.\nDoes one AC wave go far below 0 V? It's D3 (AC A) or D4 (AC B).\nIf not, it's D1 (AC A) or D2 (AC B): look at the top of the waves,\nthe bad side is round and the good side has a small step.",
               "D2 is open: AC B can't push its current to RAW,\nso one half of the wave is lost." );
 
     addFault( 3, "Resistance", "0.05 Ω", "1000000000 Ω",
-              "One half of the waves is missing: a diode is open.\nAC waves flat at the bottom: it's D1 or D2.\nFlat at the top: it's D3 or D4.\nThe flattest wave is on the good side.",
+              "One half of the waves is missing: a diode is open.\nDoes one AC wave go far below 0 V? It's D3 (AC A) or D4 (AC B).\nIf not, it's D1 (AC A) or D2 (AC B): look at the top of the waves,\nthe bad side is round and the good side has a small step.",
               "D3 is open: the current can't return to AC A,\nso one half of the wave is lost." );
 
     addFault( 4, "Resistance", "0.05 Ω", "1000000000 Ω",
-              "One half of the waves is missing: a diode is open.\nAC waves flat at the bottom: it's D1 or D2.\nFlat at the top: it's D3 or D4.\nThe flattest wave is on the good side.",
+              "One half of the waves is missing: a diode is open.\nDoes one AC wave go far below 0 V? It's D3 (AC A) or D4 (AC B).\nIf not, it's D1 (AC A) or D2 (AC B): look at the top of the waves,\nthe bad side is round and the good side has a small step.",
               "D4 is open: the current can't return to AC B,\nso one half of the wave is lost." );
 
     addFault( 5, "Capacitance", "1000 µF", "0.000001 µF",
