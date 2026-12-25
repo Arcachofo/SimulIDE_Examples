@@ -4,11 +4,11 @@
 
 <item itemtype="TextComponent" CircId="TextComponent-2" mainComp="false" Show_id="false" Show_Val="false" Pos="-636,-252" rotation="0" hflip="1" vflip="1" label="TextComponent-2" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="-4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#a00000" Font_Size="14 _px" Fixed_Width="false" Text="How to see a voltage that changes very fast. Follow the 5 steps of the Teacher, in the big text on the right." />
 
-<item itemtype="WaveGen" CircId="WaveGen-3" mainComp="false" Show_id="false" Show_Val="false" Pos="-560,-80" rotation="0" hflip="1" vflip="1" label="Generator" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Always_On="true" Wave_Type="Sine" Freq="1 Hz" Semi_Ampli="5 V" Mid_Volt="0 V" />
+<item itemtype="WaveGen" CircId="WaveGen-3" mainComp="false" Show_id="false" Show_Val="false" Pos="-560,-80" rotation="0" hflip="1" vflip="1" label="Generator" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Always_On="true" Wave_Type="Sine" Freq="1 Hz" Semi_Ampli="2.5 V" Mid_Volt="0 V" />
 
 <item itemtype="Voltimeter" CircId="Voltimeter-4" mainComp="false" Show_id="false" Show_Val="false" Pos="-464,-176" rotation="0" hflip="1" vflip="1" label="Voltmeter" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" />
 
-<item itemtype="Oscope" CircId="Oscope-5" mainComp="false" Show_id="false" Show_Val="false" Pos="-8,-32" rotation="0" hflip="1" vflip="1" label="Scope" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Basic_X="300 _px" Basic_Y="200 _px" TimDiv="200000000000" VolDiv="2,2,2,2," Tunnels=",Mystery,,," Trigger="4" Tracks="1" HideCh="false,true,true,true," />
+<item itemtype="Oscope" CircId="Oscope-5" mainComp="false" Show_id="false" Show_Val="false" Pos="-8,-32" rotation="0" hflip="1" vflip="1" label="Scope" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Basic_X="300 _px" Basic_Y="200 _px" TimDiv="200000000000" VolDiv="1,2,2,2," Tunnels=",Mystery,,," Trigger="4" Tracks="1" HideCh="false,true,true,true," />
 
 <item itemtype="FreqMeter" CircId="FreqMeter-6" mainComp="false" Show_id="false" Show_Val="false" Pos="-280,0" rotation="0" hflip="1" vflip="1" label="Meter" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" />
 
