@@ -29,7 +29,7 @@ For somebody who never touched a circuit. At the end, the student can read a sim
 | 5 | The voltage divider | Two resistors make a new voltage. A load changes it | Two resistors, potentiometer, load with a switch | Get 3 V, and keep it above 2.8 V with the load |
 | 6 | Power | P = V x I. Why parts get hot | Lamp and resistors, with the power shown | Choose the smallest resistor (1/4, 1/2, 1 W) that survives |
 
-**Exam 1: "The Flashlight"** (new, easy). Battery, switch, resistor, LED. 5 faults.
+**Exam 1: "The Flashlight"** (done). Battery, switch, spring, and two LEDs in parallel with their resistors. 10 faults.
 
 ## Part 2: Time and waves
 
