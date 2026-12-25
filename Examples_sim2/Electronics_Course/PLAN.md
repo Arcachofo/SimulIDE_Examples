@@ -35,7 +35,7 @@ For somebody who never touched a circuit. At the end, the student can read a sim
 
 | # | Lesson | New idea | Circuit | Challenge |
 |---|---|---|---|---|
-| 7 | The capacitor | It stores charge. Time = R x C | Capacitor charged and discharged with two buttons | The LED stays on for 5 seconds after releasing the button |
+| 7 | The capacitor | It stores charge. Time = R x C | Capacitor filled and emptied with a switch, with a tank that shows the charge | The LED stays on for 5 seconds after opening the switch |
 | 8 | The oscilloscope | A voltage drawn in time. Period and frequency | Wave generator, oscilloscope, speaker | Find the frequency of a mystery signal |
 | 9 | Filters | A capacitor stops DC, and lets high frequencies pass | RC filters, sound | Remove a whistle from a sound |
 | 10 | The coil | It stores energy in current. It doesn't like sudden changes | Coil, relay, diode | Protect a transistor from the spark of a relay |
