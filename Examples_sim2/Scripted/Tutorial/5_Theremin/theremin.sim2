@@ -4,7 +4,7 @@
 
 <item itemtype="AudioOut" CircId="AudioOut-2" mainComp="false" Show_id="true" Show_Val="false" Pos="-56,76" rotation="0" hflip="1" vflip="1" label="Speaker" idLabPos="20,-10" labelrot="0" valLabPos="-16,20" valLabRot="0" Buzzer="false" Impedance="1000 Ω" />
 
-<item itemtype="Connector" uid="Connector-101" startpinid="Theremin-1-Out" endpinid="AudioOut-2-lPin" pointList="-112,68,-72,68" />
+<item itemtype="Connector" uid="Connector-101" startpinid="Theremin-1-PORTAOut" endpinid="AudioOut-2-lPin" pointList="-112,68,-72,68" />
 
 <item itemtype="Ground" CircId="Ground-3" mainComp="false" Show_id="false" Show_Val="false" Pos="-88,112" rotation="0" hflip="1" vflip="1" label="Ground-3" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
 

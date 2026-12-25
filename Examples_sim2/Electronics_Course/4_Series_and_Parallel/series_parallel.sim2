@@ -130,34 +130,34 @@
 
 <item itemtype="Connector" uid="Connector-65" startpinid="Amperimeter-16-outnod" endpinid="Tunnel-33-pin" pointList="-384,152,-352,152" />
 
-<item itemtype="Connector" uid="Connector-66" startpinid="Push-39-switch0pinN" endpinid="Teacher-37-Next" pointList="344,-120,376,-120" />
+<item itemtype="Connector" uid="Connector-66" startpinid="Push-39-switch0pinN" endpinid="Teacher-37-PORTANext" pointList="344,-120,376,-120" />
 
 <item itemtype="Connector" uid="Connector-67" startpinid="Rail-38-outnod" endpinid="Node-40-0" pointList="272,-160,288,-160,288,-160,288,-120" />
 
 <item itemtype="Connector" uid="Connector-68" startpinid="Node-40-1" endpinid="Push-39-pinP0" pointList="288,-120,312,-120" />
 
-<item itemtype="Connector" uid="Connector-69" startpinid="Push-41-switch0pinN" endpinid="Teacher-37-A" pointList="344,-80,376,-80" />
+<item itemtype="Connector" uid="Connector-69" startpinid="Push-41-switch0pinN" endpinid="Teacher-37-PORTAA" pointList="344,-80,376,-80" />
 
 <item itemtype="Connector" uid="Connector-70" startpinid="Node-40-2" endpinid="Node-42-0" pointList="288,-120,288,-80" />
 
 <item itemtype="Connector" uid="Connector-71" startpinid="Node-42-1" endpinid="Push-41-pinP0" pointList="288,-80,312,-80" />
 
-<item itemtype="Connector" uid="Connector-72" startpinid="Push-43-switch0pinN" endpinid="Teacher-37-B" pointList="344,-40,376,-40" />
+<item itemtype="Connector" uid="Connector-72" startpinid="Push-43-switch0pinN" endpinid="Teacher-37-PORTAB" pointList="344,-40,376,-40" />
 
 <item itemtype="Connector" uid="Connector-73" startpinid="Node-42-2" endpinid="Node-44-0" pointList="288,-80,288,-40" />
 
 <item itemtype="Connector" uid="Connector-74" startpinid="Node-44-1" endpinid="Push-43-pinP0" pointList="288,-40,312,-40" />
 
-<item itemtype="Connector" uid="Connector-75" startpinid="Push-45-switch0pinN" endpinid="Teacher-37-C" pointList="344,0,376,0" />
+<item itemtype="Connector" uid="Connector-75" startpinid="Push-45-switch0pinN" endpinid="Teacher-37-PORTAC" pointList="344,0,376,0" />
 
 <item itemtype="Connector" uid="Connector-76" startpinid="Node-44-2" endpinid="Node-46-0" pointList="288,-40,288,0" />
 
 <item itemtype="Connector" uid="Connector-77" startpinid="Node-46-1" endpinid="Push-45-pinP0" pointList="288,0,312,0" />
 
-<item itemtype="Connector" uid="Connector-78" startpinid="Push-47-switch0pinN" endpinid="Teacher-37-Check" pointList="344,40,376,40" />
+<item itemtype="Connector" uid="Connector-78" startpinid="Push-47-switch0pinN" endpinid="Teacher-37-PORTACheck" pointList="344,40,376,40" />
 
 <item itemtype="Connector" uid="Connector-79" startpinid="Node-46-2" endpinid="Push-47-pinP0" pointList="288,0,288,40,288,40,312,40" />
 
-<item itemtype="Connector" uid="Connector-80" startpinid="Tunnel-48-pin" endpinid="Teacher-37-Current" pointList="344,80,376,80" />
+<item itemtype="Connector" uid="Connector-80" startpinid="Tunnel-48-pin" endpinid="Teacher-37-PORTACurrent" pointList="344,80,376,80" />
 
 </circuit>

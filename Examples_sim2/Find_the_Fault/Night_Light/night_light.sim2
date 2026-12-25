@@ -100,43 +100,43 @@
 
 <item itemtype="Connector" uid="Connector-50" startpinid="Led-13-rPin" endpinid="BJT-10-collector" pointList="40,-40,40,-16" />
 
-<item itemtype="Connector" uid="Connector-51" startpinid="Push-26-switch0pinN" endpinid="Fault-24-P1" pointList="240,-152,272,-152" />
+<item itemtype="Connector" uid="Connector-51" startpinid="Push-26-switch0pinN" endpinid="Fault-24-PORTAP1" pointList="240,-152,272,-152" />
 
 <item itemtype="Connector" uid="Connector-52" startpinid="Rail-25-outnod" endpinid="Node-27-0" pointList="152,-192,176,-192,176,-192,176,-152" />
 
 <item itemtype="Connector" uid="Connector-53" startpinid="Node-27-1" endpinid="Push-26-pinP0" pointList="176,-152,208,-152" />
 
-<item itemtype="Connector" uid="Connector-54" startpinid="Push-28-switch0pinN" endpinid="Fault-24-P2" pointList="240,-112,272,-112" />
+<item itemtype="Connector" uid="Connector-54" startpinid="Push-28-switch0pinN" endpinid="Fault-24-PORTAP2" pointList="240,-112,272,-112" />
 
 <item itemtype="Connector" uid="Connector-55" startpinid="Node-27-2" endpinid="Node-29-0" pointList="176,-152,176,-112" />
 
 <item itemtype="Connector" uid="Connector-56" startpinid="Node-29-1" endpinid="Push-28-pinP0" pointList="176,-112,208,-112" />
 
-<item itemtype="Connector" uid="Connector-57" startpinid="Push-30-switch0pinN" endpinid="Fault-24-P3" pointList="240,-72,272,-72" />
+<item itemtype="Connector" uid="Connector-57" startpinid="Push-30-switch0pinN" endpinid="Fault-24-PORTAP3" pointList="240,-72,272,-72" />
 
 <item itemtype="Connector" uid="Connector-58" startpinid="Node-29-2" endpinid="Node-31-0" pointList="176,-112,176,-72" />
 
 <item itemtype="Connector" uid="Connector-59" startpinid="Node-31-1" endpinid="Push-30-pinP0" pointList="176,-72,208,-72" />
 
-<item itemtype="Connector" uid="Connector-60" startpinid="Push-32-switch0pinN" endpinid="Fault-24-P4" pointList="240,-32,272,-32" />
+<item itemtype="Connector" uid="Connector-60" startpinid="Push-32-switch0pinN" endpinid="Fault-24-PORTAP4" pointList="240,-32,272,-32" />
 
 <item itemtype="Connector" uid="Connector-61" startpinid="Node-31-2" endpinid="Node-33-0" pointList="176,-72,176,-32" />
 
 <item itemtype="Connector" uid="Connector-62" startpinid="Node-33-1" endpinid="Push-32-pinP0" pointList="176,-32,208,-32" />
 
-<item itemtype="Connector" uid="Connector-63" startpinid="Push-34-switch0pinN" endpinid="Fault-24-P5" pointList="240,8,272,8" />
+<item itemtype="Connector" uid="Connector-63" startpinid="Push-34-switch0pinN" endpinid="Fault-24-PORTAP5" pointList="240,8,272,8" />
 
 <item itemtype="Connector" uid="Connector-64" startpinid="Node-33-2" endpinid="Node-35-0" pointList="176,-32,176,8" />
 
 <item itemtype="Connector" uid="Connector-65" startpinid="Node-35-1" endpinid="Push-34-pinP0" pointList="176,8,208,8" />
 
-<item itemtype="Connector" uid="Connector-66" startpinid="Push-36-switch0pinN" endpinid="Fault-24-P6" pointList="240,48,272,48" />
+<item itemtype="Connector" uid="Connector-66" startpinid="Push-36-switch0pinN" endpinid="Fault-24-PORTAP6" pointList="240,48,272,48" />
 
 <item itemtype="Connector" uid="Connector-67" startpinid="Node-35-2" endpinid="Node-37-0" pointList="176,8,176,48" />
 
 <item itemtype="Connector" uid="Connector-68" startpinid="Node-37-1" endpinid="Push-36-pinP0" pointList="176,48,208,48" />
 
-<item itemtype="Connector" uid="Connector-69" startpinid="Push-38-switch0pinN" endpinid="Fault-24-New" pointList="240,88,272,88" />
+<item itemtype="Connector" uid="Connector-69" startpinid="Push-38-switch0pinN" endpinid="Fault-24-PORTANew" pointList="240,88,272,88" />
 
 <item itemtype="Connector" uid="Connector-70" startpinid="Node-37-2" endpinid="Push-38-pinP0" pointList="176,48,176,88,176,88,208,88" />
 

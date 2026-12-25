@@ -194,44 +194,44 @@
 
 <item itemtype="Connector" uid="Connector-97" startpinid="AudioOut-44-rPin" endpinid="Ground-47-Gnd" pointList="-16,200,-32,200,-32,200,-32,232" />
 
-<item itemtype="Connector" uid="Connector-98" startpinid="Push-61-switch0pinN" endpinid="Teacher-59-Next" pointList="560,-144,592,-144" />
+<item itemtype="Connector" uid="Connector-98" startpinid="Push-61-switch0pinN" endpinid="Teacher-59-PORTANext" pointList="560,-144,592,-144" />
 
 <item itemtype="Connector" uid="Connector-99" startpinid="Rail-60-outnod" endpinid="Node-62-0" pointList="472,-184,496,-184,496,-184,496,-144" />
 
 <item itemtype="Connector" uid="Connector-100" startpinid="Node-62-1" endpinid="Push-61-pinP0" pointList="496,-144,528,-144" />
 
-<item itemtype="Connector" uid="Connector-101" startpinid="Push-63-switch0pinN" endpinid="Teacher-59-A" pointList="560,-104,592,-104" />
+<item itemtype="Connector" uid="Connector-101" startpinid="Push-63-switch0pinN" endpinid="Teacher-59-PORTAA" pointList="560,-104,592,-104" />
 
 <item itemtype="Connector" uid="Connector-102" startpinid="Node-62-2" endpinid="Node-64-0" pointList="496,-144,496,-104" />
 
 <item itemtype="Connector" uid="Connector-103" startpinid="Node-64-1" endpinid="Push-63-pinP0" pointList="496,-104,528,-104" />
 
-<item itemtype="Connector" uid="Connector-104" startpinid="Push-65-switch0pinN" endpinid="Teacher-59-B" pointList="560,-64,592,-64" />
+<item itemtype="Connector" uid="Connector-104" startpinid="Push-65-switch0pinN" endpinid="Teacher-59-PORTAB" pointList="560,-64,592,-64" />
 
 <item itemtype="Connector" uid="Connector-105" startpinid="Node-64-2" endpinid="Node-66-0" pointList="496,-104,496,-64" />
 
 <item itemtype="Connector" uid="Connector-106" startpinid="Node-66-1" endpinid="Push-65-pinP0" pointList="496,-64,528,-64" />
 
-<item itemtype="Connector" uid="Connector-107" startpinid="Push-67-switch0pinN" endpinid="Teacher-59-C" pointList="560,-24,592,-24" />
+<item itemtype="Connector" uid="Connector-107" startpinid="Push-67-switch0pinN" endpinid="Teacher-59-PORTAC" pointList="560,-24,592,-24" />
 
 <item itemtype="Connector" uid="Connector-108" startpinid="Node-66-2" endpinid="Node-68-0" pointList="496,-64,496,-24" />
 
 <item itemtype="Connector" uid="Connector-109" startpinid="Node-68-1" endpinid="Push-67-pinP0" pointList="496,-24,528,-24" />
 
-<item itemtype="Connector" uid="Connector-110" startpinid="Push-69-switch0pinN" endpinid="Teacher-59-Faster" pointList="560,16,592,16" />
+<item itemtype="Connector" uid="Connector-110" startpinid="Push-69-switch0pinN" endpinid="Teacher-59-PORTAFaster" pointList="560,16,592,16" />
 
 <item itemtype="Connector" uid="Connector-111" startpinid="Node-68-2" endpinid="Node-70-0" pointList="496,-24,496,16" />
 
 <item itemtype="Connector" uid="Connector-112" startpinid="Node-70-1" endpinid="Push-69-pinP0" pointList="496,16,528,16" />
 
-<item itemtype="Connector" uid="Connector-113" startpinid="Push-71-switch0pinN" endpinid="Teacher-59-Check" pointList="560,56,592,56" />
+<item itemtype="Connector" uid="Connector-113" startpinid="Push-71-switch0pinN" endpinid="Teacher-59-PORTACheck" pointList="560,56,592,56" />
 
 <item itemtype="Connector" uid="Connector-114" startpinid="Node-70-2" endpinid="Push-71-pinP0" pointList="496,16,496,56,496,56,528,56" />
 
-<item itemtype="Connector" uid="Connector-115" startpinid="Tunnel-72-pin" endpinid="Teacher-59-In" pointList="560,96,592,96" />
+<item itemtype="Connector" uid="Connector-115" startpinid="Tunnel-72-pin" endpinid="Teacher-59-PORTAIn" pointList="560,96,592,96" />
 
-<item itemtype="Connector" uid="Connector-116" startpinid="Tunnel-73-pin" endpinid="Teacher-59-Out" pointList="560,136,592,136" />
+<item itemtype="Connector" uid="Connector-116" startpinid="Tunnel-73-pin" endpinid="Teacher-59-PORTAOut" pointList="560,136,592,136" />
 
-<item itemtype="Connector" uid="Connector-117" startpinid="Tunnel-74-pin" endpinid="Teacher-59-After" pointList="560,176,592,176" />
+<item itemtype="Connector" uid="Connector-117" startpinid="Tunnel-74-pin" endpinid="Teacher-59-PORTAAfter" pointList="560,176,592,176" />
 
 </circuit>

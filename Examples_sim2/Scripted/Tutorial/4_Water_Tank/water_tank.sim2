@@ -16,7 +16,7 @@
 
 <item itemtype="Connector" uid="Connector-103" startpinid="Switch-3-switch0pinN" endpinid="Node-2-0" pointList="-184,-8,-140,-8" />
 
-<item itemtype="Connector" uid="Connector-104" startpinid="Node-2-1" endpinid="Tank-1-Pump" pointList="-140,-8,-72,-8,-72,8,-48,8" />
+<item itemtype="Connector" uid="Connector-104" startpinid="Node-2-1" endpinid="Tank-1-PORTAPump" pointList="-140,-8,-72,-8,-72,8,-48,8" />
 
 <item itemtype="Resistor" CircId="Resistor-6" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="false" Pos="-140,120" rotation="90" hflip="1" vflip="1" label="Resistor-6" idLabPos="-16,-24" labelrot="0" valLabPos="-16,-22" valLabRot="0" Resistance="10 kΩ" />
 
@@ -34,7 +34,7 @@
 
 <item itemtype="Connector" uid="Connector-108" startpinid="Switch-4-switch0pinN" endpinid="Node-3-0" pointList="-184,72,-100,72" />
 
-<item itemtype="Connector" uid="Connector-109" startpinid="Node-3-1" endpinid="Tank-1-Drain" pointList="-100,72,-72,72,-72,24,-48,24" />
+<item itemtype="Connector" uid="Connector-109" startpinid="Node-3-1" endpinid="Tank-1-PORTADrain" pointList="-100,72,-72,72,-72,24,-48,24" />
 
 <item itemtype="Resistor" CircId="Resistor-7" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-100,120" rotation="90" hflip="1" vflip="1" label="Resistor-7" idLabPos="-16,-24" labelrot="0" valLabPos="-16,-22" valLabRot="0" Resistance="10 kΩ" />
 
@@ -46,7 +46,7 @@
 
 <item itemtype="Resistor" CircId="Resistor-10" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="72,8" rotation="0" hflip="1" vflip="1" label="Resistor-10" idLabPos="-16,-24" labelrot="0" valLabPos="-16,-24" valLabRot="0" Resistance="220 Ω" />
 
-<item itemtype="Connector" uid="Connector-112" startpinid="Tank-1-Full" endpinid="Resistor-10-lPin" pointList="40,8,56,8" />
+<item itemtype="Connector" uid="Connector-112" startpinid="Tank-1-PORTAFull" endpinid="Resistor-10-lPin" pointList="40,8,56,8" />
 
 <item itemtype="Led" CircId="Led-11" mainComp="false" Show_id="true" Show_Val="false" Pos="116,8" rotation="0" hflip="1" vflip="1" label="Full" idLabPos="-12,-30" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Red" Grounded="true" Threshold="2 V" MaxCurrent="20 mA" Resistance="0.6 Ω" />
 

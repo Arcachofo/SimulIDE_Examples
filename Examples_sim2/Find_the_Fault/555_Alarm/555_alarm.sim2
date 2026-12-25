@@ -270,67 +270,67 @@
 
 <item itemtype="Connector" uid="Connector-135" startpinid="AudioOut-45-rPin" endpinid="Ground-46-Gnd" pointList="216,64,200,64,200,64,200,128" />
 
-<item itemtype="Connector" uid="Connector-136" startpinid="Push-65-switch0pinN" endpinid="Fault-63-P1" pointList="440,-120,472,-120" />
+<item itemtype="Connector" uid="Connector-136" startpinid="Push-65-switch0pinN" endpinid="Fault-63-PORTAP1" pointList="440,-120,472,-120" />
 
 <item itemtype="Connector" uid="Connector-137" startpinid="Rail-64-outnod" endpinid="Node-66-0" pointList="368,-160,384,-160,384,-160,384,-120" />
 
 <item itemtype="Connector" uid="Connector-138" startpinid="Node-66-1" endpinid="Push-65-pinP0" pointList="384,-120,408,-120" />
 
-<item itemtype="Connector" uid="Connector-139" startpinid="Push-67-switch0pinN" endpinid="Fault-63-P2" pointList="440,-80,472,-80" />
+<item itemtype="Connector" uid="Connector-139" startpinid="Push-67-switch0pinN" endpinid="Fault-63-PORTAP2" pointList="440,-80,472,-80" />
 
 <item itemtype="Connector" uid="Connector-140" startpinid="Node-66-2" endpinid="Node-68-0" pointList="384,-120,384,-80" />
 
 <item itemtype="Connector" uid="Connector-141" startpinid="Node-68-1" endpinid="Push-67-pinP0" pointList="384,-80,408,-80" />
 
-<item itemtype="Connector" uid="Connector-142" startpinid="Push-69-switch0pinN" endpinid="Fault-63-P3" pointList="440,-40,472,-40" />
+<item itemtype="Connector" uid="Connector-142" startpinid="Push-69-switch0pinN" endpinid="Fault-63-PORTAP3" pointList="440,-40,472,-40" />
 
 <item itemtype="Connector" uid="Connector-143" startpinid="Node-68-2" endpinid="Node-70-0" pointList="384,-80,384,-40" />
 
 <item itemtype="Connector" uid="Connector-144" startpinid="Node-70-1" endpinid="Push-69-pinP0" pointList="384,-40,408,-40" />
 
-<item itemtype="Connector" uid="Connector-145" startpinid="Push-71-switch0pinN" endpinid="Fault-63-P4" pointList="440,0,472,0" />
+<item itemtype="Connector" uid="Connector-145" startpinid="Push-71-switch0pinN" endpinid="Fault-63-PORTAP4" pointList="440,0,472,0" />
 
 <item itemtype="Connector" uid="Connector-146" startpinid="Node-70-2" endpinid="Node-72-0" pointList="384,-40,384,0" />
 
 <item itemtype="Connector" uid="Connector-147" startpinid="Node-72-1" endpinid="Push-71-pinP0" pointList="384,0,408,0" />
 
-<item itemtype="Connector" uid="Connector-148" startpinid="Push-73-switch0pinN" endpinid="Fault-63-P5" pointList="440,40,472,40" />
+<item itemtype="Connector" uid="Connector-148" startpinid="Push-73-switch0pinN" endpinid="Fault-63-PORTAP5" pointList="440,40,472,40" />
 
 <item itemtype="Connector" uid="Connector-149" startpinid="Node-72-2" endpinid="Node-74-0" pointList="384,0,384,40" />
 
 <item itemtype="Connector" uid="Connector-150" startpinid="Node-74-1" endpinid="Push-73-pinP0" pointList="384,40,408,40" />
 
-<item itemtype="Connector" uid="Connector-151" startpinid="Push-75-switch0pinN" endpinid="Fault-63-P6" pointList="440,80,472,80" />
+<item itemtype="Connector" uid="Connector-151" startpinid="Push-75-switch0pinN" endpinid="Fault-63-PORTAP6" pointList="440,80,472,80" />
 
 <item itemtype="Connector" uid="Connector-152" startpinid="Node-74-2" endpinid="Node-76-0" pointList="384,40,384,80" />
 
 <item itemtype="Connector" uid="Connector-153" startpinid="Node-76-1" endpinid="Push-75-pinP0" pointList="384,80,408,80" />
 
-<item itemtype="Connector" uid="Connector-154" startpinid="Push-77-switch0pinN" endpinid="Fault-63-P7" pointList="440,120,472,120" />
+<item itemtype="Connector" uid="Connector-154" startpinid="Push-77-switch0pinN" endpinid="Fault-63-PORTAP7" pointList="440,120,472,120" />
 
 <item itemtype="Connector" uid="Connector-155" startpinid="Node-76-2" endpinid="Node-78-0" pointList="384,80,384,120" />
 
 <item itemtype="Connector" uid="Connector-156" startpinid="Node-78-1" endpinid="Push-77-pinP0" pointList="384,120,408,120" />
 
-<item itemtype="Connector" uid="Connector-157" startpinid="Push-79-switch0pinN" endpinid="Fault-63-P8" pointList="440,160,472,160" />
+<item itemtype="Connector" uid="Connector-157" startpinid="Push-79-switch0pinN" endpinid="Fault-63-PORTAP8" pointList="440,160,472,160" />
 
 <item itemtype="Connector" uid="Connector-158" startpinid="Node-78-2" endpinid="Node-80-0" pointList="384,120,384,160" />
 
 <item itemtype="Connector" uid="Connector-159" startpinid="Node-80-1" endpinid="Push-79-pinP0" pointList="384,160,408,160" />
 
-<item itemtype="Connector" uid="Connector-160" startpinid="Push-81-switch0pinN" endpinid="Fault-63-P9" pointList="440,200,472,200" />
+<item itemtype="Connector" uid="Connector-160" startpinid="Push-81-switch0pinN" endpinid="Fault-63-PORTAP9" pointList="440,200,472,200" />
 
 <item itemtype="Connector" uid="Connector-161" startpinid="Node-80-2" endpinid="Node-82-0" pointList="384,160,384,200" />
 
 <item itemtype="Connector" uid="Connector-162" startpinid="Node-82-1" endpinid="Push-81-pinP0" pointList="384,200,408,200" />
 
-<item itemtype="Connector" uid="Connector-163" startpinid="Push-83-switch0pinN" endpinid="Fault-63-P10" pointList="440,240,472,240" />
+<item itemtype="Connector" uid="Connector-163" startpinid="Push-83-switch0pinN" endpinid="Fault-63-PORTAP10" pointList="440,240,472,240" />
 
 <item itemtype="Connector" uid="Connector-164" startpinid="Node-82-2" endpinid="Node-84-0" pointList="384,200,384,240" />
 
 <item itemtype="Connector" uid="Connector-165" startpinid="Node-84-1" endpinid="Push-83-pinP0" pointList="384,240,408,240" />
 
-<item itemtype="Connector" uid="Connector-166" startpinid="Push-85-switch0pinN" endpinid="Fault-63-New" pointList="440,280,472,280" />
+<item itemtype="Connector" uid="Connector-166" startpinid="Push-85-switch0pinN" endpinid="Fault-63-PORTANew" pointList="440,280,472,280" />
 
 <item itemtype="Connector" uid="Connector-167" startpinid="Node-84-2" endpinid="Push-85-pinP0" pointList="384,240,384,280,384,280,408,280" />
 

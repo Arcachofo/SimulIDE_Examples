@@ -4,7 +4,7 @@
 
 <item itemtype="Resistor" CircId="Resistor-2" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="8,8" rotation="0" hflip="1" vflip="1" label="Resistor-2" idLabPos="-16,-24" labelrot="0" valLabPos="-16,-24" valLabRot="0" Resistance="220 Ω" />
 
-<item itemtype="Connector" uid="Connector-101" startpinid="Hello-1-Out" endpinid="Resistor-2-lPin" pointList="-48,8,-8,8" />
+<item itemtype="Connector" uid="Connector-101" startpinid="Hello-1-PORTAOut" endpinid="Resistor-2-lPin" pointList="-48,8,-8,8" />
 
 <item itemtype="Led" CircId="Led-3" mainComp="false" Show_id="true" Show_Val="false" Pos="72,8" rotation="0" hflip="1" vflip="1" label="LED" idLabPos="14,-10" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Red" Grounded="true" Threshold="2 V" MaxCurrent="20 mA" Resistance="0.6 Ω" />
 

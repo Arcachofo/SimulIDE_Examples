@@ -44,19 +44,19 @@
 
 <item itemtype="MCU" CircId="Sea-9" mainComp="false" Show_id="true" Show_Val="false" Pos="96,180" rotation="0" hflip="1" vflip="1" label="The sea (script)" idLabPos="4,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Links="Rectangle-11,Rectangle-12,Image-13,Image-14,Image-15,Ellipse-16," />
 
-<item itemtype="Connector" uid="Connector-112" startpinid="Node-1-2" endpinid="Sea-9-Servo" pointList="12,188,88,188" />
+<item itemtype="Connector" uid="Connector-112" startpinid="Node-1-2" endpinid="Sea-9-PORTAServo" pointList="12,188,88,188" />
 
 <item itemtype="Node" CircId="Node-2" mainComp="false" Pos="80,244" />
 
 <item itemtype="Connector" uid="Connector-113" startpinid="Uno-1-7" endpinid="Node-2-0" pointList="-4,244,80,244" />
 
-<item itemtype="Connector" uid="Connector-114" startpinid="Node-2-1" endpinid="Sea-9-Trig" pointList="80,244,80,204,88,204" />
+<item itemtype="Connector" uid="Connector-114" startpinid="Node-2-1" endpinid="Sea-9-PORTATrig" pointList="80,244,80,204,88,204" />
 
 <item itemtype="Connector" uid="Connector-115" startpinid="Node-2-2" endpinid="SR04-8-trigpin" pointList="80,244,120,244,120,300,280,300,280,268" />
 
 <item itemtype="Connector" uid="Connector-116" startpinid="Uno-1-6" endpinid="SR04-8-outpin" pointList="-4,252,112,252,112,308,288,308,288,268" />
 
-<item itemtype="Connector" uid="Connector-117" startpinid="Sea-9-Dist" endpinid="SR04-8-inpin" pointList="160,196,192,196" />
+<item itemtype="Connector" uid="Connector-117" startpinid="Sea-9-PORTADist" endpinid="SR04-8-inpin" pointList="160,196,192,196" />
 
 <item itemtype="Rectangle" CircId="Rectangle-11" mainComp="false" Show_id="false" Show_Val="false" Pos="-192,-40" rotation="0" hflip="1" vflip="1" label="Rectangle-11" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" H_size="440 _px" V_size="236 _px" Border="2 _px" Z_Value="-4" Color="#5aa9d6" Opacity="1" />
 

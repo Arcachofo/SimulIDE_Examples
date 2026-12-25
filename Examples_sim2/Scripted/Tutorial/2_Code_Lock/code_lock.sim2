@@ -28,7 +28,7 @@
 
 <item itemtype="Connector" uid="Connector-106" startpinid="Push-3-switch0pinN" endpinid="Node-3-0" pointList="-184,-8,-160,-8" />
 
-<item itemtype="Connector" uid="Connector-107" startpinid="Node-3-1" endpinid="Lock-1-K1" pointList="-160,-8,-24,-8,-24,8,-8,8" />
+<item itemtype="Connector" uid="Connector-107" startpinid="Node-3-1" endpinid="Lock-1-PORTAK1" pointList="-160,-8,-24,-8,-24,8,-8,8" />
 
 <item itemtype="Resistor" CircId="Resistor-6" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="false" Pos="-160,160" rotation="90" hflip="1" vflip="1" label="Resistor-6" idLabPos="-16,-24" labelrot="0" valLabPos="-16,-22" valLabRot="0" Resistance="10 kΩ" />
 
@@ -42,7 +42,7 @@
 
 <item itemtype="Connector" uid="Connector-110" startpinid="Push-4-switch0pinN" endpinid="Node-4-0" pointList="-184,48,-128,48" />
 
-<item itemtype="Connector" uid="Connector-111" startpinid="Node-4-1" endpinid="Lock-1-K2" pointList="-128,48,-40,48,-40,24,-8,24" />
+<item itemtype="Connector" uid="Connector-111" startpinid="Node-4-1" endpinid="Lock-1-PORTAK2" pointList="-128,48,-40,48,-40,24,-8,24" />
 
 <item itemtype="Resistor" CircId="Resistor-7" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="false" Pos="-128,160" rotation="90" hflip="1" vflip="1" label="Resistor-7" idLabPos="-16,-24" labelrot="0" valLabPos="-16,-22" valLabRot="0" Resistance="10 kΩ" />
 
@@ -56,7 +56,7 @@
 
 <item itemtype="Connector" uid="Connector-114" startpinid="Push-5-switch0pinN" endpinid="Node-5-0" pointList="-184,104,-96,104" />
 
-<item itemtype="Connector" uid="Connector-115" startpinid="Node-5-1" endpinid="Lock-1-K3" pointList="-96,104,-24,104,-24,40,-8,40" />
+<item itemtype="Connector" uid="Connector-115" startpinid="Node-5-1" endpinid="Lock-1-PORTAK3" pointList="-96,104,-24,104,-24,40,-8,40" />
 
 <item itemtype="Resistor" CircId="Resistor-8" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-96,160" rotation="90" hflip="1" vflip="1" label="Resistor-8" idLabPos="-16,-24" labelrot="0" valLabPos="-16,-22" valLabRot="0" Resistance="10 kΩ" />
 
@@ -74,11 +74,11 @@
 
 <item itemtype="Led" CircId="Led-15" mainComp="false" Show_id="true" Show_Val="false" Pos="184,56" rotation="0" hflip="1" vflip="1" label="Wrong" idLabPos="14,-10" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Red" Grounded="true" Threshold="2 V" MaxCurrent="20 mA" Resistance="0.6 Ω" />
 
-<item itemtype="Connector" uid="Connector-118" startpinid="Lock-1-Open" endpinid="Resistor-12-lPin" pointList="80,8,104,8" />
+<item itemtype="Connector" uid="Connector-118" startpinid="Lock-1-PORTAOpen" endpinid="Resistor-12-lPin" pointList="80,8,104,8" />
 
 <item itemtype="Connector" uid="Connector-119" startpinid="Resistor-12-rPin" endpinid="Led-13-lPin" pointList="136,8,168,8" />
 
-<item itemtype="Connector" uid="Connector-120" startpinid="Lock-1-Wrong" endpinid="Resistor-14-lPin" pointList="80,24,92,24,92,56,104,56" />
+<item itemtype="Connector" uid="Connector-120" startpinid="Lock-1-PORTAWrong" endpinid="Resistor-14-lPin" pointList="80,24,92,24,92,56,104,56" />
 
 <item itemtype="Connector" uid="Connector-121" startpinid="Resistor-14-rPin" endpinid="Led-15-lPin" pointList="136,56,168,56" />
 

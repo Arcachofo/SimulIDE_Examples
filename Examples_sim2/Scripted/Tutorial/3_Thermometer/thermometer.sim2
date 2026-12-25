@@ -12,11 +12,11 @@
 
 <item itemtype="Connector" uid="Connector-102" startpinid="Rail-4-outnod" endpinid="Potentiometer-2-PinB" pointList="-104,-64,-48,-64,-48,8,-104,8" />
 
-<item itemtype="Connector" uid="Connector-103" startpinid="Potentiometer-2-PinM" endpinid="Thermo-1-Limit" pointList="-120,24,-120,48,-32,48,-32,8,-8,8" />
+<item itemtype="Connector" uid="Connector-103" startpinid="Potentiometer-2-PinM" endpinid="Thermo-1-PORTALimit" pointList="-120,24,-120,48,-32,48,-32,8,-8,8" />
 
 <item itemtype="Voltimeter" CircId="Voltimeter-5" mainComp="false" Show_id="true" Show_Val="false" Pos="152,-40" rotation="0" hflip="1" vflip="1" label="Out" idLabPos="-24,-42" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
 
-<item itemtype="Connector" uid="Connector-104" startpinid="Thermo-1-Out" endpinid="Voltimeter-5-lPin" pointList="80,8,144,8,144,-24" />
+<item itemtype="Connector" uid="Connector-104" startpinid="Thermo-1-PORTAOut" endpinid="Voltimeter-5-lPin" pointList="80,8,144,8,144,-24" />
 
 <item itemtype="Ground" CircId="Ground-6" mainComp="false" Show_id="false" Show_Val="false" Pos="176,16" rotation="0" hflip="1" vflip="1" label="Ground-6" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0"  />
 
@@ -26,7 +26,7 @@
 
 <item itemtype="Led" CircId="Led-8" mainComp="false" Show_id="true" Show_Val="false" Pos="192,64" rotation="0" hflip="1" vflip="1" label="Fan" idLabPos="14,-10" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" Grounded="true" Threshold="2 V" MaxCurrent="20 mA" Resistance="0.6 Ω" />
 
-<item itemtype="Connector" uid="Connector-106" startpinid="Thermo-1-Fan" endpinid="Resistor-7-lPin" pointList="80,24,96,24,96,64,112,64" />
+<item itemtype="Connector" uid="Connector-106" startpinid="Thermo-1-PORTAFan" endpinid="Resistor-7-lPin" pointList="80,24,96,24,96,64,112,64" />
 
 <item itemtype="Connector" uid="Connector-107" startpinid="Resistor-7-rPin" endpinid="Led-8-lPin" pointList="144,64,176,64" />
 

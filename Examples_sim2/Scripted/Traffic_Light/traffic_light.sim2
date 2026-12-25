@@ -322,26 +322,26 @@
 
 <item itemtype="Connector" uid="Connector-160" startpinid="Potentiometer-75-PinM" endpinid="Tunnel-78-pin" pointList="-220,216,-220,232,-220,232,-204,232" />
 
-<item itemtype="Connector" uid="Connector-161" startpinid="Crossing-92-MainR" endpinid="Tunnel-93-pin" pointList="464,-112,448,-112" />
+<item itemtype="Connector" uid="Connector-161" startpinid="Crossing-92-PORTAMainR" endpinid="Tunnel-93-pin" pointList="464,-112,448,-112" />
 
-<item itemtype="Connector" uid="Connector-162" startpinid="Crossing-92-MainY" endpinid="Tunnel-94-pin" pointList="464,-96,448,-96" />
+<item itemtype="Connector" uid="Connector-162" startpinid="Crossing-92-PORTAMainY" endpinid="Tunnel-94-pin" pointList="464,-96,448,-96" />
 
-<item itemtype="Connector" uid="Connector-163" startpinid="Crossing-92-MainG" endpinid="Tunnel-95-pin" pointList="464,-80,448,-80" />
+<item itemtype="Connector" uid="Connector-163" startpinid="Crossing-92-PORTAMainG" endpinid="Tunnel-95-pin" pointList="464,-80,448,-80" />
 
-<item itemtype="Connector" uid="Connector-164" startpinid="Crossing-92-SideR" endpinid="Tunnel-96-pin" pointList="464,-48,448,-48" />
+<item itemtype="Connector" uid="Connector-164" startpinid="Crossing-92-PORTASideR" endpinid="Tunnel-96-pin" pointList="464,-48,448,-48" />
 
-<item itemtype="Connector" uid="Connector-165" startpinid="Crossing-92-SideY" endpinid="Tunnel-97-pin" pointList="464,-32,448,-32" />
+<item itemtype="Connector" uid="Connector-165" startpinid="Crossing-92-PORTASideY" endpinid="Tunnel-97-pin" pointList="464,-32,448,-32" />
 
-<item itemtype="Connector" uid="Connector-166" startpinid="Crossing-92-SideG" endpinid="Tunnel-98-pin" pointList="464,-16,448,-16" />
+<item itemtype="Connector" uid="Connector-166" startpinid="Crossing-92-PORTASideG" endpinid="Tunnel-98-pin" pointList="464,-16,448,-16" />
 
-<item itemtype="Connector" uid="Connector-167" startpinid="Crossing-92-Walk" endpinid="Tunnel-99-pin" pointList="464,16,448,16" />
+<item itemtype="Connector" uid="Connector-167" startpinid="Crossing-92-PORTAWalk" endpinid="Tunnel-99-pin" pointList="464,16,448,16" />
 
-<item itemtype="Connector" uid="Connector-168" startpinid="Crossing-92-Stop" endpinid="Tunnel-100-pin" pointList="464,32,448,32" />
+<item itemtype="Connector" uid="Connector-168" startpinid="Crossing-92-PORTAStop" endpinid="Tunnel-100-pin" pointList="464,32,448,32" />
 
-<item itemtype="Connector" uid="Connector-169" startpinid="Crossing-92-Button" endpinid="Tunnel-101-pin" pointList="464,64,448,64" />
+<item itemtype="Connector" uid="Connector-169" startpinid="Crossing-92-PORTAButton" endpinid="Tunnel-101-pin" pointList="464,64,448,64" />
 
-<item itemtype="Connector" uid="Connector-170" startpinid="Crossing-92-Car" endpinid="Tunnel-102-pin" pointList="464,80,448,80" />
+<item itemtype="Connector" uid="Connector-170" startpinid="Crossing-92-PORTACar" endpinid="Tunnel-102-pin" pointList="464,80,448,80" />
 
-<item itemtype="Connector" uid="Connector-171" startpinid="Crossing-92-Traffic" endpinid="Tunnel-103-pin" pointList="464,96,448,96" />
+<item itemtype="Connector" uid="Connector-171" startpinid="Crossing-92-PORTATraffic" endpinid="Tunnel-103-pin" pointList="464,96,448,96" />
 
 </circuit>
