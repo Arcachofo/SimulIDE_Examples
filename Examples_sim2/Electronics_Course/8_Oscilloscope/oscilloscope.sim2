@@ -1,0 +1,143 @@
+<circuit version="2.1.0-RC1" rev="261223" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="100000000" animate="0" anicurr="0" ansi="0" links="0" width="3200" height="2400" >
+
+<item itemtype="TextComponent" CircId="TextComponent-1" mainComp="false" Show_id="false" Show_Val="false" Pos="-636,-292" rotation="0" hflip="1" vflip="1" label="TextComponent-1" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="-4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#000080" Font_Size="24 _px" Fixed_Width="false" Text="Lesson 8: the oscilloscope" />
+
+<item itemtype="TextComponent" CircId="TextComponent-2" mainComp="false" Show_id="false" Show_Val="false" Pos="-636,-252" rotation="0" hflip="1" vflip="1" label="TextComponent-2" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="-4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#a00000" Font_Size="14 _px" Fixed_Width="false" Text="How to see a voltage that changes very fast. Follow the 5 steps of the Teacher, in the big text on the right." />
+
+<item itemtype="WaveGen" CircId="WaveGen-3" mainComp="false" Show_id="false" Show_Val="false" Pos="-560,-80" rotation="0" hflip="1" vflip="1" label="Generator" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Always_On="true" Wave_Type="Sine" Freq="1 Hz" Semi_Ampli="5 V" Mid_Volt="0 V" />
+
+<item itemtype="Voltimeter" CircId="Voltimeter-4" mainComp="false" Show_id="false" Show_Val="false" Pos="-464,-176" rotation="0" hflip="1" vflip="1" label="Voltmeter" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Oscope" CircId="Oscope-5" mainComp="false" Show_id="false" Show_Val="false" Pos="-8,-32" rotation="0" hflip="1" vflip="1" label="Scope" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Basic_X="300 _px" Basic_Y="200 _px" TimDiv="200000000000" VolDiv="2,2,2,2," Tunnels=",Mystery,,," Trigger="4" Tracks="1" HideCh="false,true,true,true," />
+
+<item itemtype="FreqMeter" CircId="FreqMeter-6" mainComp="false" Show_id="false" Show_Val="false" Pos="-280,0" rotation="0" hflip="1" vflip="1" label="Meter" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Switch" CircId="Switch-7" mainComp="false" Show_id="false" Show_Val="false" Pos="-256,120" rotation="180" hflip="1" vflip="1" label="S1" idLabPos="-16,-24" labelrot="-180" valLabPos="-16,20" valLabRot="0" DT="true" Key="1" />
+
+<item itemtype="Switch" CircId="Switch-8" mainComp="false" Show_id="false" Show_Val="false" Pos="-200,120" rotation="0" hflip="1" vflip="1" label="S2" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Key="2" />
+
+<item itemtype="AudioOut" CircId="AudioOut-9" mainComp="false" Show_id="false" Show_Val="false" Pos="-136,128" rotation="0" hflip="1" vflip="1" label="AudioOut-9" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Impedance="10 kΩ" />
+
+<item itemtype="Node" CircId="Node-10" mainComp="false" Pos="-472,-80" />
+
+<item itemtype="Node" CircId="Node-11" mainComp="false" Pos="-360,-80" />
+
+<item itemtype="Node" CircId="Node-12" mainComp="false" Pos="-360,0" />
+
+<item itemtype="Ground" CircId="Ground-13" mainComp="false" Show_id="false" Show_Val="false" Pos="-416,-112" rotation="0" hflip="1" vflip="1" label="Ground-13" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Tunnel" CircId="Tunnel-14" mainComp="false" Show_id="false" Show_Val="false" Pos="-288,120" rotation="0" hflip="1" vflip="1" label="Tunnel-14" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="Mystery" />
+
+<item itemtype="Ground" CircId="Ground-15" mainComp="false" Show_id="false" Show_Val="false" Pos="-168,176" rotation="0" hflip="1" vflip="1" label="Ground-15" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="TextComponent" CircId="TextComponent-16" mainComp="false" Show_id="false" Show_Val="false" Pos="-636,-60" rotation="0" hflip="1" vflip="1" label="TextComponent-16" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="-4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#000080" Font_Size="13 _px" Fixed_Width="false" Text="Your generator" />
+
+<item itemtype="TextComponent" CircId="TextComponent-17" mainComp="false" Show_id="false" Show_Val="false" Pos="-492,-228" rotation="0" hflip="1" vflip="1" label="TextComponent-17" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="-4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#000080" Font_Size="13 _px" Fixed_Width="false" Text="Voltmeter" />
+
+<item itemtype="TextComponent" CircId="TextComponent-18" mainComp="false" Show_id="false" Show_Val="false" Pos="-316,24" rotation="0" hflip="1" vflip="1" label="TextComponent-18" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="-4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#000080" Font_Size="13 _px" Fixed_Width="false" Text="Frequency meter" />
+
+<item itemtype="TextComponent" CircId="TextComponent-19" mainComp="false" Show_id="false" Show_Val="false" Pos="-332,144" rotation="0" hflip="1" vflip="1" label="TextComponent-19" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="-4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#000080" Font_Size="13 _px" Fixed_Width="false" Text="Switch 1: which signal" />
+
+<item itemtype="TextComponent" CircId="TextComponent-20" mainComp="false" Show_id="false" Show_Val="false" Pos="-100,116" rotation="0" hflip="1" vflip="1" label="TextComponent-20" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="-4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#000080" Font_Size="13 _px" Fixed_Width="false" Text="Speaker" />
+
+<item itemtype="TextComponent" CircId="TextComponent-21" mainComp="false" Show_id="false" Show_Val="false" Pos="-216,84" rotation="0" hflip="1" vflip="1" label="TextComponent-21" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="-4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#000080" Font_Size="13 _px" Fixed_Width="false" Text="Switch 2: sound" />
+
+<item itemtype="TextComponent" CircId="TextComponent-22" mainComp="false" Show_id="false" Show_Val="false" Pos="4,92" rotation="0" hflip="1" vflip="1" label="TextComponent-22" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="-4 _px" Border="0 _px" Color="#ffffdc" Opacity="0" Font="Helvetica" Font_Color="#a00000" Font_Size="14 _px" Fixed_Width="false" Text="1 division is 200 ms" />
+
+<item itemtype="TextComponent" CircId="Cover-23" mainComp="false" Show_id="false" Show_Val="false" Pos="-316,-20" rotation="0" hflip="1" vflip="1" label="Cover-23" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="4 _px" Border="1 _px" Color="#c8c8c8" Opacity="1" Font="Helvetica" Font_Color="#202020" Font_Size="18 _px" Fixed_Width="false" Text="      ?      " />
+
+<item itemtype="TextComponent" CircId="Cover-24" mainComp="false" Show_id="false" Show_Val="false" Pos="-84,-104" rotation="0" hflip="1" vflip="1" label="Cover-24" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="-3 _px" Border="1 _px" Color="#c8c8c8" Opacity="1" Font="Helvetica" Font_Color="#202020" Font_Size="9 _px" Fixed_Width="false" Text="      ? Hz      " />
+
+<item itemtype="TextComponent" CircId="Cover-25" mainComp="false" Show_id="false" Show_Val="false" Pos="-84,-72" rotation="0" hflip="1" vflip="1" label="Cover-25" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="-3 _px" Border="1 _px" Color="#c8c8c8" Opacity="1" Font="Helvetica" Font_Color="#202020" Font_Size="9 _px" Fixed_Width="false" Text="      ? Hz      " />
+
+<item itemtype="TextComponent" CircId="TextComponent-26" mainComp="false" Show_id="false" Show_Val="false" Pos="656,-168" rotation="0" hflip="1" vflip="1" label="Message" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Margin="8 _px" Border="1 _px" Color="#ffffdc" Opacity="1" Font="Helvetica" Font_Color="#202020" Font_Size="14 _px" Fixed_Width="false" Text="I am your Teacher. Turn on the simulation to start." />
+
+<item itemtype="MCU" CircId="Teacher-27" mainComp="false" Show_id="true" Show_Val="false" Pos="520,-176" rotation="0" hflip="1" vflip="1" label="Teacher (script)" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Links="WaveGen-3,Oscope-5,Cover-23,TextComponent-22,Switch-7,Switch-8,Cover-24,Cover-25,TextComponent-26," />
+
+<item itemtype="Rail" CircId="Rail-28" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="376,-184" rotation="0" hflip="1" vflip="1" label="Rail-28" idLabPos="-16,-24" labelrot="0" valLabPos="-28,-9" valLabRot="0" Voltage="5 V" />
+
+<item itemtype="Push" CircId="Push-29" mainComp="false" Show_id="false" Show_Val="false" Pos="464,-144" rotation="0" hflip="1" vflip="1" label="Push-29" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Key="N" />
+
+<item itemtype="Node" CircId="Node-30" mainComp="false" Pos="416,-144" />
+
+<item itemtype="Push" CircId="Push-31" mainComp="false" Show_id="false" Show_Val="false" Pos="464,-104" rotation="0" hflip="1" vflip="1" label="Push-31" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Key="A" />
+
+<item itemtype="Node" CircId="Node-32" mainComp="false" Pos="416,-104" />
+
+<item itemtype="Push" CircId="Push-33" mainComp="false" Show_id="false" Show_Val="false" Pos="464,-64" rotation="0" hflip="1" vflip="1" label="Push-33" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Key="B" />
+
+<item itemtype="Node" CircId="Node-34" mainComp="false" Pos="416,-64" />
+
+<item itemtype="Push" CircId="Push-35" mainComp="false" Show_id="false" Show_Val="false" Pos="464,-24" rotation="0" hflip="1" vflip="1" label="Push-35" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Key="C" />
+
+<item itemtype="Node" CircId="Node-36" mainComp="false" Pos="416,-24" />
+
+<item itemtype="Push" CircId="Push-37" mainComp="false" Show_id="false" Show_Val="false" Pos="464,16" rotation="0" hflip="1" vflip="1" label="Push-37" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Key="F" />
+
+<item itemtype="Node" CircId="Node-38" mainComp="false" Pos="416,16" />
+
+<item itemtype="Push" CircId="Push-39" mainComp="false" Show_id="false" Show_Val="false" Pos="464,56" rotation="0" hflip="1" vflip="1" label="Push-39" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Key="K" />
+
+<item itemtype="Tunnel" CircId="Tunnel-40" mainComp="false" Show_id="false" Show_Val="false" Pos="480,96" rotation="0" hflip="1" vflip="1" label="Tunnel-40" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Name="Mystery" />
+
+<item itemtype="Connector" uid="Connector-41" startpinid="WaveGen-3-outnod" endpinid="Node-10-0" pointList="-544,-80,-472,-80" />
+
+<item itemtype="Connector" uid="Connector-42" startpinid="Node-10-1" endpinid="Voltimeter-4-lPin" pointList="-472,-80,-472,-160" />
+
+<item itemtype="Connector" uid="Connector-43" startpinid="Voltimeter-4-rPin" endpinid="Ground-13-Gnd" pointList="-456,-160,-456,-144,-456,-144,-416,-144,-416,-144,-416,-128" />
+
+<item itemtype="Connector" uid="Connector-44" startpinid="Node-10-2" endpinid="Node-11-0" pointList="-472,-80,-360,-80" />
+
+<item itemtype="Connector" uid="Connector-45" startpinid="Node-11-1" endpinid="Oscope-5-Pin0" pointList="-360,-80,-96,-80" />
+
+<item itemtype="Connector" uid="Connector-46" startpinid="Node-11-2" endpinid="Node-12-0" pointList="-360,-80,-360,0" />
+
+<item itemtype="Connector" uid="Connector-47" startpinid="Node-12-1" endpinid="FreqMeter-6-lPin" pointList="-360,0,-320,0" />
+
+<item itemtype="Connector" uid="Connector-48" startpinid="Node-12-2" endpinid="Switch-7-switch1pinN" pointList="-360,0,-360,128,-360,128,-272,128" />
+
+<item itemtype="Connector" uid="Connector-49" startpinid="Tunnel-14-pin" endpinid="Switch-7-switch0pinN" pointList="-288,120,-272,120" />
+
+<item itemtype="Connector" uid="Connector-50" startpinid="Switch-7-pinP0" endpinid="Switch-8-pinP0" pointList="-240,120,-216,120" />
+
+<item itemtype="Connector" uid="Connector-51" startpinid="Switch-8-switch0pinN" endpinid="AudioOut-9-lPin" pointList="-184,120,-152,120" />
+
+<item itemtype="Connector" uid="Connector-52" startpinid="AudioOut-9-rPin" endpinid="Ground-15-Gnd" pointList="-152,128,-168,128,-168,128,-168,160" />
+
+<item itemtype="Connector" uid="Connector-53" startpinid="Push-29-switch0pinN" endpinid="Teacher-27-Next" pointList="480,-144,512,-144" />
+
+<item itemtype="Connector" uid="Connector-54" startpinid="Rail-28-outnod" endpinid="Node-30-0" pointList="392,-184,416,-184,416,-184,416,-144" />
+
+<item itemtype="Connector" uid="Connector-55" startpinid="Node-30-1" endpinid="Push-29-pinP0" pointList="416,-144,448,-144" />
+
+<item itemtype="Connector" uid="Connector-56" startpinid="Push-31-switch0pinN" endpinid="Teacher-27-A" pointList="480,-104,512,-104" />
+
+<item itemtype="Connector" uid="Connector-57" startpinid="Node-30-2" endpinid="Node-32-0" pointList="416,-144,416,-104" />
+
+<item itemtype="Connector" uid="Connector-58" startpinid="Node-32-1" endpinid="Push-31-pinP0" pointList="416,-104,448,-104" />
+
+<item itemtype="Connector" uid="Connector-59" startpinid="Push-33-switch0pinN" endpinid="Teacher-27-B" pointList="480,-64,512,-64" />
+
+<item itemtype="Connector" uid="Connector-60" startpinid="Node-32-2" endpinid="Node-34-0" pointList="416,-104,416,-64" />
+
+<item itemtype="Connector" uid="Connector-61" startpinid="Node-34-1" endpinid="Push-33-pinP0" pointList="416,-64,448,-64" />
+
+<item itemtype="Connector" uid="Connector-62" startpinid="Push-35-switch0pinN" endpinid="Teacher-27-C" pointList="480,-24,512,-24" />
+
+<item itemtype="Connector" uid="Connector-63" startpinid="Node-34-2" endpinid="Node-36-0" pointList="416,-64,416,-24" />
+
+<item itemtype="Connector" uid="Connector-64" startpinid="Node-36-1" endpinid="Push-35-pinP0" pointList="416,-24,448,-24" />
+
+<item itemtype="Connector" uid="Connector-65" startpinid="Push-37-switch0pinN" endpinid="Teacher-27-Faster" pointList="480,16,512,16" />
+
+<item itemtype="Connector" uid="Connector-66" startpinid="Node-36-2" endpinid="Node-38-0" pointList="416,-24,416,16" />
+
+<item itemtype="Connector" uid="Connector-67" startpinid="Node-38-1" endpinid="Push-37-pinP0" pointList="416,16,448,16" />
+
+<item itemtype="Connector" uid="Connector-68" startpinid="Push-39-switch0pinN" endpinid="Teacher-27-Check" pointList="480,56,512,56" />
+
+<item itemtype="Connector" uid="Connector-69" startpinid="Node-38-2" endpinid="Push-39-pinP0" pointList="416,16,416,56,416,56,448,56" />
+
+<item itemtype="Connector" uid="Connector-70" startpinid="Tunnel-40-pin" endpinid="Teacher-27-Mystery" pointList="480,96,512,96" />
+
+</circuit>
