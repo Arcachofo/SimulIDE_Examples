@@ -26,7 +26,7 @@ For somebody who never touched a circuit. At the end, the student can read a sim
 | 2 | Ohm's law | Resistance. V = R x I | Variable supply, resistor, voltmeter, ammeter | Get exactly 20 mA |
 | 3 | The LED and its resistor | An LED takes about 2 V. The resistor sets the current | Battery, resistor, LED | The same LED, 10 mA, now with 9 V |
 | 4 | Series and parallel | In series the same current, in parallel the same voltage | Lamps in both ways, side by side | Make 50 ohm with four 100 ohm resistors, or fewer |
-| 5 | The voltage divider | Two resistors make a new voltage. A load changes it | Two resistors, potentiometer, load with a switch | Get 3 V, and keep it above 2.9 V with the load |
+| 5 | The voltage divider | Two resistors make a new voltage. A load changes it | Two resistors, potentiometer, load with a switch | Get 3 V, and keep it above 2.8 V with the load |
 | 6 | Power | P = V x I. Why parts get hot | Lamp and resistors, with the power shown | Choose the smallest resistor (1/4, 1/2, 1 W) that survives |
 
 **Exam 1: "The Flashlight"** (new, easy). Battery, switch, resistor, LED. 5 faults.
