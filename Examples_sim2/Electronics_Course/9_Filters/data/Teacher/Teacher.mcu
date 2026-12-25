@@ -1,0 +1,7 @@
+<!DOCTYPE SimulIDE>
+
+<iou name="Teacher" core="scripted" script="Teacher.as" >
+
+    <ioport name="PORTA" pins="Next,A,B,C,Faster,Check,In,Out,After" />
+
+</iou>
