@@ -1,6 +1,6 @@
 # Lesson 1: First light
 
-Open `first_light.sim2` and start the simulation. There is a battery, a lamp and a switch. The yellow box is your teacher: it tells you what to do in each of the 5 steps.
+Open `first_light.sim2` and start the simulation. There is a battery, a lamp and a switch. The big text on the right is your Teacher: it tells you what to do in each of the 5 steps.
 
 | Key | What it does |
 |---|---|

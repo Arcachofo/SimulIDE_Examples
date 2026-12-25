@@ -10,7 +10,7 @@
 
 // ---- Linked components -----------------------------------------------------------
 
-const int TEXT    = 0;                       // The yellow box
+const int TEXT    = 0;                       // The big text: what the teacher says
 const int COVER   = 1;                       // Hides ammeter A2
 const int SWITCH1 = 2;
 const int SWITCH2 = 3;
