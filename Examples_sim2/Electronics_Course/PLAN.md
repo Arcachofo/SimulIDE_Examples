@@ -27,7 +27,7 @@ For somebody who never touched a circuit. At the end, the student can read a sim
 | 3 | The LED and its resistor | An LED takes about 2 V. The resistor sets the current | Battery, resistor, LED | The same LED, 10 mA, now with 9 V |
 | 4 | Series and parallel | In series the same current, in parallel the same voltage | Lamps in both ways, side by side | Make 50 ohm with four 100 ohm resistors, or fewer |
 | 5 | The voltage divider | Two resistors make a new voltage. A load changes it | Two resistors, potentiometer, load with a switch | Get 3 V, and keep it above 2.8 V with the load |
-| 6 | Power | P = V x I. Why parts get hot | Lamp and resistors, with the power shown | Choose the smallest resistor (1/4, 1/2, 1 W) that survives |
+| 6 | Power | P = V x I. Why parts get hot | A resistor that glows and burns, with the power shown | 3 jobs: choose the smallest resistor (1/4, 1/2, 1 W) that survives |
 
 **Exam 1: "The Flashlight"** (done). Battery, switch, spring, and two LEDs in parallel with their resistors. 10 faults.
 
@@ -99,6 +99,5 @@ The exams stay in `Find_the_Fault`, and the course links to them.
 
 ## To check before making the lessons
 
-- Lesson 6: SimulIDE has no resistor that burns. The Teacher script would have to measure the power and do it.
 - Lesson 10: check that the coil model gives a realistic voltage peak when it is disconnected.
 - Challenges where the student adds parts: the Teacher script measures the results with its pins, it doesn't look at the parts.
