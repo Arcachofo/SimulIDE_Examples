@@ -1,0 +1,14 @@
+<!DOCTYPE SimulIDE>
+
+<packageB name="" width="12" height="43" background="" type="None" >
+
+    <pin type="" xpos="-8" ypos="32" angle="180" length="8" space="0" id="Next" label="Next" />
+    <pin type="" xpos="-8" ypos="72" angle="180" length="8" space="0" id="A" label="A" />
+    <pin type="" xpos="-8" ypos="112" angle="180" length="8" space="0" id="B" label="B" />
+    <pin type="" xpos="-8" ypos="152" angle="180" length="8" space="0" id="C" label="C" />
+    <pin type="" xpos="-8" ypos="192" angle="180" length="8" space="0" id="Check" label="Check" />
+    <pin type="" xpos="-8" ypos="232" angle="180" length="8" space="0" id="Current" label="Current" />
+    <pin type="" xpos="-8" ypos="272" angle="180" length="8" space="0" id="V_Res" label="V_Res" />
+    <pin type="" xpos="-8" ypos="312" angle="180" length="8" space="0" id="V_LED" label="V_LED" />
+
+</packageB>
