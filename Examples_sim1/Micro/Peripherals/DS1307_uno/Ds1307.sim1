@@ -8,6 +8,8 @@
 
 <item itemtype="Hd44780" CircId="Hd44780-855" mainComp="false" Show_id="true" Show_Val="false" Pos="-972,-588" rotation="0" hflip="1" vflip="1" label="Hd44780" idLabPos="89.0135,-80.9722" labelrot="0" valLabPos="0,0" valLabRot="0" Rows="2" Cols="16" />
 
+<item itemtype="Ground" CircId="Ground-882" mainComp="false" Show_id="false" Show_Val="false" Pos="-948,-556" rotation="0" hflip="1" vflip="1" label="Ground-882" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
 <item itemtype="LAnalizer" CircId="LAnalizer-863" mainComp="false" Show_id="false" Show_Val="false" Pos="-516,-500" rotation="0" hflip="1" vflip="1" label="LAnalizer-863" idLabPos="-90,-100" labelrot="0" valLabPos="-16,20" valLabRot="0" Basic_X="135 _Px" Basic_Y="135 _Px" BufferSize="100000" connectGnd="true" InputImped="1e+07 Ω" TimDiv="100000000000" TimPos="0" VolDiv="0.15" Conds="CH8R" Tunnels=",,,,,,,," Trigger="9" TimeStep="1000 _ps" AutoExport="false" TresholdR="2.5 V" Bus="false,false,false,false,false,false,false,false," TresholdF="2.5 V" />
 
 <item itemtype="Rail" CircId="Rail-873" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="-676,-644" rotation="90" hflip="1" vflip="1" label="Rail-873" idLabPos="-16,-24" labelrot="0" valLabPos="-12.4029,4.91674" valLabRot="-90" Voltage="5 V" />
@@ -61,5 +63,7 @@
 <item itemtype="Connector" uid="connector-18" startpinid="Node-881-2" endpinid="LAnalizer-863-Pin2" pointList="-628,-532,-604,-532" />
 
 <item itemtype="Connector" uid="connector-19" startpinid="Node-881-1" endpinid="FreqMeter-880-lPin" pointList="-628,-532,-628,-596,-604,-596" />
+
+<item itemtype="Connector" uid="Connector-883" startpinid="Ground-882-Gnd" endpinid="Hd44780-855-PinRW" pointList="-948,-572,-948,-580" />
 
 </circuit>

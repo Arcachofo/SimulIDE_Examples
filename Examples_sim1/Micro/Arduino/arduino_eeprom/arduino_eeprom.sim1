@@ -6,6 +6,8 @@
 
 <item itemtype="Hd44780" CircId="Hd44780-2" mainComp="false" Show_id="true" Show_Val="false" Pos="-372,-316" rotation="0" hflip="1" vflip="1" label="Hd44780" idLabPos="62,-89" labelrot="0" valLabPos="0,0" valLabRot="0" Rows="2" Cols="16" />
 
+<item itemtype="Ground" CircId="Ground-14" mainComp="false" Show_id="false" Show_Val="false" Pos="-348,-284" rotation="0" hflip="1" vflip="1" label="Ground-14" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
 <item itemtype="Connector" uid="Connector-3" startpinid="Hd44780-2-dataPin7" endpinid="Uno-1-2" pointList="-276,-308,-276,-244,-260,-244" />
 
 <item itemtype="Connector" uid="Connector-5" startpinid="Hd44780-2-dataPin6" endpinid="Uno-1-3" pointList="-284,-308,-284,-236,-260,-236" />
@@ -17,5 +19,7 @@
 <item itemtype="Connector" uid="Connector-11" startpinid="Hd44780-2-PinEn" endpinid="Uno-1-11" pointList="-340,-308,-340,-164,-260,-164" />
 
 <item itemtype="Connector" uid="Connector-13" startpinid="Hd44780-2-PinRS" endpinid="Uno-1-12" pointList="-356,-308,-356,-156,-260,-156" />
+
+<item itemtype="Connector" uid="Connector-15" startpinid="Ground-14-Gnd" endpinid="Hd44780-2-PinRW" pointList="-348,-300,-348,-308" />
 
 </circuit>

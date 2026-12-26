@@ -10,6 +10,8 @@
 
 <item itemtype="Hd44780" CircId="Hd44780-3" mainComp="false" Show_id="true" Show_Val="false" Pos="-452,-236" rotation="0" hflip="1" vflip="1" label="Hd44780-8" idLabPos="70,-82" labelrot="0" valLabPos="0,0" valLabRot="0" Rows="2" Cols="16" />
 
+<item itemtype="Ground" CircId="Ground-39" mainComp="false" Show_id="false" Show_Val="false" Pos="-428,-204" rotation="0" hflip="1" vflip="1" label="Ground-39" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
 <item itemtype="Subcircuit" CircId="Uno-2" mainComp="false" Show_id="true" Show_Val="false" Pos="-348,-196" rotation="0" hflip="1" vflip="1" label="Arduino Uno-9" idLabPos="50,235" labelrot="0" valLabPos="0,0" valLabRot="0" Logic_Symbol="false">
 <mainCompProps MainCompId="mega328-109" Frequency="16 MHz" Program="AlarmClock.hex" Auto_Load="false" saveEepr="true" SerialMon="-1" />
 </item>
@@ -57,5 +59,7 @@
 <item itemtype="Connector" uid="Connector-37" startpinid="Reistencia-6-lPin" endpinid="Node-10-1" pointList="-148,-148,-148,-204,-220,-204" />
 
 <item itemtype="Connector" uid="Connector-38" startpinid="Node-10-2" endpinid="Uno-2-7" pointList="-220,-204,-404,-204,-404,-124,-340,-124" />
+
+<item itemtype="Connector" uid="Connector-40" startpinid="Ground-39-Gnd" endpinid="Hd44780-3-PinRW" pointList="-428,-220,-428,-228" />
 
 </circuit>

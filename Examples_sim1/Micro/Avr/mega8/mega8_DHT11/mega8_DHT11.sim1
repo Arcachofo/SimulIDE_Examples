@@ -8,6 +8,8 @@
 
 <item itemtype="Hd44780" CircId="Hd44780-46" mainComp="false" Show_id="true" Show_Val="false" Pos="-532,-364" rotation="0" hflip="1" vflip="1" label="Hd44780" idLabPos="70,-82" labelrot="0" valLabPos="-16,20" valLabRot="0" Rows="2" Cols="16" />
 
+<item itemtype="Ground" CircId="Ground-66" mainComp="false" Show_id="false" Show_Val="false" Pos="-508,-332" rotation="0" hflip="1" vflip="1" label="Ground-66" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
 <item itemtype="Node" CircId="Node-56" mainComp="false" Pos="-364,-260" />
 
 <item itemtype="Connector" uid="connector-57" startpinid="Hd44780-46-dataPin7" endpinid="mega8-35-PORTD2" pointList="-436,-356,-436,-308,-420,-308" />
@@ -27,5 +29,7 @@
 <item itemtype="Connector" uid="connector-64" startpinid="mega8-35-PORTB5" endpinid="Node-56-1" pointList="-372,-260,-364,-260" />
 
 <item itemtype="Connector" uid="connector-65" startpinid="Node-56-2" endpinid="Dht22-31-inPin" pointList="-364,-260,-364,-308,-348,-308" />
+
+<item itemtype="Connector" uid="Connector-67" startpinid="Ground-66-Gnd" endpinid="Hd44780-46-PinRW" pointList="-508,-348,-508,-356" />
 
 </circuit>
