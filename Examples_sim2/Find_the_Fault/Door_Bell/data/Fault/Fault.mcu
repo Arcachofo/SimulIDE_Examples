@@ -1,0 +1,7 @@
+<!DOCTYPE SimulIDE>
+
+<iou name="Fault" core="scripted" script="Fault.as" >
+
+    <ioport name="PORTA" pins="P1,P2,P3,P4,P5,P6,New,Sound" />
+
+</iou>

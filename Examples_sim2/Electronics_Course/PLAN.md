@@ -40,7 +40,7 @@ For somebody who never touched a circuit. At the end, the student can read a sim
 | 9 | Filters | A capacitor stops DC, and lets high frequencies pass | RC filters, sound | Remove a whistle from a sound |
 | 10 | The coil | It stores energy in current. It doesn't like sudden changes | Coil, relay, diode | Protect a transistor from the spark of a relay |
 
-**Exam 2: "The Silent Door Bell"** (new). Wave generator, filter, speaker. About 7 faults.
+**Exam 2: "The Silent Door Bell"** (done). Bell chip, cable, filter, speaker, with an oscilloscope and a door that opens. 9 faults.
 
 ## Part 3: Semiconductors
 
